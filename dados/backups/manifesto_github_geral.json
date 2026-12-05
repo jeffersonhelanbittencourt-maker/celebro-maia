@@ -1,8 +1,8 @@
 {
   "status": "manifesto_gerado",
-  "gerado_em": "2026-12-05T20:42:01",
+  "gerado_em": "2026-12-05T20:43:31",
   "repositorio_local": "/data/data/com.termux/files/home/projetos/maia-cerebro-hibrido",
-  "total_arquivos": 129,
+  "total_arquivos": 133,
   "arquivos": [
     {
       "arquivo": ".gitignore",
@@ -17,7 +17,7 @@
     {
       "arquivo": "cerebro.db",
       "tamanho_bytes": 98304,
-      "sha256": "54d84a6e90e593a7bbe29c52ad23c96a5ccc5b35eee35abd54200a39c628ab28"
+      "sha256": "8a7ead9ffeb8d8bddada2abcffddb70d45e1359edebf3749a3bf71ca97ec30a2"
     },
     {
       "arquivo": "dados/catalogo_cerebro.csv",
@@ -240,6 +240,11 @@
       "sha256": "772478b62474599b585fb479b33635955e2f29fa839f02db10eae84668f40f1c"
     },
     {
+      "arquivo": "dados/exportacoes/estado_compositor_maia.json",
+      "tamanho_bytes": 2143,
+      "sha256": "beb35df79370737f377ff548d539f3d14939464d286967a10bbd883ea4f86819"
+    },
+    {
       "arquivo": "dados/exportacoes_pdf/UD-P15-003_oracao_constante_e_esperanca_viva_nos_ultimos_dias.pdf",
       "tamanho_bytes": 4701,
       "sha256": "6b97ba12ad10b8ec3783f1012959f3c180fc8e842d35cbedf88d2a975a905e2e"
@@ -263,6 +268,11 @@
       "arquivo": "dados/backups/backup_cerebro_maia_20261205_203425.tar.gz",
       "tamanho_bytes": 2312615,
       "sha256": "c7a06babd5b7b461c59c3b99f6dc68ee6f6844eea58efa1507238f57cdad89db"
+    },
+    {
+      "arquivo": "dados/backups/backup_cerebro_maia_20261205_204201.tar.gz",
+      "tamanho_bytes": 2316522,
+      "sha256": "d4beded1b198a4216831941a5a51eb6dacc197f960f395c919fc37dc11bccb0d"
     },
     {
       "arquivo": "motor_go/buscar_memoria",
@@ -403,6 +413,11 @@
       "arquivo": "cerebro_py/compositor_aula.py",
       "tamanho_bytes": 1743,
       "sha256": "a779a5b0efe69c37c652746764f2bf0b8fc1d05537e19936228cb6ae57632f13"
+    },
+    {
+      "arquivo": "cerebro_py/compositor_dinamico_maia.py",
+      "tamanho_bytes": 10046,
+      "sha256": "61420d5f7fe6d669c93a4f219a64d5b69ebdf8cd0789e8d409387dea71455bd5"
     },
     {
       "arquivo": "cerebro_py/diagnostico_maia.py",
@@ -623,6 +638,11 @@
       "arquivo": "scripts/ciclo_completo_93_a_102.sh",
       "tamanho_bytes": 348,
       "sha256": "e77018fb0d2568cdfcb14b0603068cc9ead5d38eb12bb543429b48069eae8504"
+    },
+    {
+      "arquivo": "scripts/compositor_maia.sh",
+      "tamanho_bytes": 124,
+      "sha256": "64c0a965afb68604b00cc8ec04281763ede40d39925618ed536bba359c7f1810"
     },
     {
       "arquivo": "scripts/fluxo_github_rapido.sh",
