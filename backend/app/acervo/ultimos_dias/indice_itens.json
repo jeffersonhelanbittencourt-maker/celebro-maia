@@ -493,5 +493,125 @@
       "https://www.youtube.com/results?search_query=firmeza+doutrina+ultimos+dias+portugues"
     ],
     "arquivo_origem": "ultimos_dias_parte_10.json"
+  },
+  {
+    "id": "UD-P11-001",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Confiança na Revelação Pessoal e no Espírito",
+    "referencia": "D&C 8:2-3 e João 14:26",
+    "resumo_escritura": "O Senhor promete falar à mente e ao coração por meio do Espírito Santo, trazendo paz, clareza e testemunho da verdade.",
+    "valor_principio": "Aprender a reconhecer a voz calma e mansa do Espírito fortalece a autonomia espiritual no dia a dia.",
+    "ultimos_dias": "Nos últimos dias, depender da orientação direta do Espírito ajuda a navegar decisões complexas com segurança.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre revelação pessoal e como ouvir o Espírito."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/john/14?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=revelacao+pessoal+espirito+santo+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_11.json"
+  },
+  {
+    "id": "UD-P11-002",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Discernimento Diante de Enganos e Falsas Aparências",
+    "referencia": "Mateus 24:24 e Morôni 7:16-17",
+    "resumo_escritura": "As escrituras ensinam a avaliar frutos, intenções e princípios que conduzem ao bem, à luz e à edificação.",
+    "valor_principio": "O discernimento amadurece quando comparamos qualquer mensagem ou tendência com os frutos duradouros do evangelho.",
+    "ultimos_dias": "Em meio a ruídos e meias-verdades, o critério espiritual protege a fé de distrações e enganos sutis.",
+    "discursos": [
+      "Discursos da revista A Liahona e Conferência Geral sobre discernimento espiritual e luz de Cristo."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/7?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=discernimento+espiritual+ultimos+dias+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_11.json"
+  },
+  {
+    "id": "UD-P11-003",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Paz no Lar e Refúgio Espiritual na Família",
+    "referencia": "Josué 24:15 e D&C 109:8",
+    "resumo_escritura": "Escolher servir ao Senhor no lar estabelece um alicerce de ordem, respeito e paz que sustenta todos os membros da família.",
+    "valor_principio": "Um lar centrado em princípios eternos torna-se abrigo contra pressões externas e espaço de crescimento.",
+    "ultimos_dias": "Fortalecer a paz e o acolhimento dentro de casa é uma das respostas mais firmes aos desafios dos últimos dias.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre paz no lar, família e casa de ordem."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/24?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/109?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=paz+no+lar+familia+conferencia+geral+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_11.json"
+  },
+  {
+    "id": "UD-P12-001",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Perseverar até o Fim com Alegria e Firmeza",
+    "referencia": "2 Néfi 31:20 e Mateus 24:13",
+    "resumo_escritura": "Avançar com firmeza em Cristo, confiando na misericórdia e na graça do Senhor, sustenta a alma até o fim.",
+    "valor_principio": "Perseverar não é apenas aguentar por inércia, mas seguir caminhando na luz recebida dia após dia.",
+    "ultimos_dias": "Nos últimos dias, manter a constância apesar das fadigas preserva a esperança e a paz interior.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre perseverar até o fim e confiança na graça de Cristo."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/31?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=perseverar+ate+o+fim+conferencia+geral+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_12.json"
+  },
+  {
+    "id": "UD-P12-002",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Força nas Tribulações e Consolo Divino",
+    "referencia": "2 Coríntios 1:3-4 e Mosias 24:14-15",
+    "resumo_escritura": "Deus consola os aflitos e fortalece os ombros para que os fardos pareçam leves enquanto a fé permanece ativa.",
+    "valor_principio": "O consolo recebido nas provações prepara o discípulo para consolar outras pessoas que passam por lutas semelhantes.",
+    "ultimos_dias": "Em meio a pressões e provações dos últimos dias, o socorro de Deus sustenta a coragem e a dignidade.",
+    "discursos": [
+      "Discursos da revista A Liahona e Conferência Geral sobre consolo divino, tribulações e fortalecimento."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/24?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=consolo+divino+tribulacoes+liahona+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_12.json"
+  },
+  {
+    "id": "UD-P12-003",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Amor ao Próximo e Pacificação em Tempos Difíceis",
+    "referencia": "Mateus 5:9 e 1 João 4:7-8",
+    "resumo_escritura": "Os pacificadores e aqueles que amam genuinamente refletem o caráter de Deus e trazem cura para ambientes tensos.",
+    "valor_principio": "Escolher palavras e atitudes que acalmam em vez de inflamar transforma relacionamentos e comunidades.",
+    "ultimos_dias": "Ser instrumento de paz e caridade nos últimos dias é um testemunho vivo do evangelho em ação.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre pacificadores, caridade e amor cristão."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/1-john/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=pacificadores+amor+ao+proximo+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_12.json"
   }
 ]
