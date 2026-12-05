@@ -60,6 +60,126 @@
     "arquivo_origem": "conferencia_geral_e_profecias_01.json"
   },
   {
+    "id": "ESC-BIB-001",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Criação, Ordem, Alianças e Fidelidade de Deus",
+    "referencia": "Gênesis 1:1-27; Gênesis 12:1-3; Salmos 23:1-6",
+    "resumo_escritura": "Deus cria com propósito e ordem, estabelece alianças duradouras e guia como pastor quem confia nEle.",
+    "valor_principio": "Confiança e ordem ajudam a atravessar caminhos difíceis com calma e direção.",
+    "ultimos_dias": "Nos últimos dias, lembrar as alianças e a fidelidade do Senhor sustenta a fé mesmo diante de pressões.",
+    "discursos": [
+      "Estudos da Bíblia, Velho Testamento, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/23?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=salmo+23+e+aliancas+velho+testamento+portugues"
+    ],
+    "arquivo_origem": "escrituras_biblia_01.json"
+  },
+  {
+    "id": "ESC-BIB-002",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Ministério de Jesus Cristo, Fé, Amor e Paz Verdadeira",
+    "referencia": "Mateus 5:14-16; João 14:27; 1 Coríntios 13:1-13",
+    "resumo_escritura": "Jesus Cristo ensina a amar, perdoar, ser luz e oferece uma paz que não depende das circunstâncias externas.",
+    "valor_principio": "A caridade e a paz de Cristo transformam atitudes diárias e fortalecem os relacionamentos.",
+    "ultimos_dias": "Nos últimos dias, cultivar caridade genuína e paz interior ajuda a não endurecer o coração.",
+    "discursos": [
+      "Estudos do Novo Testamento, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/13?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=1+corintios+13+caridade+novo+testamento+portugues"
+    ],
+    "arquivo_origem": "escrituras_biblia_01.json"
+  },
+  {
+    "id": "ESC-DC-001",
+    "area": "Doutrina e Convênios",
+    "tema": "Revelação, Diligência, Luz e Preparação Espiritual",
+    "referencia": "D&C 1:37-38; D&C 8:2-3; D&C 88:63",
+    "resumo_escritura": "Buscar o Senhor com diligência e atenção espiritual traz luz, paz à mente e direção em momentos de dúvida.",
+    "valor_principio": "Aproximar-se de Deus com sinceridade atrai maior clareza e discernimento.",
+    "ultimos_dias": "Doutrina e Convênios trata diretamente da dispensação dos últimos dias e da preparação para o futuro.",
+    "discursos": [
+      "Estudos de Doutrina e Convênios, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=doutrina+e+convenios+88+63+aproximai+vos+de+mim+portugues"
+    ],
+    "arquivo_origem": "escrituras_doutrina_e_convenios_01.json"
+  },
+  {
+    "id": "ESC-BOM-001",
+    "area": "Livro de Mórmon",
+    "tema": "Firmeza em Cristo, Esperança Viva e Caridade",
+    "referencia": "1 Néfi 3:7; 2 Néfi 31:20; Morôni 7:45-48",
+    "resumo_escritura": "O Livro de Mórmon convida a agir com fé, avançar com firmeza em Cristo e cultivar esperança e caridade puras.",
+    "valor_principio": "Dar o passo possível com fé abre caminho para o entendimento e a força espiritual.",
+    "ultimos_dias": "Nos últimos dias, o Livro de Mórmon funciona como âncora doutrinária e guia diário de discipulado.",
+    "discursos": [
+      "Estudos do Livro de Mórmon, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/31?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=livro+de+mormon+1+nefi+3+7+portugues"
+    ],
+    "arquivo_origem": "escrituras_livro_de_mormon_01.json"
+  },
+  {
+    "id": "ESC-BOM-002",
+    "area": "Livro de Mórmon",
+    "tema": "Serviço ao Próximo, Memória Espiritual e Confiança",
+    "referencia": "Mosias 2:17; Mosias 18:8-10; Alma 37:35-37",
+    "resumo_escritura": "Servir ao próximo é servir a Deus, guardar a memória das bênçãos fortalece a fé e a humildade traz direção.",
+    "valor_principio": "Lembrar o que já nos sustentou ajuda a enfrentar desafios atuais com mais gratidão e firmeza.",
+    "ultimos_dias": "Nos últimos dias, o serviço prático e a memória espiritual unem pessoas e fortalecem comunidades.",
+    "discursos": [
+      "Mensagens sobre Mosias e Alma no Livro de Mórmon, Vem, e Segue-Me e A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=mosias+2+17+servir+ao+proximo+portugues"
+    ],
+    "arquivo_origem": "escrituras_livro_de_mormon_01.json"
+  },
+  {
+    "id": "ESC-PGV-001",
+    "area": "Pérola de Grande Valor",
+    "tema": "Propósito Eterno, Busca de Luz e Visão da Criação",
+    "referencia": "Moisés 1:39; Abraão 3:22-25; Joseph Smith — História 1:11-20",
+    "resumo_escritura": "A obra e a glória de Deus envolvem a imortalidade e a vida eterna, enquanto a busca sincera abre portas para luz e entendimento.",
+    "valor_principio": "Conhecer o propósito maior dá sentido às escolhas e ajuda a não desanimar diante de perguntas difíceis.",
+    "ultimos_dias": "Nos últimos dias, uma visão ampla e eterna ajuda a manter o foco além das distrações do momento.",
+    "discursos": [
+      "Estudos da Pérola de Grande Valor, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=moises+1+39+e+abraao+3+portugues"
+    ],
+    "arquivo_origem": "escrituras_perola_de_grande_valor_01.json"
+  },
+  {
     "id": "EST-COMP-001",
     "area": "Estudos do Evangelho e Vida Cristã",
     "tema": "Fé em Jesus Cristo, Arrependimento e Recomeço Diário",
@@ -278,6 +398,26 @@
       "https://www.youtube.com/results?search_query=deixar+a+luz+brilhar+a+liahona+portugues"
     ],
     "arquivo_origem": "liahona_antigas_e_atuais_05.json"
+  },
+  {
+    "id": "LIAH-COMP-006",
+    "area": "A Liahona (Edições Anteriores e Atuais)",
+    "tema": "Oração Sincera, Escuta Espiritual e Direção na Revista A Liahona",
+    "referencia": "Enos 1:4-8 e Revista A Liahona",
+    "resumo_escritura": "Buscar a Deus com sinceridade, perseverança e coração aberto traz paz, perdão e clareza espiritual.",
+    "valor_principio": "A oração real não é apenas pedir coisas; é alinhar o coração e aprender a ouvir.",
+    "ultimos_dias": "Nos últimos dias, manter a comunicação constante com Deus ajuda a não caminhar sozinho em meio às dúvidas.",
+    "discursos": [
+      "Mensagens antigas e recentes da revista A Liahona em português sobre oração e revelação pessoal."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/enos/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=oracao+sincera+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_06.json"
   },
   {
     "id": "LIV-BOM-001",
@@ -520,6 +660,26 @@
     "arquivo_origem": "livros_obras_padrao_04.json"
   },
   {
+    "id": "LIV-OBR-005",
+    "area": "Escrituras e Obras-Padrão",
+    "tema": "Perseverança, Caridade e Crescimento Passo a Passo",
+    "referencia": "2 Néfi 31:20 e Morôni 7:45-48",
+    "resumo_escritura": "Avançar com firmeza em Cristo, tendo perfeita esperança e caridade, conduz à paz duradoura e à vida eterna.",
+    "valor_principio": "Crescer não exige perfeição imediata, mas disposição diária para amar melhor e seguir adiante.",
+    "ultimos_dias": "Nos últimos dias, a caridade e a paciência ajudam a manter a humanidade e a esperança vivas.",
+    "discursos": [
+      "Estudos das Obras-Padrão, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/31?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/7?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=caridade+e+perseveranca+escrituras+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_05.json"
+  },
+  {
     "id": "MAN-TMP-001",
     "area": "Templo e História da Família",
     "tema": "Convênios, Paz no Templo e Conexão entre Gerações",
@@ -558,6 +718,956 @@
       "https://www.youtube.com/results?search_query=ministrar+como+cristo+manual+geral+portugues"
     ],
     "arquivo_origem": "manuais_templo_e_historia_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0001",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Fé em Jesus Cristo — Estudo em Gênesis",
+    "referencia": "Gênesis (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Gênesis no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Gênesis+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0002",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Arrependimento e Recomeço — Estudo em Mateus",
+    "referencia": "Mateus (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre arrependimento e recomeço com base em Mateus no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Reconhecer falhas e recomeçar com humildade renova a paz e o crescimento.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho contínuo de renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Arrependimento e Recomeço)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Arrependimento+e+Recomeço+Mateus+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0003",
+    "area": "Livro de Mórmon",
+    "tema": "Oração e Escuta Espiritual — Estudo em 1 Néfi",
+    "referencia": "1 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em 1 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+1+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0004",
+    "area": "Doutrina e Convênios",
+    "tema": "Paz em Meio às Provas — Estudo em D&C 1",
+    "referencia": "D&C 1 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre paz em meio às provas com base em D&C 1 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Firmar o alicerce em Cristo traz estabilidade mesmo quando surgem tempestades.",
+    "ultimos_dias": "Nos últimos dias, a paz interior é uma proteção real contra o medo e a ansiedade.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Paz em Meio às Provas)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Paz+em+Meio+às+Provas+D&C+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0005",
+    "area": "Pérola de Grande Valor",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Moisés 1",
+    "referencia": "Moisés 1 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Moisés 1 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Moisés+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0006",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Esperança e Perseverança — Estudo em Êxodo",
+    "referencia": "Êxodo (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Êxodo no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Êxodo+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0007",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Sabedoria, Estudo e Discernimento — Estudo em Marcos",
+    "referencia": "Marcos (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre sabedoria, estudo e discernimento com base em Marcos no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Buscar luz com humildade e reflexão ajuda a avaliar ideias com clareza.",
+    "ultimos_dias": "Nos últimos dias, o discernimento protege contra enganos, exageros e confusão.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Sabedoria, Estudo e Discernimento)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Sabedoria,+Estudo+e+Discernimento+Marcos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0008",
+    "area": "Livro de Mórmon",
+    "tema": "União no Lar e Gratidão — Estudo em 2 Néfi",
+    "referencia": "2 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em 2 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+2+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0009",
+    "area": "Doutrina e Convênios",
+    "tema": "Coligação, Luz e Testemunho — Estudo em D&C 8",
+    "referencia": "D&C 8 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre coligação, luz e testemunho com base em D&C 8 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Compartilhar luz com simplicidade e bondade convida outras pessoas à esperança.",
+    "ultimos_dias": "Nos últimos dias, a coligação reúne corações que buscam verdade, paz e propósito.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Coligação, Luz e Testemunho)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Coligação,+Luz+e+Testemunho+D&C+8+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0010",
+    "area": "Pérola de Grande Valor",
+    "tema": "Fé em Jesus Cristo — Estudo em Moisés 7",
+    "referencia": "Moisés 7 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Moisés 7 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Moisés+7+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0011",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Oração e Escuta Espiritual — Estudo em Salmos",
+    "referencia": "Salmos (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em Salmos no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+Salmos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0012",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Paz em Meio às Provas — Estudo em Lucas",
+    "referencia": "Lucas (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre paz em meio às provas com base em Lucas no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Firmar o alicerce em Cristo traz estabilidade mesmo quando surgem tempestades.",
+    "ultimos_dias": "Nos últimos dias, a paz interior é uma proteção real contra o medo e a ansiedade.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Paz em Meio às Provas)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Paz+em+Meio+às+Provas+Lucas+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0013",
+    "area": "Livro de Mórmon",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Jacó",
+    "referencia": "Jacó (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Jacó no acervo de Livro de Mórmon.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Jacó+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0014",
+    "area": "Doutrina e Convênios",
+    "tema": "Guarda de Convênios e Integridade — Estudo em D&C 19",
+    "referencia": "D&C 19 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre guarda de convênios e integridade com base em D&C 19 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Cumprir compromissos com honestidade e constância constrói confiança duradoura.",
+    "ultimos_dias": "Nos últimos dias, a integridade ajuda a não se desviar diante de pressões fáceis.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Guarda de Convênios e Integridade)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Guarda+de+Convênios+e+Integridade+D&C+19+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0015",
+    "area": "Pérola de Grande Valor",
+    "tema": "Esperança e Perseverança — Estudo em Abraão 3",
+    "referencia": "Abraão 3 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Abraão 3 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Abraão+3+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0016",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "União no Lar e Gratidão — Estudo em Provérbios",
+    "referencia": "Provérbios (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em Provérbios no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+Provérbios+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0017",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Coligação, Luz e Testemunho — Estudo em João",
+    "referencia": "João (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre coligação, luz e testemunho com base em João no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Compartilhar luz com simplicidade e bondade convida outras pessoas à esperança.",
+    "ultimos_dias": "Nos últimos dias, a coligação reúne corações que buscam verdade, paz e propósito.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Coligação, Luz e Testemunho)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Coligação,+Luz+e+Testemunho+João+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0018",
+    "area": "Livro de Mórmon",
+    "tema": "Fé em Jesus Cristo — Estudo em Mosias",
+    "referencia": "Mosias (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Mosias no acervo de Livro de Mórmon.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Mosias+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0019",
+    "area": "Doutrina e Convênios",
+    "tema": "Arrependimento e Recomeço — Estudo em D&C 45",
+    "referencia": "D&C 45 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre arrependimento e recomeço com base em D&C 45 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Reconhecer falhas e recomeçar com humildade renova a paz e o crescimento.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho contínuo de renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Arrependimento e Recomeço)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Arrependimento+e+Recomeço+D&C+45+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0020",
+    "area": "Pérola de Grande Valor",
+    "tema": "Oração e Escuta Espiritual — Estudo em JS—História 1",
+    "referencia": "JS—História 1 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em JS—História 1 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+JS—História+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0021",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Isaías",
+    "referencia": "Isaías (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Isaías no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Isaías+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0022",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Guarda de Convênios e Integridade — Estudo em Romanos",
+    "referencia": "Romanos (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre guarda de convênios e integridade com base em Romanos no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Cumprir compromissos com honestidade e constância constrói confiança duradoura.",
+    "ultimos_dias": "Nos últimos dias, a integridade ajuda a não se desviar diante de pressões fáceis.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Guarda de Convênios e Integridade)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Guarda+de+Convênios+e+Integridade+Romanos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0023",
+    "area": "Livro de Mórmon",
+    "tema": "Esperança e Perseverança — Estudo em Alma",
+    "referencia": "Alma (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Alma no acervo de Livro de Mórmon.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Alma+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0024",
+    "area": "Doutrina e Convênios",
+    "tema": "Sabedoria, Estudo e Discernimento — Estudo em D&C 82",
+    "referencia": "D&C 82 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre sabedoria, estudo e discernimento com base em D&C 82 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Buscar luz com humildade e reflexão ajuda a avaliar ideias com clareza.",
+    "ultimos_dias": "Nos últimos dias, o discernimento protege contra enganos, exageros e confusão.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Sabedoria, Estudo e Discernimento)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Sabedoria,+Estudo+e+Discernimento+D&C+82+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0025",
+    "area": "Pérola de Grande Valor",
+    "tema": "União no Lar e Gratidão — Estudo em Regras de Fé",
+    "referencia": "Regras de Fé (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em Regras de Fé no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+Regras+de+Fé+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0026",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Fé em Jesus Cristo — Estudo em Malaquias",
+    "referencia": "Malaquias (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Malaquias no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Malaquias+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0027",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Arrependimento e Recomeço — Estudo em Efésios",
+    "referencia": "Efésios (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre arrependimento e recomeço com base em Efésios no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Reconhecer falhas e recomeçar com humildade renova a paz e o crescimento.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho contínuo de renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Arrependimento e Recomeço)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Arrependimento+e+Recomeço+Efésios+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0028",
+    "area": "Livro de Mórmon",
+    "tema": "Oração e Escuta Espiritual — Estudo em Helamã",
+    "referencia": "Helamã (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em Helamã no acervo de Livro de Mórmon.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+Helamã+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0029",
+    "area": "Doutrina e Convênios",
+    "tema": "Paz em Meio às Provas — Estudo em D&C 88",
+    "referencia": "D&C 88 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre paz em meio às provas com base em D&C 88 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Firmar o alicerce em Cristo traz estabilidade mesmo quando surgem tempestades.",
+    "ultimos_dias": "Nos últimos dias, a paz interior é uma proteção real contra o medo e a ansiedade.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Paz em Meio às Provas)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Paz+em+Meio+às+Provas+D&C+88+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0030",
+    "area": "Pérola de Grande Valor",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Moisés 1",
+    "referencia": "Moisés 1 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Moisés 1 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Moisés+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0031",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Esperança e Perseverança — Estudo em Gênesis",
+    "referencia": "Gênesis (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Gênesis no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Gênesis+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0032",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Sabedoria, Estudo e Discernimento — Estudo em Tiago",
+    "referencia": "Tiago (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre sabedoria, estudo e discernimento com base em Tiago no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Buscar luz com humildade e reflexão ajuda a avaliar ideias com clareza.",
+    "ultimos_dias": "Nos últimos dias, o discernimento protege contra enganos, exageros e confusão.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Sabedoria, Estudo e Discernimento)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Sabedoria,+Estudo+e+Discernimento+Tiago+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0033",
+    "area": "Livro de Mórmon",
+    "tema": "União no Lar e Gratidão — Estudo em 3 Néfi",
+    "referencia": "3 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em 3 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+3+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0034",
+    "area": "Doutrina e Convênios",
+    "tema": "Coligação, Luz e Testemunho — Estudo em D&C 121",
+    "referencia": "D&C 121 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre coligação, luz e testemunho com base em D&C 121 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Compartilhar luz com simplicidade e bondade convida outras pessoas à esperança.",
+    "ultimos_dias": "Nos últimos dias, a coligação reúne corações que buscam verdade, paz e propósito.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Coligação, Luz e Testemunho)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Coligação,+Luz+e+Testemunho+D&C+121+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0035",
+    "area": "Pérola de Grande Valor",
+    "tema": "Fé em Jesus Cristo — Estudo em Moisés 7",
+    "referencia": "Moisés 7 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Moisés 7 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Moisés+7+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0036",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Oração e Escuta Espiritual — Estudo em Êxodo",
+    "referencia": "Êxodo (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em Êxodo no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+Êxodo+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0037",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Paz em Meio às Provas — Estudo em Mateus",
+    "referencia": "Mateus (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre paz em meio às provas com base em Mateus no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Firmar o alicerce em Cristo traz estabilidade mesmo quando surgem tempestades.",
+    "ultimos_dias": "Nos últimos dias, a paz interior é uma proteção real contra o medo e a ansiedade.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Paz em Meio às Provas)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Paz+em+Meio+às+Provas+Mateus+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0038",
+    "area": "Livro de Mórmon",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Morôni",
+    "referencia": "Morôni (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Morôni no acervo de Livro de Mórmon.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Morôni+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0039",
+    "area": "Doutrina e Convênios",
+    "tema": "Guarda de Convênios e Integridade — Estudo em D&C 1",
+    "referencia": "D&C 1 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre guarda de convênios e integridade com base em D&C 1 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Cumprir compromissos com honestidade e constância constrói confiança duradoura.",
+    "ultimos_dias": "Nos últimos dias, a integridade ajuda a não se desviar diante de pressões fáceis.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Guarda de Convênios e Integridade)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Guarda+de+Convênios+e+Integridade+D&C+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0040",
+    "area": "Pérola de Grande Valor",
+    "tema": "Esperança e Perseverança — Estudo em Abraão 3",
+    "referencia": "Abraão 3 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Abraão 3 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Abraão+3+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0041",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "União no Lar e Gratidão — Estudo em Salmos",
+    "referencia": "Salmos (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em Salmos no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+Salmos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0042",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Coligação, Luz e Testemunho — Estudo em Marcos",
+    "referencia": "Marcos (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre coligação, luz e testemunho com base em Marcos no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Compartilhar luz com simplicidade e bondade convida outras pessoas à esperança.",
+    "ultimos_dias": "Nos últimos dias, a coligação reúne corações que buscam verdade, paz e propósito.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Coligação, Luz e Testemunho)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Coligação,+Luz+e+Testemunho+Marcos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0043",
+    "area": "Livro de Mórmon",
+    "tema": "Fé em Jesus Cristo — Estudo em 1 Néfi",
+    "referencia": "1 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em 1 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+1+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0044",
+    "area": "Doutrina e Convênios",
+    "tema": "Arrependimento e Recomeço — Estudo em D&C 8",
+    "referencia": "D&C 8 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre arrependimento e recomeço com base em D&C 8 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Reconhecer falhas e recomeçar com humildade renova a paz e o crescimento.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho contínuo de renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Arrependimento e Recomeço)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Arrependimento+e+Recomeço+D&C+8+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0045",
+    "area": "Pérola de Grande Valor",
+    "tema": "Oração e Escuta Espiritual — Estudo em JS—História 1",
+    "referencia": "JS—História 1 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em JS—História 1 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+JS—História+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0046",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Provérbios",
+    "referencia": "Provérbios (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Provérbios no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Provérbios+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0047",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Guarda de Convênios e Integridade — Estudo em Lucas",
+    "referencia": "Lucas (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre guarda de convênios e integridade com base em Lucas no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Cumprir compromissos com honestidade e constância constrói confiança duradoura.",
+    "ultimos_dias": "Nos últimos dias, a integridade ajuda a não se desviar diante de pressões fáceis.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Guarda de Convênios e Integridade)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Guarda+de+Convênios+e+Integridade+Lucas+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0048",
+    "area": "Livro de Mórmon",
+    "tema": "Esperança e Perseverança — Estudo em 2 Néfi",
+    "referencia": "2 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em 2 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+2+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0049",
+    "area": "Doutrina e Convênios",
+    "tema": "Sabedoria, Estudo e Discernimento — Estudo em D&C 19",
+    "referencia": "D&C 19 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre sabedoria, estudo e discernimento com base em D&C 19 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Buscar luz com humildade e reflexão ajuda a avaliar ideias com clareza.",
+    "ultimos_dias": "Nos últimos dias, o discernimento protege contra enganos, exageros e confusão.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Sabedoria, Estudo e Discernimento)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Sabedoria,+Estudo+e+Discernimento+D&C+19+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0050",
+    "area": "Pérola de Grande Valor",
+    "tema": "União no Lar e Gratidão — Estudo em Regras de Fé",
+    "referencia": "Regras de Fé (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em Regras de Fé no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+Regras+de+Fé+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
   },
   {
     "id": "PROF-UD-001",
@@ -1553,5 +2663,25 @@
       "https://www.youtube.com/results?search_query=helama+5+12+alicerce+em+cristo+portugues"
     ],
     "arquivo_origem": "ultimos_dias_preparo_e_paz_02.json"
+  },
+  {
+    "id": "UD-PAZ-003",
+    "area": "Últimos Dias e Preparo",
+    "tema": "União, Paciência e Firmeza nos Últimos Dias",
+    "referencia": "Mosias 2:41 e D&C 38:30",
+    "resumo_escritura": "Quem guarda os mandamentos e permanece firme na fé encontra paz interior e bênçãos contínuas em qualquer circunstância.",
+    "valor_principio": "A estabilidade nasce da constância diária e do cuidado com as pessoas ao redor.",
+    "ultimos_dias": "Nos últimos dias, preparar-se com calma — espiritualmente, emocionalmente e na rotina — reduz o medo do futuro.",
+    "discursos": [
+      "Estudos sobre preparo para os últimos dias, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/38?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=preparacao+ultimos+dias+paz+e+fe+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_preparo_e_paz_03.json"
   }
 ]

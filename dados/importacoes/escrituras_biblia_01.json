@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ESC-BIB-001",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Criação, Ordem, Alianças e Fidelidade de Deus",
+    "referencia": "Gênesis 1:1-27; Gênesis 12:1-3; Salmos 23:1-6",
+    "resumo_escritura": "Deus cria com propósito e ordem, estabelece alianças duradouras e guia como pastor quem confia nEle.",
+    "valor_principio": "Confiança e ordem ajudam a atravessar caminhos difíceis com calma e direção.",
+    "ultimos_dias": "Nos últimos dias, lembrar as alianças e a fidelidade do Senhor sustenta a fé mesmo diante de pressões.",
+    "discursos": [
+      "Estudos da Bíblia, Velho Testamento, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/23?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=salmo+23+e+aliancas+velho+testamento+portugues"
+    ]
+  },
+  {
+    "id": "ESC-BIB-002",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Ministério de Jesus Cristo, Fé, Amor e Paz Verdadeira",
+    "referencia": "Mateus 5:14-16; João 14:27; 1 Coríntios 13:1-13",
+    "resumo_escritura": "Jesus Cristo ensina a amar, perdoar, ser luz e oferece uma paz que não depende das circunstâncias externas.",
+    "valor_principio": "A caridade e a paz de Cristo transformam atitudes diárias e fortalecem os relacionamentos.",
+    "ultimos_dias": "Nos últimos dias, cultivar caridade genuína e paz interior ajuda a não endurecer o coração.",
+    "discursos": [
+      "Estudos do Novo Testamento, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/13?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=1+corintios+13+caridade+novo+testamento+portugues"
+    ]
+  }
+]

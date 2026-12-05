@@ -1,8 +1,8 @@
 {
   "status": "manifesto_gerado",
-  "gerado_em": "2026-12-05T20:45:07",
+  "gerado_em": "2026-12-05T20:48:56",
   "repositorio_local": "/data/data/com.termux/files/home/projetos/maia-cerebro-hibrido",
-  "total_arquivos": 136,
+  "total_arquivos": 150,
   "arquivos": [
     {
       "arquivo": ".gitignore",
@@ -11,18 +11,18 @@
     },
     {
       "arquivo": "base_cerebro.json",
-      "tamanho_bytes": 89244,
-      "sha256": "451737ffcffeaf881f6996c2aed664d38df1dc5c2309ae2282e0b3e541125614"
+      "tamanho_bytes": 147883,
+      "sha256": "d019cd0d7adaaf3a1f3e6d5409a7d2b73cf42e624e5156763c13b2443da8e805"
     },
     {
       "arquivo": "cerebro.db",
-      "tamanho_bytes": 98304,
-      "sha256": "61fab390fd37e9f70407df05b0e6216e6ca1b53e072358914fa89d567651c1f1"
+      "tamanho_bytes": 147456,
+      "sha256": "2d8889b509da50f5fa2275ef514777f5e21c150c093b02bcdc72fb9ce7759fad"
     },
     {
       "arquivo": "dados/catalogo_cerebro.csv",
-      "tamanho_bytes": 13406,
-      "sha256": "1fe5d7ad7a19e7c77c54f0539c8c2976ee76d96c388b60a8c9b0bf401c7519b8"
+      "tamanho_bytes": 23513,
+      "sha256": "6fd14360c84624fabb07514ce29e9e0bb3bf1515352370dfa87ffeb86d660456"
     },
     {
       "arquivo": "dados/importacoes/autossuficiencia_e_resiliencia_01.json",
@@ -33,6 +33,26 @@
       "arquivo": "dados/importacoes/conferencia_geral_e_profecias_01.json",
       "tamanho_bytes": 2108,
       "sha256": "2bc22eb5b0a59906af8f80b20a09b9f85c900e2de78077fea90ea6f8e68a9c44"
+    },
+    {
+      "arquivo": "dados/importacoes/escrituras_biblia_01.json",
+      "tamanho_bytes": 2015,
+      "sha256": "089b9d8e298e6c385d93216620466eaa039ce939a7376aad126329ef7acd152f"
+    },
+    {
+      "arquivo": "dados/importacoes/escrituras_doutrina_e_convenios_01.json",
+      "tamanho_bytes": 1012,
+      "sha256": "60f75bc2beb82ef2f01520ea9f80ecf5797178a3cfcbfeb318eb569b6dfafdbb"
+    },
+    {
+      "arquivo": "dados/importacoes/escrituras_livro_de_mormon_01.json",
+      "tamanho_bytes": 1991,
+      "sha256": "5186c55c37c0a2a13ad4c4a105dd103e8b17467fa894522567c2f6e359472df7"
+    },
+    {
+      "arquivo": "dados/importacoes/escrituras_perola_de_grande_valor_01.json",
+      "tamanho_bytes": 1052,
+      "sha256": "25fa1057498877b400497a25df1e45e4e19cddafc8ec9a019d9f2c2e4e2757f6"
     },
     {
       "arquivo": "dados/importacoes/estudos_complementares_site_01.json",
@@ -70,6 +90,11 @@
       "sha256": "232f3665c679fcbbe19b811b2c7bf156fa9f4afd93b4de790569c6d4690be53e"
     },
     {
+      "arquivo": "dados/importacoes/liahona_antigas_e_atuais_06.json",
+      "tamanho_bytes": 1044,
+      "sha256": "c4f980e4f689b42a575fa6f4d139e0a0bc109379f528476e3b6fea3cdab8cb25"
+    },
+    {
       "arquivo": "dados/importacoes/livros_obras_padrao_01.json",
       "tamanho_bytes": 4214,
       "sha256": "632afe9fe0ec5969b59c7e029366bd8e063ba6d8193fa7891f0ea16ffbdc3fb3"
@@ -90,9 +115,19 @@
       "sha256": "0e866837deeaf761297913c855d5b7f0cff515bba3be26f9a7e61f4cd834bd4a"
     },
     {
+      "arquivo": "dados/importacoes/livros_obras_padrao_05.json",
+      "tamanho_bytes": 993,
+      "sha256": "c25a44e9c0780dfe68904b4bcf5ab578835faaf726301d9feaaf14e169c4f242"
+    },
+    {
       "arquivo": "dados/importacoes/manuais_templo_e_historia_01.json",
       "tamanho_bytes": 2004,
       "sha256": "e51e1238b50390ee517d5687d27d16b9af409369887d826b5d0fffba14b3187d"
+    },
+    {
+      "arquivo": "dados/importacoes/memoria_escrituras_lote_01.json",
+      "tamanho_bytes": 46164,
+      "sha256": "95b13a2682b22159992b36f7d6d30e1143e69a75858408906edd7b81b0daef40"
     },
     {
       "arquivo": "dados/importacoes/profecias_e_sinais_tempos_01.json",
@@ -195,6 +230,11 @@
       "sha256": "5dad942376d4810a012929e584f35959209ddd20cb908efefaa1061f7efef613"
     },
     {
+      "arquivo": "dados/importacoes/ultimos_dias_preparo_e_paz_03.json",
+      "tamanho_bytes": 1016,
+      "sha256": "992a1ae617b17c562642aadc085b95b16b16f9ff08e0825d1fc37bb9660db403"
+    },
+    {
       "arquivo": "dados/audio_roteiros/UD-P01-001_roteiro.txt",
       "tamanho_bytes": 1329,
       "sha256": "2257d961c39d69463999ebd4ffb948e5797bb1630e0fffd141485aad0380f6c7"
@@ -256,8 +296,8 @@
     },
     {
       "arquivo": "dados/exportacoes_pdf/catalogo_memorias_maia.pdf",
-      "tamanho_bytes": 25004,
-      "sha256": "d3d241e26752108bc4d2e67667afbb0f7b8296b374d72d0ade633c90967454ae"
+      "tamanho_bytes": 42806,
+      "sha256": "482876e213e46240e8f74aa4023a802c499ad1e0d9ba1fc68a44123a7dd07d67"
     },
     {
       "arquivo": "dados/exportacoes_pdf/dossie_ultimos_dias.pdf",
@@ -285,6 +325,11 @@
       "sha256": "c2b968d3e7391d4fced048c7d90045ada8767feb2dafa9604d67b35d1bc217db"
     },
     {
+      "arquivo": "dados/backups/backup_cerebro_maia_20261205_204507.tar.gz",
+      "tamanho_bytes": 2347917,
+      "sha256": "8399b0fef1fcb32d8d04d2db86341c1ee115e561c908b5c126d8216d7de887ae"
+    },
+    {
       "arquivo": "motor_go/buscar_memoria",
       "tamanho_bytes": 4074248,
       "sha256": "e0f40bce10adba0db405e66e2e1ddb4e85f455112ba375f2c684b6ab2fc7ac28"
@@ -306,33 +351,33 @@
     },
     {
       "arquivo": "backend/app/acervo/livro_de_mormon/indice_itens.json",
-      "tamanho_bytes": 4312,
-      "sha256": "7014352a668221ac9f2d6ae5242a09dde65a346428dc427536f80a01dc241744"
+      "tamanho_bytes": 16971,
+      "sha256": "8f10669bbdc4e23dd0a5bae59d121e9954b0153885efd6224e2a7c9aad98f27c"
     },
     {
       "arquivo": "backend/app/acervo/velho_testamento/indice_itens.json",
-      "tamanho_bytes": 1070,
-      "sha256": "33fd7e4b0a0df7022e26a79df08801c265dcc72003012b13652c67563a2a2b7d"
+      "tamanho_bytes": 12008,
+      "sha256": "05244833329eb7ae932887dcdc16ba154e1f295fadeb092140b0424783e094eb"
     },
     {
       "arquivo": "backend/app/acervo/novo_testamento/indice_itens.json",
-      "tamanho_bytes": 6471,
-      "sha256": "219770b766ae035d3eaf4c465c347eb09801d1057d5a91f2c7201937c3903180"
+      "tamanho_bytes": 17435,
+      "sha256": "e66c8ba7df8bf78dbcfbe67c7aeb9e88d07edb6094d2d2a42f40ca0a31bb941f"
     },
     {
       "arquivo": "backend/app/acervo/perola_de_grande_valor/indice_itens.json",
-      "tamanho_bytes": 1108,
-      "sha256": "406ba8394e42825f0d1a8ece536e603068b5d8a3d5b17dc25173781555326f0f"
+      "tamanho_bytes": 12124,
+      "sha256": "46083305d74ca6bf32ca6d86947048d62a928f7ad6ba5918098ef152227ec2fd"
     },
     {
       "arquivo": "backend/app/acervo/doutrina_e_convenios/indice_itens.json",
-      "tamanho_bytes": 5439,
-      "sha256": "ebecf37615ef3ca3c0fb9d848397a927a9bc5f4636039994b671383bb35507d7"
+      "tamanho_bytes": 16329,
+      "sha256": "16521e66551b8de23d835e09a60070b573945a5e158a80fcc11c93c808277d67"
     },
     {
       "arquivo": "backend/app/acervo/liahona/indice_itens.json",
-      "tamanho_bytes": 12123,
-      "sha256": "563d58bf052912acf28c9e8898f72be2072cc3a5363279ce583b89f305dac34d"
+      "tamanho_bytes": 13222,
+      "sha256": "9c86b554d04d8b7045fb30fc86b7edb524ed38aea8e9eacbe80db188b89cab5b"
     },
     {
       "arquivo": "backend/app/acervo/hinos/indice_itens.json",
@@ -346,8 +391,8 @@
     },
     {
       "arquivo": "backend/app/acervo/ultimos_dias/indice_itens.json",
-      "tamanho_bytes": 57720,
-      "sha256": "bf6edd181fb7cc209186ad7758860c247f9fbd0df4651bc5f6fcfae8a2542fe2"
+      "tamanho_bytes": 58793,
+      "sha256": "58787063481eefbdeaaa394b12ae552075ddb61229aa7716396b3f8a9933439e"
     },
     {
       "arquivo": "cerebro_py/acervo_organizador.py",
@@ -368,6 +413,11 @@
       "arquivo": "cerebro_py/auditoria_fases.py",
       "tamanho_bytes": 4154,
       "sha256": "d9b983bf176d3971eefbe63edc368c13299c8b7bf261c014829e816850bed8e3"
+    },
+    {
+      "arquivo": "cerebro_py/busca_inteligente_sinonimos.py",
+      "tamanho_bytes": 3720,
+      "sha256": "7bf87fc1e0350cc6a7c108a1b8de5b8110cf6661b1aa83399ba153df4447ad88"
     },
     {
       "arquivo": "cerebro_py/buscador_avancado.py",
@@ -490,6 +540,11 @@
       "sha256": "67180468f78e2376a23ffbd56b73cebbc2c04102f262cc2194c127d667a21908"
     },
     {
+      "arquivo": "cerebro_py/gerador_memoria_escrituras.py",
+      "tamanho_bytes": 5714,
+      "sha256": "7fee958613762daae0df8e10e2335dcaabe4bfe1d4ffcdab87f9dff545218772"
+    },
+    {
       "arquivo": "cerebro_py/gerador_pdf_aula.py",
       "tamanho_bytes": 6056,
       "sha256": "786efccbb59799949071ae3bfe0347a7afd839f42dccf9dc167b860e72d14cfc"
@@ -543,6 +598,11 @@
       "arquivo": "cerebro_py/manifesto_arquivos_github.py",
       "tamanho_bytes": 2047,
       "sha256": "7642c1d4dd68124d2dd9ab417a981fb4e9ec57188007146a3fd517333be9076f"
+    },
+    {
+      "arquivo": "cerebro_py/memoria_pesquisas_maia.py",
+      "tamanho_bytes": 2509,
+      "sha256": "7096f318bd710661af08a4361e1476c79ad58757c2f1277c86500e58237d9f20"
     },
     {
       "arquivo": "cerebro_py/menu_rapido.py",
@@ -645,6 +705,11 @@
       "sha256": "f9b2cb51d41f5294df1cfa3c002bbc82277d9892450d2643179112c02f2cf01d"
     },
     {
+      "arquivo": "scripts/buscar_e_memorizar.sh",
+      "tamanho_bytes": 122,
+      "sha256": "a063cc943e38df6b8c21db83395947738c82156b5b9d783bb9926addd07e1af6"
+    },
+    {
       "arquivo": "scripts/ciclo_cerebro.sh",
       "tamanho_bytes": 254,
       "sha256": "fc2eed2605c2ff598911e5f2a6dc271426e259892df62a2c3c3482500a3422c6"
@@ -658,6 +723,11 @@
       "arquivo": "scripts/compositor_maia.sh",
       "tamanho_bytes": 124,
       "sha256": "64c0a965afb68604b00cc8ec04281763ede40d39925618ed536bba359c7f1810"
+    },
+    {
+      "arquivo": "scripts/expandir_escrituras.sh",
+      "tamanho_bytes": 213,
+      "sha256": "2f527a53f5c48f9c42e82999ae204c364b006f4854ab2c421634f6fc17d5dfb7"
     },
     {
       "arquivo": "scripts/fluxo_github_rapido.sh",

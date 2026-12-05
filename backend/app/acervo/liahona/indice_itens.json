@@ -200,6 +200,26 @@
     "arquivo_origem": "liahona_antigas_e_atuais_05.json"
   },
   {
+    "id": "LIAH-COMP-006",
+    "area": "A Liahona (Edições Anteriores e Atuais)",
+    "tema": "Oração Sincera, Escuta Espiritual e Direção na Revista A Liahona",
+    "referencia": "Enos 1:4-8 e Revista A Liahona",
+    "resumo_escritura": "Buscar a Deus com sinceridade, perseverança e coração aberto traz paz, perdão e clareza espiritual.",
+    "valor_principio": "A oração real não é apenas pedir coisas; é alinhar o coração e aprender a ouvir.",
+    "ultimos_dias": "Nos últimos dias, manter a comunicação constante com Deus ajuda a não caminhar sozinho em meio às dúvidas.",
+    "discursos": [
+      "Mensagens antigas e recentes da revista A Liahona em português sobre oração e revelação pessoal."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/enos/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=oracao+sincera+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_06.json"
+  },
+  {
     "id": "REV-JOV-001",
     "area": "Para a Força dos Jovens e Liahona",
     "tema": "Escolhas, Identidade em Cristo e Coragem Moral",

@@ -1,5 +1,25 @@
 [
   {
+    "id": "ESC-BIB-002",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Ministério de Jesus Cristo, Fé, Amor e Paz Verdadeira",
+    "referencia": "Mateus 5:14-16; João 14:27; 1 Coríntios 13:1-13",
+    "resumo_escritura": "Jesus Cristo ensina a amar, perdoar, ser luz e oferece uma paz que não depende das circunstâncias externas.",
+    "valor_principio": "A caridade e a paz de Cristo transformam atitudes diárias e fortalecem os relacionamentos.",
+    "ultimos_dias": "Nos últimos dias, cultivar caridade genuína e paz interior ajuda a não endurecer o coração.",
+    "discursos": [
+      "Estudos do Novo Testamento, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/13?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=1+corintios+13+caridade+novo+testamento+portugues"
+    ],
+    "arquivo_origem": "escrituras_biblia_01.json"
+  },
+  {
     "id": "HIST-RST-001",
     "area": "História da Restauração e Testemunho",
     "tema": "Buscar a Verdade com Sinceridade e Cultivar o Testemunho",
@@ -98,6 +118,196 @@
       "https://www.youtube.com/results?search_query=a+familia+proclamacao+ao+mundo+portugues"
     ],
     "arquivo_origem": "livros_obras_padrao_03.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0002",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Arrependimento e Recomeço — Estudo em Mateus",
+    "referencia": "Mateus (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre arrependimento e recomeço com base em Mateus no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Reconhecer falhas e recomeçar com humildade renova a paz e o crescimento.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho contínuo de renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Arrependimento e Recomeço)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Arrependimento+e+Recomeço+Mateus+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0007",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Sabedoria, Estudo e Discernimento — Estudo em Marcos",
+    "referencia": "Marcos (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre sabedoria, estudo e discernimento com base em Marcos no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Buscar luz com humildade e reflexão ajuda a avaliar ideias com clareza.",
+    "ultimos_dias": "Nos últimos dias, o discernimento protege contra enganos, exageros e confusão.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Sabedoria, Estudo e Discernimento)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Sabedoria,+Estudo+e+Discernimento+Marcos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0012",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Paz em Meio às Provas — Estudo em Lucas",
+    "referencia": "Lucas (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre paz em meio às provas com base em Lucas no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Firmar o alicerce em Cristo traz estabilidade mesmo quando surgem tempestades.",
+    "ultimos_dias": "Nos últimos dias, a paz interior é uma proteção real contra o medo e a ansiedade.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Paz em Meio às Provas)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Paz+em+Meio+às+Provas+Lucas+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0017",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Coligação, Luz e Testemunho — Estudo em João",
+    "referencia": "João (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre coligação, luz e testemunho com base em João no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Compartilhar luz com simplicidade e bondade convida outras pessoas à esperança.",
+    "ultimos_dias": "Nos últimos dias, a coligação reúne corações que buscam verdade, paz e propósito.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Coligação, Luz e Testemunho)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Coligação,+Luz+e+Testemunho+João+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0022",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Guarda de Convênios e Integridade — Estudo em Romanos",
+    "referencia": "Romanos (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre guarda de convênios e integridade com base em Romanos no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Cumprir compromissos com honestidade e constância constrói confiança duradoura.",
+    "ultimos_dias": "Nos últimos dias, a integridade ajuda a não se desviar diante de pressões fáceis.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Guarda de Convênios e Integridade)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Guarda+de+Convênios+e+Integridade+Romanos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0027",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Arrependimento e Recomeço — Estudo em Efésios",
+    "referencia": "Efésios (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre arrependimento e recomeço com base em Efésios no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Reconhecer falhas e recomeçar com humildade renova a paz e o crescimento.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho contínuo de renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Arrependimento e Recomeço)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Arrependimento+e+Recomeço+Efésios+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0032",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Sabedoria, Estudo e Discernimento — Estudo em Tiago",
+    "referencia": "Tiago (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre sabedoria, estudo e discernimento com base em Tiago no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Buscar luz com humildade e reflexão ajuda a avaliar ideias com clareza.",
+    "ultimos_dias": "Nos últimos dias, o discernimento protege contra enganos, exageros e confusão.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Sabedoria, Estudo e Discernimento)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Sabedoria,+Estudo+e+Discernimento+Tiago+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0037",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Paz em Meio às Provas — Estudo em Mateus",
+    "referencia": "Mateus (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre paz em meio às provas com base em Mateus no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Firmar o alicerce em Cristo traz estabilidade mesmo quando surgem tempestades.",
+    "ultimos_dias": "Nos últimos dias, a paz interior é uma proteção real contra o medo e a ansiedade.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Paz em Meio às Provas)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Paz+em+Meio+às+Provas+Mateus+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0042",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Coligação, Luz e Testemunho — Estudo em Marcos",
+    "referencia": "Marcos (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre coligação, luz e testemunho com base em Marcos no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Compartilhar luz com simplicidade e bondade convida outras pessoas à esperança.",
+    "ultimos_dias": "Nos últimos dias, a coligação reúne corações que buscam verdade, paz e propósito.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Coligação, Luz e Testemunho)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Coligação,+Luz+e+Testemunho+Marcos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-NT-01-0047",
+    "area": "Bíblia — Novo Testamento",
+    "tema": "Guarda de Convênios e Integridade — Estudo em Lucas",
+    "referencia": "Lucas (Estudo de Bíblia — Novo Testamento)",
+    "resumo_escritura": "Estudo temático sobre guarda de convênios e integridade com base em Lucas no acervo de Bíblia — Novo Testamento.",
+    "valor_principio": "Cumprir compromissos com honestidade e constância constrói confiança duradoura.",
+    "ultimos_dias": "Nos últimos dias, a integridade ajuda a não se desviar diante de pressões fáceis.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Guarda de Convênios e Integridade)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Guarda+de+Convênios+e+Integridade+Lucas+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
   },
   {
     "id": "REV-AMI-001",

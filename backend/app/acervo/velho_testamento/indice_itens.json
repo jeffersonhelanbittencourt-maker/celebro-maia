@@ -1,5 +1,25 @@
 [
   {
+    "id": "ESC-BIB-001",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Criação, Ordem, Alianças e Fidelidade de Deus",
+    "referencia": "Gênesis 1:1-27; Gênesis 12:1-3; Salmos 23:1-6",
+    "resumo_escritura": "Deus cria com propósito e ordem, estabelece alianças duradouras e guia como pastor quem confia nEle.",
+    "valor_principio": "Confiança e ordem ajudam a atravessar caminhos difíceis com calma e direção.",
+    "ultimos_dias": "Nos últimos dias, lembrar as alianças e a fidelidade do Senhor sustenta a fé mesmo diante de pressões.",
+    "discursos": [
+      "Estudos da Bíblia, Velho Testamento, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/23?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=salmo+23+e+aliancas+velho+testamento+portugues"
+    ],
+    "arquivo_origem": "escrituras_biblia_01.json"
+  },
+  {
     "id": "LIV-VT-001",
     "area": "Velho Testamento",
     "tema": "Velho Testamento: Alianças, Profecias e Livramento Divino",
@@ -18,5 +38,195 @@
       "https://www.youtube.com/results?search_query=velho+testamento+aliancas+profecias+portugues"
     ],
     "arquivo_origem": "livros_obras_padrao_02.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0001",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Fé em Jesus Cristo — Estudo em Gênesis",
+    "referencia": "Gênesis (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Gênesis no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Gênesis+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0006",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Esperança e Perseverança — Estudo em Êxodo",
+    "referencia": "Êxodo (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Êxodo no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Êxodo+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0011",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Oração e Escuta Espiritual — Estudo em Salmos",
+    "referencia": "Salmos (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em Salmos no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+Salmos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0016",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "União no Lar e Gratidão — Estudo em Provérbios",
+    "referencia": "Provérbios (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em Provérbios no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+Provérbios+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0021",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Isaías",
+    "referencia": "Isaías (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Isaías no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Isaías+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0026",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Fé em Jesus Cristo — Estudo em Malaquias",
+    "referencia": "Malaquias (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Malaquias no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Malaquias+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0031",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Esperança e Perseverança — Estudo em Gênesis",
+    "referencia": "Gênesis (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Gênesis no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Gênesis+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0036",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Oração e Escuta Espiritual — Estudo em Êxodo",
+    "referencia": "Êxodo (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em Êxodo no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+Êxodo+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0041",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "União no Lar e Gratidão — Estudo em Salmos",
+    "referencia": "Salmos (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em Salmos no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+Salmos+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-BIB-VT-01-0046",
+    "area": "Bíblia — Velho Testamento",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Provérbios",
+    "referencia": "Provérbios (Estudo de Bíblia — Velho Testamento)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Provérbios no acervo de Bíblia — Velho Testamento.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Provérbios+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
   }
 ]

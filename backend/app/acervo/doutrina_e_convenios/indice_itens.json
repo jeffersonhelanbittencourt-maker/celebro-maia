@@ -20,6 +20,26 @@
     "arquivo_origem": "autossuficiencia_e_resiliencia_01.json"
   },
   {
+    "id": "ESC-DC-001",
+    "area": "Doutrina e Convênios",
+    "tema": "Revelação, Diligência, Luz e Preparação Espiritual",
+    "referencia": "D&C 1:37-38; D&C 8:2-3; D&C 88:63",
+    "resumo_escritura": "Buscar o Senhor com diligência e atenção espiritual traz luz, paz à mente e direção em momentos de dúvida.",
+    "valor_principio": "Aproximar-se de Deus com sinceridade atrai maior clareza e discernimento.",
+    "ultimos_dias": "Doutrina e Convênios trata diretamente da dispensação dos últimos dias e da preparação para o futuro.",
+    "discursos": [
+      "Estudos de Doutrina e Convênios, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=doutrina+e+convenios+88+63+aproximai+vos+de+mim+portugues"
+    ],
+    "arquivo_origem": "escrituras_doutrina_e_convenios_01.json"
+  },
+  {
     "id": "LIV-DC-001",
     "area": "Doutrina e Convênios",
     "tema": "Doutrina e Convênios: Revelação, Ordem e Preparação",
@@ -98,5 +118,195 @@
       "https://www.youtube.com/results?search_query=templo+e+historia+da+familia+portugues"
     ],
     "arquivo_origem": "manuais_templo_e_historia_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0004",
+    "area": "Doutrina e Convênios",
+    "tema": "Paz em Meio às Provas — Estudo em D&C 1",
+    "referencia": "D&C 1 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre paz em meio às provas com base em D&C 1 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Firmar o alicerce em Cristo traz estabilidade mesmo quando surgem tempestades.",
+    "ultimos_dias": "Nos últimos dias, a paz interior é uma proteção real contra o medo e a ansiedade.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Paz em Meio às Provas)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Paz+em+Meio+às+Provas+D&C+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0009",
+    "area": "Doutrina e Convênios",
+    "tema": "Coligação, Luz e Testemunho — Estudo em D&C 8",
+    "referencia": "D&C 8 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre coligação, luz e testemunho com base em D&C 8 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Compartilhar luz com simplicidade e bondade convida outras pessoas à esperança.",
+    "ultimos_dias": "Nos últimos dias, a coligação reúne corações que buscam verdade, paz e propósito.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Coligação, Luz e Testemunho)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Coligação,+Luz+e+Testemunho+D&C+8+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0014",
+    "area": "Doutrina e Convênios",
+    "tema": "Guarda de Convênios e Integridade — Estudo em D&C 19",
+    "referencia": "D&C 19 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre guarda de convênios e integridade com base em D&C 19 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Cumprir compromissos com honestidade e constância constrói confiança duradoura.",
+    "ultimos_dias": "Nos últimos dias, a integridade ajuda a não se desviar diante de pressões fáceis.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Guarda de Convênios e Integridade)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Guarda+de+Convênios+e+Integridade+D&C+19+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0019",
+    "area": "Doutrina e Convênios",
+    "tema": "Arrependimento e Recomeço — Estudo em D&C 45",
+    "referencia": "D&C 45 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre arrependimento e recomeço com base em D&C 45 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Reconhecer falhas e recomeçar com humildade renova a paz e o crescimento.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho contínuo de renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Arrependimento e Recomeço)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Arrependimento+e+Recomeço+D&C+45+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0024",
+    "area": "Doutrina e Convênios",
+    "tema": "Sabedoria, Estudo e Discernimento — Estudo em D&C 82",
+    "referencia": "D&C 82 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre sabedoria, estudo e discernimento com base em D&C 82 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Buscar luz com humildade e reflexão ajuda a avaliar ideias com clareza.",
+    "ultimos_dias": "Nos últimos dias, o discernimento protege contra enganos, exageros e confusão.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Sabedoria, Estudo e Discernimento)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Sabedoria,+Estudo+e+Discernimento+D&C+82+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0029",
+    "area": "Doutrina e Convênios",
+    "tema": "Paz em Meio às Provas — Estudo em D&C 88",
+    "referencia": "D&C 88 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre paz em meio às provas com base em D&C 88 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Firmar o alicerce em Cristo traz estabilidade mesmo quando surgem tempestades.",
+    "ultimos_dias": "Nos últimos dias, a paz interior é uma proteção real contra o medo e a ansiedade.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Paz em Meio às Provas)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Paz+em+Meio+às+Provas+D&C+88+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0034",
+    "area": "Doutrina e Convênios",
+    "tema": "Coligação, Luz e Testemunho — Estudo em D&C 121",
+    "referencia": "D&C 121 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre coligação, luz e testemunho com base em D&C 121 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Compartilhar luz com simplicidade e bondade convida outras pessoas à esperança.",
+    "ultimos_dias": "Nos últimos dias, a coligação reúne corações que buscam verdade, paz e propósito.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Coligação, Luz e Testemunho)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Coligação,+Luz+e+Testemunho+D&C+121+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0039",
+    "area": "Doutrina e Convênios",
+    "tema": "Guarda de Convênios e Integridade — Estudo em D&C 1",
+    "referencia": "D&C 1 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre guarda de convênios e integridade com base em D&C 1 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Cumprir compromissos com honestidade e constância constrói confiança duradoura.",
+    "ultimos_dias": "Nos últimos dias, a integridade ajuda a não se desviar diante de pressões fáceis.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Guarda de Convênios e Integridade)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Guarda+de+Convênios+e+Integridade+D&C+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0044",
+    "area": "Doutrina e Convênios",
+    "tema": "Arrependimento e Recomeço — Estudo em D&C 8",
+    "referencia": "D&C 8 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre arrependimento e recomeço com base em D&C 8 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Reconhecer falhas e recomeçar com humildade renova a paz e o crescimento.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho contínuo de renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Arrependimento e Recomeço)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Arrependimento+e+Recomeço+D&C+8+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-DOC-COV-01-0049",
+    "area": "Doutrina e Convênios",
+    "tema": "Sabedoria, Estudo e Discernimento — Estudo em D&C 19",
+    "referencia": "D&C 19 (Estudo de Doutrina e Convênios)",
+    "resumo_escritura": "Estudo temático sobre sabedoria, estudo e discernimento com base em D&C 19 no acervo de Doutrina e Convênios.",
+    "valor_principio": "Buscar luz com humildade e reflexão ajuda a avaliar ideias com clareza.",
+    "ultimos_dias": "Nos últimos dias, o discernimento protege contra enganos, exageros e confusão.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Sabedoria, Estudo e Discernimento)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Sabedoria,+Estudo+e+Discernimento+D&C+19+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
   }
 ]

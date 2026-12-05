@@ -1,5 +1,45 @@
 [
   {
+    "id": "ESC-BOM-001",
+    "area": "Livro de Mórmon",
+    "tema": "Firmeza em Cristo, Esperança Viva e Caridade",
+    "referencia": "1 Néfi 3:7; 2 Néfi 31:20; Morôni 7:45-48",
+    "resumo_escritura": "O Livro de Mórmon convida a agir com fé, avançar com firmeza em Cristo e cultivar esperança e caridade puras.",
+    "valor_principio": "Dar o passo possível com fé abre caminho para o entendimento e a força espiritual.",
+    "ultimos_dias": "Nos últimos dias, o Livro de Mórmon funciona como âncora doutrinária e guia diário de discipulado.",
+    "discursos": [
+      "Estudos do Livro de Mórmon, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/31?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=livro+de+mormon+1+nefi+3+7+portugues"
+    ],
+    "arquivo_origem": "escrituras_livro_de_mormon_01.json"
+  },
+  {
+    "id": "ESC-BOM-002",
+    "area": "Livro de Mórmon",
+    "tema": "Serviço ao Próximo, Memória Espiritual e Confiança",
+    "referencia": "Mosias 2:17; Mosias 18:8-10; Alma 37:35-37",
+    "resumo_escritura": "Servir ao próximo é servir a Deus, guardar a memória das bênçãos fortalece a fé e a humildade traz direção.",
+    "valor_principio": "Lembrar o que já nos sustentou ajuda a enfrentar desafios atuais com mais gratidão e firmeza.",
+    "ultimos_dias": "Nos últimos dias, o serviço prático e a memória espiritual unem pessoas e fortalecem comunidades.",
+    "discursos": [
+      "Mensagens sobre Mosias e Alma no Livro de Mórmon, Vem, e Segue-Me e A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=mosias+2+17+servir+ao+proximo+portugues"
+    ],
+    "arquivo_origem": "escrituras_livro_de_mormon_01.json"
+  },
+  {
     "id": "EST-COMP-001",
     "area": "Estudos do Evangelho e Vida Cristã",
     "tema": "Fé em Jesus Cristo, Arrependimento e Recomeço Diário",
@@ -60,6 +100,26 @@
     "arquivo_origem": "livros_obras_padrao_03.json"
   },
   {
+    "id": "LIV-OBR-005",
+    "area": "Escrituras e Obras-Padrão",
+    "tema": "Perseverança, Caridade e Crescimento Passo a Passo",
+    "referencia": "2 Néfi 31:20 e Morôni 7:45-48",
+    "resumo_escritura": "Avançar com firmeza em Cristo, tendo perfeita esperança e caridade, conduz à paz duradoura e à vida eterna.",
+    "valor_principio": "Crescer não exige perfeição imediata, mas disposição diária para amar melhor e seguir adiante.",
+    "ultimos_dias": "Nos últimos dias, a caridade e a paciência ajudam a manter a humanidade e a esperança vivas.",
+    "discursos": [
+      "Estudos das Obras-Padrão, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/31?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/7?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=caridade+e+perseveranca+escrituras+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_05.json"
+  },
+  {
     "id": "MAN-GER-001",
     "area": "Manual Geral e Ministrar",
     "tema": "Ministrar com Amor, Escuta Atenta e Serviço Prático",
@@ -78,5 +138,195 @@
       "https://www.youtube.com/results?search_query=ministrar+como+cristo+manual+geral+portugues"
     ],
     "arquivo_origem": "manuais_templo_e_historia_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0003",
+    "area": "Livro de Mórmon",
+    "tema": "Oração e Escuta Espiritual — Estudo em 1 Néfi",
+    "referencia": "1 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em 1 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+1+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0008",
+    "area": "Livro de Mórmon",
+    "tema": "União no Lar e Gratidão — Estudo em 2 Néfi",
+    "referencia": "2 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em 2 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+2+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0013",
+    "area": "Livro de Mórmon",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Jacó",
+    "referencia": "Jacó (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Jacó no acervo de Livro de Mórmon.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Jacó+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0018",
+    "area": "Livro de Mórmon",
+    "tema": "Fé em Jesus Cristo — Estudo em Mosias",
+    "referencia": "Mosias (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Mosias no acervo de Livro de Mórmon.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Mosias+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0023",
+    "area": "Livro de Mórmon",
+    "tema": "Esperança e Perseverança — Estudo em Alma",
+    "referencia": "Alma (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Alma no acervo de Livro de Mórmon.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Alma+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0028",
+    "area": "Livro de Mórmon",
+    "tema": "Oração e Escuta Espiritual — Estudo em Helamã",
+    "referencia": "Helamã (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em Helamã no acervo de Livro de Mórmon.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+Helamã+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0033",
+    "area": "Livro de Mórmon",
+    "tema": "União no Lar e Gratidão — Estudo em 3 Néfi",
+    "referencia": "3 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em 3 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+3+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0038",
+    "area": "Livro de Mórmon",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Morôni",
+    "referencia": "Morôni (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Morôni no acervo de Livro de Mórmon.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Morôni+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0043",
+    "area": "Livro de Mórmon",
+    "tema": "Fé em Jesus Cristo — Estudo em 1 Néfi",
+    "referencia": "1 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em 1 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+1+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-LIV-BOM-01-0048",
+    "area": "Livro de Mórmon",
+    "tema": "Esperança e Perseverança — Estudo em 2 Néfi",
+    "referencia": "2 Néfi (Estudo de Livro de Mórmon)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em 2 Néfi no acervo de Livro de Mórmon.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+2+Néfi+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
   }
 ]

@@ -1,5 +1,25 @@
 [
   {
+    "id": "ESC-PGV-001",
+    "area": "Pérola de Grande Valor",
+    "tema": "Propósito Eterno, Busca de Luz e Visão da Criação",
+    "referencia": "Moisés 1:39; Abraão 3:22-25; Joseph Smith — História 1:11-20",
+    "resumo_escritura": "A obra e a glória de Deus envolvem a imortalidade e a vida eterna, enquanto a busca sincera abre portas para luz e entendimento.",
+    "valor_principio": "Conhecer o propósito maior dá sentido às escolhas e ajuda a não desanimar diante de perguntas difíceis.",
+    "ultimos_dias": "Nos últimos dias, uma visão ampla e eterna ajuda a manter o foco além das distrações do momento.",
+    "discursos": [
+      "Estudos da Pérola de Grande Valor, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=moises+1+39+e+abraao+3+portugues"
+    ],
+    "arquivo_origem": "escrituras_perola_de_grande_valor_01.json"
+  },
+  {
     "id": "LIV-PGV-001",
     "area": "Pérola de Grande Valor",
     "tema": "Pérola de Grande Valor: Propósito Eterno e Visão da Criação",
@@ -18,5 +38,195 @@
       "https://www.youtube.com/results?search_query=perola+de+grande+valor+moises+abraao+portugues"
     ],
     "arquivo_origem": "livros_obras_padrao_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0005",
+    "area": "Pérola de Grande Valor",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Moisés 1",
+    "referencia": "Moisés 1 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Moisés 1 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Moisés+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0010",
+    "area": "Pérola de Grande Valor",
+    "tema": "Fé em Jesus Cristo — Estudo em Moisés 7",
+    "referencia": "Moisés 7 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Moisés 7 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Moisés+7+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0015",
+    "area": "Pérola de Grande Valor",
+    "tema": "Esperança e Perseverança — Estudo em Abraão 3",
+    "referencia": "Abraão 3 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Abraão 3 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Abraão+3+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0020",
+    "area": "Pérola de Grande Valor",
+    "tema": "Oração e Escuta Espiritual — Estudo em JS—História 1",
+    "referencia": "JS—História 1 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em JS—História 1 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+JS—História+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0025",
+    "area": "Pérola de Grande Valor",
+    "tema": "União no Lar e Gratidão — Estudo em Regras de Fé",
+    "referencia": "Regras de Fé (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em Regras de Fé no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+Regras+de+Fé+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0030",
+    "area": "Pérola de Grande Valor",
+    "tema": "Caridade e Serviço ao Próximo — Estudo em Moisés 1",
+    "referencia": "Moisés 1 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre caridade e serviço ao próximo com base em Moisés 1 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Amar, perdoar e ajudar de forma prática aproxima as pessoas e edifica o lar.",
+    "ultimos_dias": "Nos últimos dias, o serviço sincero mantém viva a compaixão em tempos frios ou apressados.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Caridade e Serviço ao Próximo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Caridade+e+Serviço+ao+Próximo+Moisés+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0035",
+    "area": "Pérola de Grande Valor",
+    "tema": "Fé em Jesus Cristo — Estudo em Moisés 7",
+    "referencia": "Moisés 7 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre fé em jesus cristo com base em Moisés 7 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "A fé sincera impulsiona escolhas firmes e confiança no futuro.",
+    "ultimos_dias": "Nos últimos dias, a fé ativa mantém o discípulo firme mesmo quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Fé em Jesus Cristo)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Fé+em+Jesus+Cristo+Moisés+7+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0040",
+    "area": "Pérola de Grande Valor",
+    "tema": "Esperança e Perseverança — Estudo em Abraão 3",
+    "referencia": "Abraão 3 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre esperança e perseverança com base em Abraão 3 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Manter o olhar na esperança e avançar um passo de cada vez evita o desânimo.",
+    "ultimos_dias": "Nos últimos dias, a perseverança paciente sustenta o ritmo mesmo em processos longos.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Esperança e Perseverança)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Esperança+e+Perseverança+Abraão+3+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0045",
+    "area": "Pérola de Grande Valor",
+    "tema": "Oração e Escuta Espiritual — Estudo em JS—História 1",
+    "referencia": "JS—História 1 (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre oração e escuta espiritual com base em JS—História 1 no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Conversar com Deus com sinceridade e atenção traz serenidade e clareza.",
+    "ultimos_dias": "Nos últimos dias, cultivar escuta espiritual ajuda a discernir o que realmente importa.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (Oração e Escuta Espiritual)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=Oração+e+Escuta+Espiritual+JS—História+1+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
+  },
+  {
+    "id": "MEM-PER-PGV-01-0050",
+    "area": "Pérola de Grande Valor",
+    "tema": "União no Lar e Gratidão — Estudo em Regras de Fé",
+    "referencia": "Regras de Fé (Estudo de Pérola de Grande Valor)",
+    "resumo_escritura": "Estudo temático sobre união no lar e gratidão com base em Regras de Fé no acervo de Pérola de Grande Valor.",
+    "valor_principio": "Cultivar paciência, gratidão e respeito no dia a dia fortalece laços essenciais.",
+    "ultimos_dias": "Nos últimos dias, um lar guiado por bons princípios oferece refúgio e equilíbrio.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona (União no Lar e Gratidão)."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=União+no+Lar+e+Gratidão+Regras+de+Fé+portugues"
+    ],
+    "arquivo_origem": "memoria_escrituras_lote_01.json"
   }
 ]
