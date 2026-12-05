@@ -1,8 +1,8 @@
 {
   "status": "manifesto_gerado",
-  "gerado_em": "2026-12-05T20:43:31",
+  "gerado_em": "2026-12-05T20:45:07",
   "repositorio_local": "/data/data/com.termux/files/home/projetos/maia-cerebro-hibrido",
-  "total_arquivos": 133,
+  "total_arquivos": 136,
   "arquivos": [
     {
       "arquivo": ".gitignore",
@@ -17,7 +17,7 @@
     {
       "arquivo": "cerebro.db",
       "tamanho_bytes": 98304,
-      "sha256": "8a7ead9ffeb8d8bddada2abcffddb70d45e1359edebf3749a3bf71ca97ec30a2"
+      "sha256": "61fab390fd37e9f70407df05b0e6216e6ca1b53e072358914fa89d567651c1f1"
     },
     {
       "arquivo": "dados/catalogo_cerebro.csv",
@@ -265,6 +265,11 @@
       "sha256": "34fe74283d5fa7a5b6731dcdd80b67318478fceb1c53eeb3de3d12e12726c29c"
     },
     {
+      "arquivo": "dados/imagens_geradas/arte_paz_liahona_e_ultimos_dias_vertical.png",
+      "tamanho_bytes": 29585,
+      "sha256": "a925204891e79d726dc8f71cac64a2c53488662d8558a0b386054ba3093991ee"
+    },
+    {
       "arquivo": "dados/backups/backup_cerebro_maia_20261205_203425.tar.gz",
       "tamanho_bytes": 2312615,
       "sha256": "c7a06babd5b7b461c59c3b99f6dc68ee6f6844eea58efa1507238f57cdad89db"
@@ -273,6 +278,11 @@
       "arquivo": "dados/backups/backup_cerebro_maia_20261205_204201.tar.gz",
       "tamanho_bytes": 2316522,
       "sha256": "d4beded1b198a4216831941a5a51eb6dacc197f960f395c919fc37dc11bccb0d"
+    },
+    {
+      "arquivo": "dados/backups/backup_cerebro_maia_20261205_204331.tar.gz",
+      "tamanho_bytes": 2319811,
+      "sha256": "c2b968d3e7391d4fced048c7d90045ada8767feb2dafa9604d67b35d1bc217db"
     },
     {
       "arquivo": "motor_go/buscar_memoria",
@@ -473,6 +483,11 @@
       "arquivo": "cerebro_py/gerador_banner_estudo.py",
       "tamanho_bytes": 2904,
       "sha256": "cd01f94e578411c0edbf0bb4e7de39f401d8f5b6f99e8ef6042a67f05b0f7363"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_imagem_melhorado.py",
+      "tamanho_bytes": 7290,
+      "sha256": "67180468f78e2376a23ffbd56b73cebbc2c04102f262cc2194c127d667a21908"
     },
     {
       "arquivo": "cerebro_py/gerador_pdf_aula.py",
