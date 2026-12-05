@@ -1,4 +1,11 @@
 id,area,tema,referencia,arquivo_origem
+LIAH-ANT-001,A Liahona (Edições Anteriores e Clássicas),A Liahona como Bússola Espiritual nas Edições Históricas,Alma 37:38-44 e Revista A Liahona (Edições Anteriores),liahona_antigas_e_atuais_01.json
+LIAH-ATU-001,A Liahona (Edições Recentes e Atuais),Mensagens Apostólicas e Foco em Cristo nas Edições Recentes da Liahona,Efésios 4:11-15 e Revista A Liahona (Edições Recentes),liahona_antigas_e_atuais_01.json
+LIAH-VSM-001,"A Liahona e Vem, e Segue-Me","Estudo no Lar e Conexão entre A Liahona e Vem, e Segue-Me","Deuteronômio 6:6-7 e Vem, e Segue-Me",liahona_antigas_e_atuais_01.json
+LIV-BOM-001,Livro de Mórmon,O Livro de Mórmon: A Pedra Angular e o Caminho da Fé,1 Néfi 19:23 e Morôni 7:25-26,livros_obras_padrao_01.json
+LIV-DC-001,Doutrina e Convênios,"Doutrina e Convênios: Revelação, Ordem e Preparação",D&C 1:37-38 e D&C 76:5-10,livros_obras_padrao_01.json
+LIV-PGV-001,Pérola de Grande Valor,Pérola de Grande Valor: Propósito Eterno e Visão da Criação,Moisés 1:39 e Abraão 3:22-25,livros_obras_padrao_01.json
+LIV-SANTOS-001,Santos e História da Igreja,Santos (História da Igreja): Fé em Meio a Desafios Reais,"Santos, Vol. 1-4 e D&C 121:7-8",livros_obras_padrao_01.json
 UD-P01-001,Últimos Dias e Preparação,"Vigilância, Serenidade e Preparação Espiritual",Mateus 24:4–14 e Doutrina e Convênios 45:56–57,ultimos_dias_parte_01.json
 UD-P01-002,Últimos Dias e Preparação,Alicerce Seguro em Jesus Cristo,Helamã 5:12,ultimos_dias_parte_01.json
 UD-P01-003,Últimos Dias e Preparação,Profetas Vivos e Revelação Contínua,Amós 3:7 e Doutrina e Convênios 1:37–38,ultimos_dias_parte_01.json

@@ -1,5 +1,145 @@
 [
   {
+    "id": "LIAH-ANT-001",
+    "area": "A Liahona (Edições Anteriores e Clássicas)",
+    "tema": "A Liahona como Bússola Espiritual nas Edições Históricas",
+    "referencia": "Alma 37:38-44 e Revista A Liahona (Edições Anteriores)",
+    "resumo_escritura": "Assim como a Liahona guiava quando havia atenção e fé, os ensinamentos publicados ao longo dos anos apontam o caminho seguro.",
+    "valor_principio": "Reler mensagens antigas da Liahona ajuda a reconhecer princípios atemporais que continuam atuais.",
+    "ultimos_dias": "Nos últimos dias, revisar lições de edições anteriores da Liahona fortalece a memória espiritual e a estabilidade.",
+    "discursos": [
+      "Artigos clássicos e edições anteriores da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=revista+a+liahona+mensagens+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_01.json"
+  },
+  {
+    "id": "LIAH-ATU-001",
+    "area": "A Liahona (Edições Recentes e Atuais)",
+    "tema": "Mensagens Apostólicas e Foco em Cristo nas Edições Recentes da Liahona",
+    "referencia": "Efésios 4:11-15 e Revista A Liahona (Edições Recentes)",
+    "resumo_escritura": "Os ensinamentos apostólicos e proféticos visam edificar a fé, trazer unidade e ajudar cada pessoa a amadurecer em Cristo.",
+    "valor_principio": "Aplicar as mensagens atuais da Liahona no lar e no dia a dia aproxima o estudo da vida real.",
+    "ultimos_dias": "As edições recentes da Liahona oferecem orientação viva para os desafios atuais e para os últimos dias.",
+    "discursos": [
+      "Mensagens mensais e artigos recentes da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/eph/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=a+liahona+edicao+atual+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_01.json"
+  },
+  {
+    "id": "LIAH-VSM-001",
+    "area": "A Liahona e Vem, e Segue-Me",
+    "tema": "Estudo no Lar e Conexão entre A Liahona e Vem, e Segue-Me",
+    "referencia": "Deuteronômio 6:6-7 e Vem, e Segue-Me",
+    "resumo_escritura": "Ensinar e conversar sobre os princípios de Deus com constância e naturalidade cria um ambiente de fé no cotidiano.",
+    "valor_principio": "Unir o estudo das escrituras aos artigos da Liahona torna a reflexão mais prática e aplicável.",
+    "ultimos_dias": "Nos últimos dias, ter um estudo constante e simples no lar ajuda a sustentar a família e a vida pessoal.",
+    "discursos": [
+      "Recursos do Vem, e Segue-Me e artigos de apoio da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/come-follow-me?lang=por",
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=vem+e+segue+me+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_01.json"
+  },
+  {
+    "id": "LIV-BOM-001",
+    "area": "Livro de Mórmon",
+    "tema": "O Livro de Mórmon: A Pedra Angular e o Caminho da Fé",
+    "referencia": "1 Néfi 19:23 e Morôni 7:25-26",
+    "resumo_escritura": "O Livro de Mórmon testifica de Jesus Cristo, convida a lembrar os convênios do Senhor e mostra como a fé opera na vida das pessoas.",
+    "valor_principio": "Aproximar-se de Cristo por meio das escrituras fortalece a esperança e firma os passos em meio às provas.",
+    "ultimos_dias": "Nos últimos dias, o Livro de Mórmon ajuda a discernir a verdade e a manter a confiança nas promessas de Deus.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre o Livro de Mórmon como pedra angular da fé."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/7?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=livro+de+mormon+pedra+angular+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_01.json"
+  },
+  {
+    "id": "LIV-DC-001",
+    "area": "Doutrina e Convênios",
+    "tema": "Doutrina e Convênios: Revelação, Ordem e Preparação",
+    "referencia": "D&C 1:37-38 e D&C 76:5-10",
+    "resumo_escritura": "A voz do Senhor se cumpre quer por Sua própria voz quer pela voz de Seus servos, e os que O buscam recebem luz e entendimento.",
+    "valor_principio": "A revelação e o estudo constante alinham a mente e o coração à vontade de Deus.",
+    "ultimos_dias": "Doutrina e Convênios oferece diretrizes diretas para a dispensação dos últimos dias e para a preparação espiritual.",
+    "discursos": [
+      "Estudos de Doutrina e Convênios, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=doutrina+e+convenios+preparacao+ultimos+dias+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_01.json"
+  },
+  {
+    "id": "LIV-PGV-001",
+    "area": "Pérola de Grande Valor",
+    "tema": "Pérola de Grande Valor: Propósito Eterno e Visão da Criação",
+    "referencia": "Moisés 1:39 e Abraão 3:22-25",
+    "resumo_escritura": "A obra e a glória de Deus consistem em realizar a imortalidade e a vida eterna do homem, e os espíritos foram preparados antes da fundação do mundo.",
+    "valor_principio": "Compreender quem somos e qual é o propósito de Deus dá sentido profundo às escolhas terrenas.",
+    "ultimos_dias": "Nos últimos dias, lembrar o valor eterno da alma ajuda a não perder o foco diante de pressões passageiras.",
+    "discursos": [
+      "Estudos da Pérola de Grande Valor, Instituto e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=perola+de+grande+valor+moises+abraao+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_01.json"
+  },
+  {
+    "id": "LIV-SANTOS-001",
+    "area": "Santos e História da Igreja",
+    "tema": "Santos (História da Igreja): Fé em Meio a Desafios Reais",
+    "referencia": "Santos, Vol. 1-4 e D&C 121:7-8",
+    "resumo_escritura": "A história dos discípulos mostra pessoas comuns enfrentando perseguições, mudanças, perdas e recomeços com fé e perseverança.",
+    "valor_principio": "Conhecer a história da fé ajuda a entender que dificuldades não anulam o propósito de Deus.",
+    "ultimos_dias": "As lições históricas de Santos inspiram resiliência e confiança em tempos turbulentos dos últimos dias.",
+    "discursos": [
+      "Livro Santos: A História de A Igreja de Jesus Cristo nos Últimos Dias e artigos da Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/history/saints?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/121?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=santos+historia+da+igreja+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_01.json"
+  },
+  {
     "id": "UD-P01-001",
     "area": "Últimos Dias e Preparação",
     "tema": "Vigilância, Serenidade e Preparação Espiritual",

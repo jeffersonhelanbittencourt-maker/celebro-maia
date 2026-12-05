@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "LIV-PGV-001",
+    "area": "Pérola de Grande Valor",
+    "tema": "Pérola de Grande Valor: Propósito Eterno e Visão da Criação",
+    "referencia": "Moisés 1:39 e Abraão 3:22-25",
+    "resumo_escritura": "A obra e a glória de Deus consistem em realizar a imortalidade e a vida eterna do homem, e os espíritos foram preparados antes da fundação do mundo.",
+    "valor_principio": "Compreender quem somos e qual é o propósito de Deus dá sentido profundo às escolhas terrenas.",
+    "ultimos_dias": "Nos últimos dias, lembrar o valor eterno da alma ajuda a não perder o foco diante de pressões passageiras.",
+    "discursos": [
+      "Estudos da Pérola de Grande Valor, Instituto e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=perola+de+grande+valor+moises+abraao+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_01.json"
+  }
+]

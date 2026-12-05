@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "LIV-BOM-001",
+    "area": "Livro de Mórmon",
+    "tema": "O Livro de Mórmon: A Pedra Angular e o Caminho da Fé",
+    "referencia": "1 Néfi 19:23 e Morôni 7:25-26",
+    "resumo_escritura": "O Livro de Mórmon testifica de Jesus Cristo, convida a lembrar os convênios do Senhor e mostra como a fé opera na vida das pessoas.",
+    "valor_principio": "Aproximar-se de Cristo por meio das escrituras fortalece a esperança e firma os passos em meio às provas.",
+    "ultimos_dias": "Nos últimos dias, o Livro de Mórmon ajuda a discernir a verdade e a manter a confiança nas promessas de Deus.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre o Livro de Mórmon como pedra angular da fé."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/7?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=livro+de+mormon+pedra+angular+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_01.json"
+  }
+]

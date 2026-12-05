@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "LIV-DC-001",
+    "area": "Doutrina e Convênios",
+    "tema": "Doutrina e Convênios: Revelação, Ordem e Preparação",
+    "referencia": "D&C 1:37-38 e D&C 76:5-10",
+    "resumo_escritura": "A voz do Senhor se cumpre quer por Sua própria voz quer pela voz de Seus servos, e os que O buscam recebem luz e entendimento.",
+    "valor_principio": "A revelação e o estudo constante alinham a mente e o coração à vontade de Deus.",
+    "ultimos_dias": "Doutrina e Convênios oferece diretrizes diretas para a dispensação dos últimos dias e para a preparação espiritual.",
+    "discursos": [
+      "Estudos de Doutrina e Convênios, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=doutrina+e+convenios+preparacao+ultimos+dias+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_01.json"
+  },
+  {
+    "id": "LIV-SANTOS-001",
+    "area": "Santos e História da Igreja",
+    "tema": "Santos (História da Igreja): Fé em Meio a Desafios Reais",
+    "referencia": "Santos, Vol. 1-4 e D&C 121:7-8",
+    "resumo_escritura": "A história dos discípulos mostra pessoas comuns enfrentando perseguições, mudanças, perdas e recomeços com fé e perseverança.",
+    "valor_principio": "Conhecer a história da fé ajuda a entender que dificuldades não anulam o propósito de Deus.",
+    "ultimos_dias": "As lições históricas de Santos inspiram resiliência e confiança em tempos turbulentos dos últimos dias.",
+    "discursos": [
+      "Livro Santos: A História de A Igreja de Jesus Cristo nos Últimos Dias e artigos da Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/history/saints?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/121?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=santos+historia+da+igreja+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_01.json"
+  }
+]
