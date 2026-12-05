@@ -373,5 +373,65 @@
       "https://www.youtube.com/results?search_query=esperanca+em+cristo+paz+ultimos+dias+portugues"
     ],
     "arquivo_origem": "ultimos_dias_parte_08.json"
+  },
+  {
+    "id": "UD-P09-001",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Constância nos Convênios e Fidelidade Diária",
+    "referencia": "Helamã 3:35 e D&C 82:10",
+    "resumo_escritura": "A fidelidade constante aos convênios mantém o coração firmemente ancorado em Deus, mesmo quando o ritmo do mundo muda.",
+    "valor_principio": "Pequenos compromissos cumpridos com sinceridade todos os dias geram estabilidade espiritual duradoura.",
+    "ultimos_dias": "Nos últimos dias, lembrar e honrar os convênios ajuda a manter direção clara e confiança no cumprimento das promessas divinas.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre fidelidade aos convênios e constância espiritual."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/3?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/82?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=constancia+convenios+ultimos+dias+conferencia+geral+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_09.json"
+  },
+  {
+    "id": "UD-P09-002",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Mansidão, Humildade e Força Interior",
+    "referencia": "Morôni 7:43-44 e Mateus 11:28-30",
+    "resumo_escritura": "A mansidão verdadeira não é fraqueza, mas domínio próprio e abertura ao Espírito para aprender com o Salvador.",
+    "valor_principio": "Um coração manso e humilde absorve melhor a instrução divina e responde com sabedoria às pressões externas.",
+    "ultimos_dias": "Diante de debates acalorados e ansiedade coletiva, a mansidão preserva a clareza espiritual e o equilíbrio emocional.",
+    "discursos": [
+      "Discursos da revista A Liahona e Conferência Geral sobre mansidão, humildade e jugo de Cristo."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/7?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=mansidao+humildade+cristo+liahona+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_09.json"
+  },
+  {
+    "id": "UD-P09-003",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Preparação Espiritual e Alegria no Retorno do Senhor",
+    "referencia": "D&C 45:39 e Apocalipse 22:12-13",
+    "resumo_escritura": "A preparação para os últimos dias não se limita a sinais externos, mas envolve aguardar o Senhor com fé viva, serviço e esperança.",
+    "valor_principio": "Viver com propósito e gratidão transforma a expectativa do futuro em alegria serena no presente.",
+    "ultimos_dias": "Quem se prepara aos poucos por meio da fé, do arrependimento e do amor ao próximo enfrenta o porvir sem pavor.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre preparação para os últimos dias e esperança em Cristo."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/22?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=preparacao+ultimos+dias+esperanca+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_09.json"
   }
 ]
