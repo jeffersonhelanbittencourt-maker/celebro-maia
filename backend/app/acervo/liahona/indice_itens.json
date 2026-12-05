@@ -1,5 +1,25 @@
 [
   {
+    "id": "CG-UD-001",
+    "area": "Conferência Geral",
+    "tema": "Conferência Geral: Voz Viva, Convênios e Preparo Espiritual",
+    "referencia": "Amós 3:7 e Mensagens de Conferência Geral",
+    "resumo_escritura": "O Senhor revela Seus propósitos a Seus servos e convida os discípulos a firmarem seus alicerces em Jesus Cristo.",
+    "valor_principio": "Ouvir e anotar uma aplicação prática de cada mensagem transforma o estudo em direção diária.",
+    "ultimos_dias": "Nos últimos dias, as mensagens de Conferência Geral ajudam a distinguir o essencial do ruído e a fortalecer a fé.",
+    "discursos": [
+      "Discursos de Conferência Geral em português sobre convênios, alicerces espirituais e preparo."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/general-conference?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/3?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=conferencia+geral+preparacao+espiritual+portugues"
+    ],
+    "arquivo_origem": "conferencia_geral_e_profecias_01.json"
+  },
+  {
     "id": "LIAH-ANT-001",
     "area": "A Liahona (Edições Anteriores e Clássicas)",
     "tema": "A Liahona como Bússola Espiritual nas Edições Históricas",
@@ -138,5 +158,45 @@
       "https://www.youtube.com/results?search_query=esperanca+perseveranca+a+liahona+portugues"
     ],
     "arquivo_origem": "liahona_antigas_e_atuais_03.json"
+  },
+  {
+    "id": "LIAH-COMP-004",
+    "area": "A Liahona (Edições Anteriores e Atuais)",
+    "tema": "Paz Interior, Gratidão e Olhar Firme na Revista A Liahona",
+    "referencia": "Filipenses 4:6-8 e Revista A Liahona",
+    "resumo_escritura": "Apresentar petições com gratidão e focar no que é verdadeiro, respeitável, justo, puro e amável traz paz que guarda o coração.",
+    "valor_principio": "Direcionar a atenção para o que edifica muda o tom emocional de dias pesados.",
+    "ultimos_dias": "Nos últimos dias de excesso de notícias difíceis, cultivar gratidão e foco no que edifica ajuda a manter o equilíbrio.",
+    "discursos": [
+      "Artigos clássicos e atuais da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/philip/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=filipenses+4+paz+de+deus+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_04.json"
+  },
+  {
+    "id": "REV-JOV-001",
+    "area": "Para a Força dos Jovens e Liahona",
+    "tema": "Escolhas, Identidade em Cristo e Coragem Moral",
+    "referencia": "Para a Força dos Jovens e 1 Timóteo 4:12",
+    "resumo_escritura": "Ser exemplo na palavra, no trato, na caridade, no espírito, na fé e na pureza fortalece a identidade espiritual.",
+    "valor_principio": "Princípios claros ajudam a decidir com liberdade e consciência tranquila antes que a pressão aumente.",
+    "ultimos_dias": "Nos últimos dias, ter firmeza nos próprios valores evita seguir multidões sem rumo.",
+    "discursos": [
+      "Guia Para a Força dos Jovens e artigos da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/1-tim/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=para+a+forca+dos+jovens+escolhas+portugues"
+    ],
+    "arquivo_origem": "revistas_jovens_e_familia_01.json"
   }
 ]

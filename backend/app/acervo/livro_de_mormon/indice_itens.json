@@ -1,5 +1,25 @@
 [
   {
+    "id": "EST-COMP-001",
+    "area": "Estudos do Evangelho e Vida Cristã",
+    "tema": "Fé em Jesus Cristo, Arrependimento e Recomeço Diário",
+    "referencia": "Mosias 4:9-10 e 3 Néfi 27:20",
+    "resumo_escritura": "Crer em Deus, reconhecer falhas com humildade e buscar mudança sincera renovam a esperança e a paz interior.",
+    "valor_principio": "Recomeçar não é fracasso; é a disposição contínua de alinhar escolhas ao que é bom.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho simples de arrependimento e renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/4?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/27?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=fe+em+jesus+cristo+e+arrependimento+portugues"
+    ],
+    "arquivo_origem": "estudos_complementares_site_01.json"
+  },
+  {
     "id": "LIV-BOM-001",
     "area": "Livro de Mórmon",
     "tema": "O Livro de Mórmon: A Pedra Angular e o Caminho da Fé",
@@ -38,5 +58,25 @@
       "https://www.youtube.com/results?search_query=topicos+do+evangelho+estudo+portugues"
     ],
     "arquivo_origem": "livros_obras_padrao_03.json"
+  },
+  {
+    "id": "MAN-GER-001",
+    "area": "Manual Geral e Ministrar",
+    "tema": "Ministrar com Amor, Escuta Atenta e Serviço Prático",
+    "referencia": "Manual Geral e Mosias 18:8-10",
+    "resumo_escritura": "Estar disposto a carregar os fardos uns dos outros e consolar os que necessitam de consolo define o serviço cristão.",
+    "valor_principio": "Ministrar de verdade começa por ouvir com atenção e notar necessidades reais sem julgamento.",
+    "ultimos_dias": "Nos últimos dias de isolamento digital, o cuidado próximo e sincero fortalece a comunidade.",
+    "discursos": [
+      "Manual Geral: Servir em A Igreja de Jesus Cristo dos Santos dos Últimos Dias e A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/general-handbook?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=ministrar+como+cristo+manual+geral+portugues"
+    ],
+    "arquivo_origem": "manuais_templo_e_historia_01.json"
   }
 ]

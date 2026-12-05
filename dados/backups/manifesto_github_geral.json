@@ -1,0 +1,613 @@
+{
+  "status": "manifesto_gerado",
+  "gerado_em": "2026-12-05T20:34:25",
+  "repositorio_local": "/data/data/com.termux/files/home/projetos/maia-cerebro-hibrido",
+  "total_arquivos": 121,
+  "arquivos": [
+    {
+      "arquivo": ".gitignore",
+      "tamanho_bytes": 136,
+      "sha256": "e104a6178f5e3ba1f13477d690fca927352fc3d413c19c9a5675bae65a857ac4"
+    },
+    {
+      "arquivo": "base_cerebro.json",
+      "tamanho_bytes": 86014,
+      "sha256": "f8b9cb3ad46a2ab58b1fbe407912761d2f447ef90558be4a59ea48d99a47db0d"
+    },
+    {
+      "arquivo": "cerebro.db",
+      "tamanho_bytes": 98304,
+      "sha256": "64abcbdbd49a64d25421d022b67c544fc6e7855b353e21ddee72779da92354f0"
+    },
+    {
+      "arquivo": "dados/catalogo_cerebro.csv",
+      "tamanho_bytes": 12914,
+      "sha256": "0b0073f0e10e99906c86e5d2b937c9d475328dee014489c5c25415b68c2fe129"
+    },
+    {
+      "arquivo": "dados/importacoes/autossuficiencia_e_resiliencia_01.json",
+      "tamanho_bytes": 1040,
+      "sha256": "40a655bc10cb8ba96818cee8f9acb1d6b0d3c602bb07a4c9c82aecb61cc1fb49"
+    },
+    {
+      "arquivo": "dados/importacoes/conferencia_geral_e_profecias_01.json",
+      "tamanho_bytes": 2108,
+      "sha256": "2bc22eb5b0a59906af8f80b20a09b9f85c900e2de78077fea90ea6f8e68a9c44"
+    },
+    {
+      "arquivo": "dados/importacoes/estudos_complementares_site_01.json",
+      "tamanho_bytes": 1021,
+      "sha256": "906c6ba7d29bbbf92779e5b7cd58e2482d9cf63913c586b5bac3cd4071e48f65"
+    },
+    {
+      "arquivo": "dados/importacoes/historia_restauracao_e_testemunho_01.json",
+      "tamanho_bytes": 1017,
+      "sha256": "021addd56eb403e4d97d805741454e355e81579e82052893fd5bc7237d1cee9f"
+    },
+    {
+      "arquivo": "dados/importacoes/liahona_antigas_e_atuais_01.json",
+      "tamanho_bytes": 3147,
+      "sha256": "64448e60230d8107835a67ae0107e9c584aeaec02543a31906841df76c7fb1e9"
+    },
+    {
+      "arquivo": "dados/importacoes/liahona_antigas_e_atuais_02.json",
+      "tamanho_bytes": 2095,
+      "sha256": "20757fd52295e1d3cfb2d57621dca95a1da59f9f63f9a341af24f7fda8750933"
+    },
+    {
+      "arquivo": "dados/importacoes/liahona_antigas_e_atuais_03.json",
+      "tamanho_bytes": 2104,
+      "sha256": "f8a8c48ffd7e614e34a6b004b537546692e3ce85720e56c9cd1730c26f5e10f7"
+    },
+    {
+      "arquivo": "dados/importacoes/liahona_antigas_e_atuais_04.json",
+      "tamanho_bytes": 1046,
+      "sha256": "8ad5dce96a4679b8757ca73307d09f32440947ab4f1c63b7a96339a1647d0187"
+    },
+    {
+      "arquivo": "dados/importacoes/livros_obras_padrao_01.json",
+      "tamanho_bytes": 4214,
+      "sha256": "632afe9fe0ec5969b59c7e029366bd8e063ba6d8193fa7891f0ea16ffbdc3fb3"
+    },
+    {
+      "arquivo": "dados/importacoes/livros_obras_padrao_02.json",
+      "tamanho_bytes": 4044,
+      "sha256": "048cba8d4d8d749d45428cad171cd840a1bf8ab840f8cd72f045567b3dddc00b"
+    },
+    {
+      "arquivo": "dados/importacoes/livros_obras_padrao_03.json",
+      "tamanho_bytes": 3090,
+      "sha256": "01565a940191263e9adcac62d499df003840e0c2dc0957be688ccc0d132f37e7"
+    },
+    {
+      "arquivo": "dados/importacoes/manuais_templo_e_historia_01.json",
+      "tamanho_bytes": 2004,
+      "sha256": "e51e1238b50390ee517d5687d27d16b9af409369887d826b5d0fffba14b3187d"
+    },
+    {
+      "arquivo": "dados/importacoes/profecias_e_sinais_tempos_01.json",
+      "tamanho_bytes": 1027,
+      "sha256": "41328c786e71672c1384d25c1c6d4e2c2ad0130bf09efc07863b803cb11180ce"
+    },
+    {
+      "arquivo": "dados/importacoes/revistas_jovens_e_familia_01.json",
+      "tamanho_bytes": 1966,
+      "sha256": "b48b58ae7c10a5a2429cbbb20b13c06c5ea0295f8c18858f0498e77bd95c717a"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_01.json",
+      "tamanho_bytes": 3195,
+      "sha256": "dbb1aab772484d268e4288d08f4e5b6442f3727d42b17df32804a98d66ec0b1f"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_02.json",
+      "tamanho_bytes": 3190,
+      "sha256": "c9126cc98b138beddc21b81d6d04fc646399554dffcc14599154f47206a7e1c8"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_03.json",
+      "tamanho_bytes": 3020,
+      "sha256": "5f32ea2834ff0fd5daff104f87c28e19d70120b8028a819d9473c5d0c320c7a4"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_04.json",
+      "tamanho_bytes": 3072,
+      "sha256": "108e06b833d00a3b3ec43e35ea53cb70e74ad8665c879ed485da126bd3408727"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_05.json",
+      "tamanho_bytes": 3102,
+      "sha256": "6479a4c8f65f99874d4154fdbde41ff5939f4eb0d3d694822d0e06cff9433d95"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_06.json",
+      "tamanho_bytes": 3094,
+      "sha256": "ed07320f5e6d147b732aceaa43931a720afabae88bbc03ef828da3f6053811e6"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_07.json",
+      "tamanho_bytes": 3275,
+      "sha256": "e94e27a7ef025211418a5c645b9b75c28e7475b92d790650353650f2bbde9768"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_08.json",
+      "tamanho_bytes": 3389,
+      "sha256": "801a0558ab2f9eee908ccaac3e3debf5be8bddf3511966223f520e10664885aa"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_09.json",
+      "tamanho_bytes": 3223,
+      "sha256": "8825c200a045a4df0fd3bbcd2f8b6121b3f890b0821556ac8c6b7f5ec41eb6b8"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_10.json",
+      "tamanho_bytes": 3138,
+      "sha256": "481fa45681c32d8a71ca871b2360b19e123c805cac0e4e2217e82f93f452ae97"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_11.json",
+      "tamanho_bytes": 3142,
+      "sha256": "8a3a554387e1e8aeeada07c89c4aaa30cb6b9e36d7b58bf12b20b52ff568f414"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_12.json",
+      "tamanho_bytes": 3093,
+      "sha256": "0e4ea37e42d448f406d9cd35425d8157aaf3d67bad62848a8f3af3050a1cb6d7"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_13.json",
+      "tamanho_bytes": 3244,
+      "sha256": "18217cb6845db689ca2f72078e7d884f1e103328426be6d116983a38dd1997a2"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_14.json",
+      "tamanho_bytes": 3209,
+      "sha256": "6fffbcf63314db81145d733add7359e2d0c37904d29b90d5363073778a4611d6"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_15.json",
+      "tamanho_bytes": 3050,
+      "sha256": "e4ad93bd9be6420275765ed7f055465cdc97dceb75ebb0c6c34b2e58918a99c9"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_17.json",
+      "tamanho_bytes": 3116,
+      "sha256": "88b1ab46e0841639418647bf0098f7a11745ce4b3d53004784172e63be257b70"
+    },
+    {
+      "arquivo": "dados/importacoes/ultimos_dias_parte_18.json",
+      "tamanho_bytes": 3016,
+      "sha256": "6af56b6d73ab432ea0256219fdcb887bef65d608df3ee9a6acccc53e07b22bdf"
+    },
+    {
+      "arquivo": "dados/audio_roteiros/UD-P01-001_roteiro.txt",
+      "tamanho_bytes": 1329,
+      "sha256": "2257d961c39d69463999ebd4ffb948e5797bb1630e0fffd141485aad0380f6c7"
+    },
+    {
+      "arquivo": "dados/audio_roteiros/UD-P01-003_roteiro.txt",
+      "tamanho_bytes": 1285,
+      "sha256": "0a33d7e9468e87fcb89b6f4076c4a06718cf26e49d855fedb10ca6ec13f482f8"
+    },
+    {
+      "arquivo": "dados/audio_roteiros/UD-P08-001_roteiro.txt",
+      "tamanho_bytes": 1175,
+      "sha256": "98deae0f82036a19e05f6f334afaaa467a56a69682dd7a61f52c2f7ed39d41f3"
+    },
+    {
+      "arquivo": "dados/audio_roteiros/UD-P15-003_roteiro.txt",
+      "tamanho_bytes": 993,
+      "sha256": "278e5462b26cdef7759e66a72df7c4903247409ff04941fe4207cd16352e99d0"
+    },
+    {
+      "arquivo": "dados/audio_roteiros/UD-P18-001_roteiro.txt",
+      "tamanho_bytes": 1060,
+      "sha256": "f4f13e5a31bfe6eac49ce21162c7fd80d368a7c6cf2b28ea7d4ca96790eeb9be"
+    },
+    {
+      "arquivo": "dados/audio_roteiros/aula_atual_roteiro.txt",
+      "tamanho_bytes": 177,
+      "sha256": "620d45d08fe538b79504b7b1751bb2c7f93dfe0f96dc0fcad9a5e2f2c0e4d510"
+    },
+    {
+      "arquivo": "dados/audio_roteiros/estudo_completo_familia_liahona_e_paz_nos_ultimos_dias.txt",
+      "tamanho_bytes": 1576,
+      "sha256": "f3d30c2b8068108d581cb244a49fceb08298ad20f76289e4647e3066e9967c9f"
+    },
+    {
+      "arquivo": "dados/exportacoes/UD-P01-001_vigilancia_espiritual_e_ultimos_dias.md",
+      "tamanho_bytes": 3283,
+      "sha256": "a50aea866160c08b8281ed91a9a10b165065080279011e8d64f224c4afc4bc65"
+    },
+    {
+      "arquivo": "dados/exportacoes/UD-P15-003_oracao_constante_e_esperanca_viva_nos_ultimos_dias.md",
+      "tamanho_bytes": 3043,
+      "sha256": "772478b62474599b585fb479b33635955e2f29fa839f02db10eae84668f40f1c"
+    },
+    {
+      "arquivo": "dados/exportacoes_pdf/UD-P15-003_oracao_constante_e_esperanca_viva_nos_ultimos_dias.pdf",
+      "tamanho_bytes": 4701,
+      "sha256": "6b97ba12ad10b8ec3783f1012959f3c180fc8e842d35cbedf88d2a975a905e2e"
+    },
+    {
+      "arquivo": "dados/exportacoes_pdf/acervo_liahona.pdf",
+      "tamanho_bytes": 3071,
+      "sha256": "3a89427bdd7870479a1e586a1974b86ac209f56450fa7cfd41ea2d02b0da9f6f"
+    },
+    {
+      "arquivo": "dados/exportacoes_pdf/catalogo_memorias_maia.pdf",
+      "tamanho_bytes": 23931,
+      "sha256": "612af4106f3b09fc24a3bc107b47cf5c8706d59296e979308ea40a86d42b8817"
+    },
+    {
+      "arquivo": "dados/exportacoes_pdf/dossie_ultimos_dias.pdf",
+      "tamanho_bytes": 8213,
+      "sha256": "34fe74283d5fa7a5b6731dcdd80b67318478fceb1c53eeb3de3d12e12726c29c"
+    },
+    {
+      "arquivo": "motor_go/buscar_memoria",
+      "tamanho_bytes": 4074248,
+      "sha256": "e0f40bce10adba0db405e66e2e1ddb4e85f455112ba375f2c684b6ab2fc7ac28"
+    },
+    {
+      "arquivo": "motor_go/buscar_memoria.go",
+      "tamanho_bytes": 3839,
+      "sha256": "574f42de020c06f38551fd5148165cc4b3fd4a65b21e1085be96b078cc00053f"
+    },
+    {
+      "arquivo": "motor_go/go.mod",
+      "tamanho_bytes": 76,
+      "sha256": "9364bdac639b0db9bf4dd5ebb3b25936847c2ef2d1cba798b93d344ee603b561"
+    },
+    {
+      "arquivo": "motor_go/go.sum",
+      "tamanho_bytes": 155,
+      "sha256": "44aeb19ba98d0cbd3be731106e3b9514ad0e4d445c85bbaa045109fe1c569df2"
+    },
+    {
+      "arquivo": "backend/app/acervo/livro_de_mormon/indice_itens.json",
+      "tamanho_bytes": 4312,
+      "sha256": "7014352a668221ac9f2d6ae5242a09dde65a346428dc427536f80a01dc241744"
+    },
+    {
+      "arquivo": "backend/app/acervo/velho_testamento/indice_itens.json",
+      "tamanho_bytes": 1070,
+      "sha256": "33fd7e4b0a0df7022e26a79df08801c265dcc72003012b13652c67563a2a2b7d"
+    },
+    {
+      "arquivo": "backend/app/acervo/novo_testamento/indice_itens.json",
+      "tamanho_bytes": 6471,
+      "sha256": "219770b766ae035d3eaf4c465c347eb09801d1057d5a91f2c7201937c3903180"
+    },
+    {
+      "arquivo": "backend/app/acervo/perola_de_grande_valor/indice_itens.json",
+      "tamanho_bytes": 1108,
+      "sha256": "406ba8394e42825f0d1a8ece536e603068b5d8a3d5b17dc25173781555326f0f"
+    },
+    {
+      "arquivo": "backend/app/acervo/doutrina_e_convenios/indice_itens.json",
+      "tamanho_bytes": 4354,
+      "sha256": "5cea4153d9361bb338c97b17dfce4517734dc34b88c8e1b61c7427b3e8f9fa2c"
+    },
+    {
+      "arquivo": "backend/app/acervo/liahona/indice_itens.json",
+      "tamanho_bytes": 11030,
+      "sha256": "6cc8106ffad331983c2ab397445059158ee0b53ec5fbc0afe9ae6be0830206e0"
+    },
+    {
+      "arquivo": "backend/app/acervo/hinos/indice_itens.json",
+      "tamanho_bytes": 1015,
+      "sha256": "2d63646c8bc7ca10db93a884a094d3897c16c2001a1ed9dbd6079d8ec072f059"
+    },
+    {
+      "arquivo": "backend/app/acervo/outros_assuntos/indice_itens.json",
+      "tamanho_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "arquivo": "backend/app/acervo/ultimos_dias/indice_itens.json",
+      "tamanho_bytes": 56668,
+      "sha256": "e55c0d29e202a7a67d405829bbe5ba5f1f7a382a4b83c6c33ac451538faf0ce1"
+    },
+    {
+      "arquivo": "cerebro_py/acervo_organizador.py",
+      "tamanho_bytes": 4392,
+      "sha256": "9c49ac9c014904cf50f3ec271f6969cd6a0f3f65ba107b4d8dc945afe35b6c60"
+    },
+    {
+      "arquivo": "cerebro_py/auditor_integridade.py",
+      "tamanho_bytes": 2213,
+      "sha256": "26944b15f8547f776a0397020bbc6af771c2c58c607b8bbee6904fd42d4479bf"
+    },
+    {
+      "arquivo": "cerebro_py/auditor_lacunas_acervo.py",
+      "tamanho_bytes": 2203,
+      "sha256": "56974c411922cb3e344c9a4d0cb4c95469eccce28cb93057cf0c7421da1e9228"
+    },
+    {
+      "arquivo": "cerebro_py/auditoria_fases.py",
+      "tamanho_bytes": 4154,
+      "sha256": "d9b983bf176d3971eefbe63edc368c13299c8b7bf261c014829e816850bed8e3"
+    },
+    {
+      "arquivo": "cerebro_py/buscador_avancado.py",
+      "tamanho_bytes": 2380,
+      "sha256": "587a3a644dfca51a2fcc9af8cafd6e7fdabfd2f4f2daff9e6e43a8553c2f4448"
+    },
+    {
+      "arquivo": "cerebro_py/buscador_por_livro_ou_revista.py",
+      "tamanho_bytes": 2143,
+      "sha256": "da8306cf96e8dab945e1fb936ae17295fe2a724a22cb4ca8c3dc411660f7905c"
+    },
+    {
+      "arquivo": "cerebro_py/buscador_rapido.py",
+      "tamanho_bytes": 2263,
+      "sha256": "4b29c921cd99d9e457948c99291b238c2ce06078ad520764d44dbf7cdf7ee5dd"
+    },
+    {
+      "arquivo": "cerebro_py/buscador_referencias.py",
+      "tamanho_bytes": 1633,
+      "sha256": "59a14f8f1944a420cdb1273061235bb76caf47a6737ecd92410f0c246830b478"
+    },
+    {
+      "arquivo": "cerebro_py/buscador_temas.py",
+      "tamanho_bytes": 1664,
+      "sha256": "18a2edbfe04df2ffdf5cfb44c3b1282bdeb35d1dcac95b52a2536f6b00b6ebff"
+    },
+    {
+      "arquivo": "cerebro_py/central_arquivos_estudo.py",
+      "tamanho_bytes": 1799,
+      "sha256": "f0ba4c84119510b00d4b5c304179bc6159031a547014efcb4bd6157dd8483eae"
+    },
+    {
+      "arquivo": "cerebro_py/cli_maia.py",
+      "tamanho_bytes": 1809,
+      "sha256": "d51863b848b4fb0f7464dbe300be91d8cbc66ad8f543d6b7bfa6018942b0ec29"
+    },
+    {
+      "arquivo": "cerebro_py/comparador_temas.py",
+      "tamanho_bytes": 2098,
+      "sha256": "fdc2b64f5633ea34f6ce2547c3988aca726b30ac2e83242e4f8cc691e5f89af4"
+    },
+    {
+      "arquivo": "cerebro_py/compilador_pdf_por_area.py",
+      "tamanho_bytes": 2543,
+      "sha256": "08acb7d28f4667757012235f51537f76faed6c7aba9b186676da4856f24d0f03"
+    },
+    {
+      "arquivo": "cerebro_py/compositor_aula.py",
+      "tamanho_bytes": 1743,
+      "sha256": "a779a5b0efe69c37c652746764f2bf0b8fc1d05537e19936228cb6ae57632f13"
+    },
+    {
+      "arquivo": "cerebro_py/diagnostico_maia.py",
+      "tamanho_bytes": 2027,
+      "sha256": "2d9a663a38234d5c09edb4971b521f1eedc453f549e6c8665a0a187dc51b85f4"
+    },
+    {
+      "arquivo": "cerebro_py/editor_imagem_celular.py",
+      "tamanho_bytes": 5590,
+      "sha256": "3bd62ee8b3f233c076c336d1f9d99b9189102f711f19c52b4aad0d85c5bd0c4e"
+    },
+    {
+      "arquivo": "cerebro_py/estatisticas_cerebro.py",
+      "tamanho_bytes": 1613,
+      "sha256": "26921d358d5b09852b908540b914632c34321f21b75c67c7acfc366a662cee4a"
+    },
+    {
+      "arquivo": "cerebro_py/explorador_acervo_livros.py",
+      "tamanho_bytes": 1777,
+      "sha256": "ee9025c5f8f1d59bddac54893ee74b1f95eaa87ec8f4a70a5280c5d7c39bb8b3"
+    },
+    {
+      "arquivo": "cerebro_py/exportador_csv.py",
+      "tamanho_bytes": 1263,
+      "sha256": "2d3e0daa602963796e80d3dfd315df17d31e5f3d460f691ab1897614a2b5102e"
+    },
+    {
+      "arquivo": "cerebro_py/exportador_estudo.py",
+      "tamanho_bytes": 2658,
+      "sha256": "5eb24e1a162316482dfb9f15857a54b28eac03fb0caa5bb700b362370f2fa7c7"
+    },
+    {
+      "arquivo": "cerebro_py/exportador_roteiro_completo.py",
+      "tamanho_bytes": 1415,
+      "sha256": "118db0af9912688f742f4d00c445ca9c6d993468ead1f00d39c335e4b6d30b37"
+    },
+    {
+      "arquivo": "cerebro_py/filtro_area.py",
+      "tamanho_bytes": 1815,
+      "sha256": "9a2ff4b92c0d170279a948ec7b0b2204a9a9692a2a6b580cd827a042e66d60ad"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_banner_estudo.py",
+      "tamanho_bytes": 2904,
+      "sha256": "cd01f94e578411c0edbf0bb4e7de39f401d8f5b6f99e8ef6042a67f05b0f7363"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_pdf_aula.py",
+      "tamanho_bytes": 6056,
+      "sha256": "786efccbb59799949071ae3bfe0347a7afd839f42dccf9dc167b860e72d14cfc"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_pdf_catalogo.py",
+      "tamanho_bytes": 1780,
+      "sha256": "e47e11a7244aa44f2a3c130bb4f4da9c2d9a55c4cead86df2304456be99cd567"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_pdf_dossie.py",
+      "tamanho_bytes": 3116,
+      "sha256": "bfe898d6a77c4bac57f2421ccc1e150ad8dcc7b16747339cab7d397b2ea9f2b8"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_pdf_livro_liahona.py",
+      "tamanho_bytes": 3091,
+      "sha256": "9acf5a014e5b7b356d4d4bfd85f3553595f8b464f49e248fcae093904c15beea"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_pdf_visual_avancado.py",
+      "tamanho_bytes": 2887,
+      "sha256": "33532bd723ae3fc008682b50bf84ef324d27f7e61d8b087cf34d490a01d0c759"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_plano_encache_site.py",
+      "tamanho_bytes": 1277,
+      "sha256": "07cdfca6694abebfd38f04fe212e02df5a050421aee9d27b090a489ea2a44b9c"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_resumo_aula.py",
+      "tamanho_bytes": 865,
+      "sha256": "1b31957aebc91b9e23a4ec49c896a1da85b07b6748278ee4bc2c328818825f02"
+    },
+    {
+      "arquivo": "cerebro_py/historico_exportacoes.py",
+      "tamanho_bytes": 830,
+      "sha256": "70092e160f02c7c5f4a3505f6d753835d246ede043c973c23fd29150224bfadf"
+    },
+    {
+      "arquivo": "cerebro_py/limpeza_temporarios.py",
+      "tamanho_bytes": 1103,
+      "sha256": "3fa300b8c3789da6113d7869a56614fdab1ec6cd38e1af8ab6a6c295a3fcdd3f"
+    },
+    {
+      "arquivo": "cerebro_py/manifesto_arquivos_github.py",
+      "tamanho_bytes": 2047,
+      "sha256": "7642c1d4dd68124d2dd9ab417a981fb4e9ec57188007146a3fd517333be9076f"
+    },
+    {
+      "arquivo": "cerebro_py/menu_rapido.py",
+      "tamanho_bytes": 1551,
+      "sha256": "faef840067428cf45f231897ed2c040e76be9d93838df1163f156ab4074d1c7e"
+    },
+    {
+      "arquivo": "cerebro_py/montador_collage_estudo.py",
+      "tamanho_bytes": 1970,
+      "sha256": "71b3ddc9ea280f2f6c3ca83b65528d5522129d7d535731cb0e2534e6e1212663"
+    },
+    {
+      "arquivo": "cerebro_py/motor_pensamento_profundo.py",
+      "tamanho_bytes": 3385,
+      "sha256": "9319a79b0d6c91680adcbe5a348887e49b060c5c17f8559b9df003c14e725cb4"
+    },
+    {
+      "arquivo": "cerebro_py/motor_voz_termux.py",
+      "tamanho_bytes": 2368,
+      "sha256": "bd240eaf2f5745ac62e7d90db8df70d6380f4b05050660a211e65425f03d1bd7"
+    },
+    {
+      "arquivo": "cerebro_py/organizador_tematico_acervo.py",
+      "tamanho_bytes": 1359,
+      "sha256": "cb30b201fa8c66ed287c5f193a6761d56cf77877e0c06c229e85ebeeaf9f5571"
+    },
+    {
+      "arquivo": "cerebro_py/orquestrador_midia_pdf.py",
+      "tamanho_bytes": 1454,
+      "sha256": "6fec4b5c011f628f7fd816c356bae7f591a88740d14c450a67830816ffb8189b"
+    },
+    {
+      "arquivo": "cerebro_py/perguntar.py",
+      "tamanho_bytes": 2759,
+      "sha256": "5c4a08c79b67db83cd2927f67944722857e4672ef8c8fd011ce12173ad567dfd"
+    },
+    {
+      "arquivo": "cerebro_py/plano_estudo.py",
+      "tamanho_bytes": 1319,
+      "sha256": "60927c023bcf0422ee5c31f471f8555d44b905a5a8e1370a0cf51a255a54e0e8"
+    },
+    {
+      "arquivo": "cerebro_py/professor_hibrido.py",
+      "tamanho_bytes": 5888,
+      "sha256": "125ad5ad8679f81fa8591b18dcdb2c0e73a2c749c526936f055eb0ca9f123685"
+    },
+    {
+      "arquivo": "cerebro_py/resumo_diario_celular.py",
+      "tamanho_bytes": 912,
+      "sha256": "0b5a5af9dbff651ff48042ca2f2dec7f7c04ebdcd139f462ac5e2e480dc4ffc1"
+    },
+    {
+      "arquivo": "cerebro_py/resumo_geral.py",
+      "tamanho_bytes": 1384,
+      "sha256": "1bc2ff248671855e8e6246d33523213fb92d9f60d29f2d516a4c1fe2fde84140"
+    },
+    {
+      "arquivo": "cerebro_py/sessao_estudo.py",
+      "tamanho_bytes": 1059,
+      "sha256": "e7961a94031836dcfa416b40ec668873c301b990704b1920b81113b8926d48e3"
+    },
+    {
+      "arquivo": "cerebro_py/status_rapido.py",
+      "tamanho_bytes": 1104,
+      "sha256": "593bc0cd65f12c5df30eeaa77403b1ee5b0ee1bf4dcf8c1eebc8fa69e5a7e834"
+    },
+    {
+      "arquivo": "cerebro_py/validador_memoria.py",
+      "tamanho_bytes": 2423,
+      "sha256": "c452a5877371b60d6d7438d96d82ed8a595d2913948e80d0ee9233cc2adcc0ea"
+    },
+    {
+      "arquivo": "cerebro_py/verificador_integridade.py",
+      "tamanho_bytes": 2455,
+      "sha256": "34b46abf9c3ed840f4d2d82af9c6f9ecd0829f1129d13b6639be591214c10922"
+    },
+    {
+      "arquivo": "cerebro_py/voz_e_midia.py",
+      "tamanho_bytes": 2806,
+      "sha256": "36bd6c9a95261f91cb29f4daaf30b12921d01e21e60fa3e8b865b29dd26103e5"
+    },
+    {
+      "arquivo": "banco/importar_colecao.py",
+      "tamanho_bytes": 4107,
+      "sha256": "e1d644e540c0296e436daaa056e707cc902d5d0a66af6e191287f0452d656e79"
+    },
+    {
+      "arquivo": "banco/sincronizar_tudo.py",
+      "tamanho_bytes": 3011,
+      "sha256": "07b66883d995268483260b212331fed08f9ee69c585a2e9cdf43ac4617406a32"
+    },
+    {
+      "arquivo": "config/cerebro.toml",
+      "tamanho_bytes": 266,
+      "sha256": "bde4e29a069e21e3db8f9f612869b4a27de8587281a211e500aa1677208dabe6"
+    },
+    {
+      "arquivo": "scripts/auditar_e_encaixar_site.sh",
+      "tamanho_bytes": 225,
+      "sha256": "f9b2cb51d41f5294df1cfa3c002bbc82277d9892450d2643179112c02f2cf01d"
+    },
+    {
+      "arquivo": "scripts/ciclo_cerebro.sh",
+      "tamanho_bytes": 254,
+      "sha256": "fc2eed2605c2ff598911e5f2a6dc271426e259892df62a2c3c3482500a3422c6"
+    },
+    {
+      "arquivo": "scripts/ciclo_completo_93_a_102.sh",
+      "tamanho_bytes": 348,
+      "sha256": "e77018fb0d2568cdfcb14b0603068cc9ead5d38eb12bb543429b48069eae8504"
+    },
+    {
+      "arquivo": "scripts/fluxo_github_rapido.sh",
+      "tamanho_bytes": 174,
+      "sha256": "7c7355d95815c7f342476a838e19454f9fb087e4c302f3144b2188c49780ead9"
+    },
+    {
+      "arquivo": "scripts/instalar_dependencias.sh",
+      "tamanho_bytes": 1578,
+      "sha256": "01c8f8fd4f82c700decbb3a90a3917eb4d2bb8143fbfc28c27c7a3b9bf2f9289"
+    },
+    {
+      "arquivo": "scripts/rodar_tudo_maia.sh",
+      "tamanho_bytes": 273,
+      "sha256": "bcda6bc03de29dbcfb1202e24e4726646aee829bc591071c22c3e84d0cea21d6"
+    },
+    {
+      "arquivo": "scripts/salvar_tudo_github.sh",
+      "tamanho_bytes": 2189,
+      "sha256": "7bb53b525d1e8be1140629616b6b14e9fe0313857d5f6c0d1194b7d72e998f07"
+    },
+    {
+      "arquivo": "scripts/sincronizar_tudo.sh",
+      "tamanho_bytes": 302,
+      "sha256": "ed54ea6964363dd4c898d99a4028d00aaef500847ac5b0d9de3720408e3b0d15"
+    }
+  ]
+}

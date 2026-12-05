@@ -1,5 +1,105 @@
 [
   {
+    "id": "AUTO-RES-001",
+    "area": "Autossuficiência e Resiliência",
+    "tema": "Autossuficiência Espiritual e Temporal: Ordem, Trabalho e Clareza",
+    "referencia": "D&C 104:78 e Provérbios 21:5",
+    "resumo_escritura": "Os planos diligentes e a fidelidade nos compromissos trazem estabilidade, paz e capacidade de ajudar o próximo.",
+    "valor_principio": "Dar um passo firme de cada vez, com organização e paciência, reduz o caos do dia a dia.",
+    "ultimos_dias": "Nos últimos dias de instabilidade econômica e pressa, construir autonomia prática e espiritual traz segurança.",
+    "discursos": [
+      "Recursos de Autossuficiência, Vem, e Segue-Me e artigos da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/self-reliance?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/104?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=autossuficiencia+espiritual+e+temporal+portugues"
+    ],
+    "arquivo_origem": "autossuficiencia_e_resiliencia_01.json"
+  },
+  {
+    "id": "CG-UD-001",
+    "area": "Conferência Geral",
+    "tema": "Conferência Geral: Voz Viva, Convênios e Preparo Espiritual",
+    "referencia": "Amós 3:7 e Mensagens de Conferência Geral",
+    "resumo_escritura": "O Senhor revela Seus propósitos a Seus servos e convida os discípulos a firmarem seus alicerces em Jesus Cristo.",
+    "valor_principio": "Ouvir e anotar uma aplicação prática de cada mensagem transforma o estudo em direção diária.",
+    "ultimos_dias": "Nos últimos dias, as mensagens de Conferência Geral ajudam a distinguir o essencial do ruído e a fortalecer a fé.",
+    "discursos": [
+      "Discursos de Conferência Geral em português sobre convênios, alicerces espirituais e preparo."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/general-conference?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/3?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=conferencia+geral+preparacao+espiritual+portugues"
+    ],
+    "arquivo_origem": "conferencia_geral_e_profecias_01.json"
+  },
+  {
+    "id": "CG-UD-002",
+    "area": "Conferência Geral e Últimos Dias",
+    "tema": "Coligação de Israel e Esperança em Meio às Mudanças do Mundo",
+    "referencia": "1 Néfi 14:14 e Conferência Geral",
+    "resumo_escritura": "Os justos e os que buscam o Senhor são coligados em retidão e recebem poder e proteção espiritual mesmo em tempos difíceis.",
+    "valor_principio": "A coligação começa no coração quando escolhemos fazer e guardar convênios com Deus.",
+    "ultimos_dias": "A coligação é um dos sinais centrais dos últimos dias e traz propósito diante das incertezas globais.",
+    "discursos": [
+      "Mensagens de Conferência Geral e artigos da Liahona sobre a coligação de Israel."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/general-conference?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=coligacao+de+israel+conferencia+geral+portugues"
+    ],
+    "arquivo_origem": "conferencia_geral_e_profecias_01.json"
+  },
+  {
+    "id": "EST-COMP-001",
+    "area": "Estudos do Evangelho e Vida Cristã",
+    "tema": "Fé em Jesus Cristo, Arrependimento e Recomeço Diário",
+    "referencia": "Mosias 4:9-10 e 3 Néfi 27:20",
+    "resumo_escritura": "Crer em Deus, reconhecer falhas com humildade e buscar mudança sincera renovam a esperança e a paz interior.",
+    "valor_principio": "Recomeçar não é fracasso; é a disposição contínua de alinhar escolhas ao que é bom.",
+    "ultimos_dias": "Nos últimos dias, ter um caminho simples de arrependimento e renovação evita o peso da culpa paralisante.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/4?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/27?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=fe+em+jesus+cristo+e+arrependimento+portugues"
+    ],
+    "arquivo_origem": "estudos_complementares_site_01.json"
+  },
+  {
+    "id": "HIST-RST-001",
+    "area": "História da Restauração e Testemunho",
+    "tema": "Buscar a Verdade com Sinceridade e Cultivar o Testemunho",
+    "referencia": "Tiago 1:5-6 e Joseph Smith — História 1:11-20",
+    "resumo_escritura": "Pedir a Deus com fé, sem vacilar, abre caminho para entendimento, resposta e convicção pessoal.",
+    "valor_principio": "O testemunho cresce quando a pessoa busca luz com sinceridade e vive aquilo que já compreendeu.",
+    "ultimos_dias": "Nos últimos dias, um testemunho pessoal vivido e sincero sustenta a fé diante de qualquer dúvida externa.",
+    "discursos": [
+      "História da Igreja, Santos e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=joseph+smith+historia+tiago+1+5+portugues"
+    ],
+    "arquivo_origem": "historia_restauracao_e_testemunho_01.json"
+  },
+  {
     "id": "LIAH-ANT-001",
     "area": "A Liahona (Edições Anteriores e Clássicas)",
     "tema": "A Liahona como Bússola Espiritual nas Edições Históricas",
@@ -138,6 +238,26 @@
       "https://www.youtube.com/results?search_query=esperanca+perseveranca+a+liahona+portugues"
     ],
     "arquivo_origem": "liahona_antigas_e_atuais_03.json"
+  },
+  {
+    "id": "LIAH-COMP-004",
+    "area": "A Liahona (Edições Anteriores e Atuais)",
+    "tema": "Paz Interior, Gratidão e Olhar Firme na Revista A Liahona",
+    "referencia": "Filipenses 4:6-8 e Revista A Liahona",
+    "resumo_escritura": "Apresentar petições com gratidão e focar no que é verdadeiro, respeitável, justo, puro e amável traz paz que guarda o coração.",
+    "valor_principio": "Direcionar a atenção para o que edifica muda o tom emocional de dias pesados.",
+    "ultimos_dias": "Nos últimos dias de excesso de notícias difíceis, cultivar gratidão e foco no que edifica ajuda a manter o equilíbrio.",
+    "discursos": [
+      "Artigos clássicos e atuais da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/philip/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=filipenses+4+paz+de+deus+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_04.json"
   },
   {
     "id": "LIV-BOM-001",
@@ -358,6 +478,106 @@
       "https://www.youtube.com/results?search_query=topicos+do+evangelho+estudo+portugues"
     ],
     "arquivo_origem": "livros_obras_padrao_03.json"
+  },
+  {
+    "id": "MAN-TMP-001",
+    "area": "Templo e História da Família",
+    "tema": "Convênios, Paz no Templo e Conexão entre Gerações",
+    "referencia": "Malaquias 4:5-6 e D&C 110:13-16",
+    "resumo_escritura": "Voltar o coração dos pais aos filhos e dos filhos aos pais une gerações e traz espírito de paz e propósito.",
+    "valor_principio": "Lembrar nossas raízes e convênios dá senso de pertencimento e continuidade eterna.",
+    "ultimos_dias": "Nos últimos dias, a obra do templo e da história da família amplia a paz e o foco eterno.",
+    "discursos": [
+      "Recursos de Templo e História da Família, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/temples?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/110?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=templo+e+historia+da+familia+portugues"
+    ],
+    "arquivo_origem": "manuais_templo_e_historia_01.json"
+  },
+  {
+    "id": "MAN-GER-001",
+    "area": "Manual Geral e Ministrar",
+    "tema": "Ministrar com Amor, Escuta Atenta e Serviço Prático",
+    "referencia": "Manual Geral e Mosias 18:8-10",
+    "resumo_escritura": "Estar disposto a carregar os fardos uns dos outros e consolar os que necessitam de consolo define o serviço cristão.",
+    "valor_principio": "Ministrar de verdade começa por ouvir com atenção e notar necessidades reais sem julgamento.",
+    "ultimos_dias": "Nos últimos dias de isolamento digital, o cuidado próximo e sincero fortalece a comunidade.",
+    "discursos": [
+      "Manual Geral: Servir em A Igreja de Jesus Cristo dos Santos dos Últimos Dias e A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/general-handbook?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=ministrar+como+cristo+manual+geral+portugues"
+    ],
+    "arquivo_origem": "manuais_templo_e_historia_01.json"
+  },
+  {
+    "id": "PROF-UD-001",
+    "area": "Profecias e Sinais dos Tempos",
+    "tema": "Discernimento, Vigilância e Confiança nos Últimos Dias",
+    "referencia": "Mateus 24:36-44 e D&C 45:56-59",
+    "resumo_escritura": "Vigiar, manter-se firme nos princípios e olhar para as promessas de luz ajuda a não ser surpreendido pelo medo.",
+    "valor_principio": "Fé serena enxerga além do barulho momentâneo e mantém o coração ancorado no que permanece.",
+    "ultimos_dias": "Os últimos dias exigem discernimento, humildade e constância na busca de luz verdadeira.",
+    "discursos": [
+      "Estudos das escrituras, Conferência Geral e revista A Liahona sobre os últimos dias."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=sinais+dos+tempos+e+confianca+em+cristo+portugues"
+    ],
+    "arquivo_origem": "profecias_e_sinais_tempos_01.json"
+  },
+  {
+    "id": "REV-JOV-001",
+    "area": "Para a Força dos Jovens e Liahona",
+    "tema": "Escolhas, Identidade em Cristo e Coragem Moral",
+    "referencia": "Para a Força dos Jovens e 1 Timóteo 4:12",
+    "resumo_escritura": "Ser exemplo na palavra, no trato, na caridade, no espírito, na fé e na pureza fortalece a identidade espiritual.",
+    "valor_principio": "Princípios claros ajudam a decidir com liberdade e consciência tranquila antes que a pressão aumente.",
+    "ultimos_dias": "Nos últimos dias, ter firmeza nos próprios valores evita seguir multidões sem rumo.",
+    "discursos": [
+      "Guia Para a Força dos Jovens e artigos da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/1-tim/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=para+a+forca+dos+jovens+escolhas+portugues"
+    ],
+    "arquivo_origem": "revistas_jovens_e_familia_01.json"
+  },
+  {
+    "id": "REV-AMI-001",
+    "area": "Meu Amigo e Estudo no Lar",
+    "tema": "Simplicidade, Gratidão e Bondade no Cotidiano",
+    "referencia": "Meu Amigo, Vem, e Segue-Me e Efésios 4:32",
+    "resumo_escritura": "Ser bondosos uns para com os outros, compassivos e perdoar torna o ambiente mais leve e acolhedor.",
+    "valor_principio": "Começar pelo simples e pelo afeto diário cria bases sólidas que acompanham a vida inteira.",
+    "ultimos_dias": "Nos últimos dias, cultivar bondade genuína e gratidão ajuda a combater a dureza do mundo.",
+    "discursos": [
+      "Histórias e atividades de Meu Amigo, Vem, e Segue-Me e A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/friend?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/eph/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=meu+amigo+bondade+gratidao+portugues"
+    ],
+    "arquivo_origem": "revistas_jovens_e_familia_01.json"
   },
   {
     "id": "UD-P01-001",

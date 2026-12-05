@@ -1,5 +1,45 @@
 [
   {
+    "id": "CG-UD-002",
+    "area": "Conferência Geral e Últimos Dias",
+    "tema": "Coligação de Israel e Esperança em Meio às Mudanças do Mundo",
+    "referencia": "1 Néfi 14:14 e Conferência Geral",
+    "resumo_escritura": "Os justos e os que buscam o Senhor são coligados em retidão e recebem poder e proteção espiritual mesmo em tempos difíceis.",
+    "valor_principio": "A coligação começa no coração quando escolhemos fazer e guardar convênios com Deus.",
+    "ultimos_dias": "A coligação é um dos sinais centrais dos últimos dias e traz propósito diante das incertezas globais.",
+    "discursos": [
+      "Mensagens de Conferência Geral e artigos da Liahona sobre a coligação de Israel."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/general-conference?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=coligacao+de+israel+conferencia+geral+portugues"
+    ],
+    "arquivo_origem": "conferencia_geral_e_profecias_01.json"
+  },
+  {
+    "id": "PROF-UD-001",
+    "area": "Profecias e Sinais dos Tempos",
+    "tema": "Discernimento, Vigilância e Confiança nos Últimos Dias",
+    "referencia": "Mateus 24:36-44 e D&C 45:56-59",
+    "resumo_escritura": "Vigiar, manter-se firme nos princípios e olhar para as promessas de luz ajuda a não ser surpreendido pelo medo.",
+    "valor_principio": "Fé serena enxerga além do barulho momentâneo e mantém o coração ancorado no que permanece.",
+    "ultimos_dias": "Os últimos dias exigem discernimento, humildade e constância na busca de luz verdadeira.",
+    "discursos": [
+      "Estudos das escrituras, Conferência Geral e revista A Liahona sobre os últimos dias."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=sinais+dos+tempos+e+confianca+em+cristo+portugues"
+    ],
+    "arquivo_origem": "profecias_e_sinais_tempos_01.json"
+  },
+  {
     "id": "UD-P01-001",
     "area": "Últimos Dias e Preparação",
     "tema": "Vigilância, Serenidade e Preparação Espiritual",

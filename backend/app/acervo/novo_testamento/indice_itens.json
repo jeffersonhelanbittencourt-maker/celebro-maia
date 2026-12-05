@@ -1,5 +1,25 @@
 [
   {
+    "id": "HIST-RST-001",
+    "area": "História da Restauração e Testemunho",
+    "tema": "Buscar a Verdade com Sinceridade e Cultivar o Testemunho",
+    "referencia": "Tiago 1:5-6 e Joseph Smith — História 1:11-20",
+    "resumo_escritura": "Pedir a Deus com fé, sem vacilar, abre caminho para entendimento, resposta e convicção pessoal.",
+    "valor_principio": "O testemunho cresce quando a pessoa busca luz com sinceridade e vive aquilo que já compreendeu.",
+    "ultimos_dias": "Nos últimos dias, um testemunho pessoal vivido e sincero sustenta a fé diante de qualquer dúvida externa.",
+    "discursos": [
+      "História da Igreja, Santos e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=joseph+smith+historia+tiago+1+5+portugues"
+    ],
+    "arquivo_origem": "historia_restauracao_e_testemunho_01.json"
+  },
+  {
     "id": "LIV-NT-001",
     "area": "Novo Testamento",
     "tema": "Novo Testamento: O Ministério de Jesus Cristo e a Paz Verdadeira",
@@ -78,5 +98,25 @@
       "https://www.youtube.com/results?search_query=a+familia+proclamacao+ao+mundo+portugues"
     ],
     "arquivo_origem": "livros_obras_padrao_03.json"
+  },
+  {
+    "id": "REV-AMI-001",
+    "area": "Meu Amigo e Estudo no Lar",
+    "tema": "Simplicidade, Gratidão e Bondade no Cotidiano",
+    "referencia": "Meu Amigo, Vem, e Segue-Me e Efésios 4:32",
+    "resumo_escritura": "Ser bondosos uns para com os outros, compassivos e perdoar torna o ambiente mais leve e acolhedor.",
+    "valor_principio": "Começar pelo simples e pelo afeto diário cria bases sólidas que acompanham a vida inteira.",
+    "ultimos_dias": "Nos últimos dias, cultivar bondade genuína e gratidão ajuda a combater a dureza do mundo.",
+    "discursos": [
+      "Histórias e atividades de Meu Amigo, Vem, e Segue-Me e A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/friend?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/eph/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=meu+amigo+bondade+gratidao+portugues"
+    ],
+    "arquivo_origem": "revistas_jovens_e_familia_01.json"
   }
 ]
