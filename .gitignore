@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+motor_go/buscar_memoria
+.DS_Store
