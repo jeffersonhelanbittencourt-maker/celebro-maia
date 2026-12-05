@@ -60,6 +60,26 @@
     "arquivo_origem": "livros_obras_padrao_01.json"
   },
   {
+    "id": "LIV-OBR-004",
+    "area": "Escrituras e Obras-Padrão",
+    "tema": "Convênios, Obediência Sincera e Força Espiritual",
+    "referencia": "D&C 82:10 e Alma 37:35-37",
+    "resumo_escritura": "Manter os compromissos com o Senhor e buscar sabedoria com humildade traz direção clara e segurança nas escolhas.",
+    "valor_principio": "Pequenas decisões fiéis no cotidiano constroem estabilidade muito maior do que promessas de momento.",
+    "ultimos_dias": "Nos últimos dias, guardar convênios e agir com integridade ajuda a permanecer firme quando o cenário externo muda.",
+    "discursos": [
+      "Estudos das Obras-Padrão, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/82?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=convenios+e+obediencia+escrituras+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_04.json"
+  },
+  {
     "id": "MAN-TMP-001",
     "area": "Templo e História da Família",
     "tema": "Convênios, Paz no Templo e Conexão entre Gerações",

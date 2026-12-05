@@ -180,6 +180,26 @@
     "arquivo_origem": "liahona_antigas_e_atuais_04.json"
   },
   {
+    "id": "LIAH-COMP-005",
+    "area": "A Liahona (Edições Anteriores e Atuais)",
+    "tema": "Serviço Humilde, Compaixão e Luz no Dia a Dia na Revista A Liahona",
+    "referencia": "Mateus 5:14-16 e Revista A Liahona",
+    "resumo_escritura": "Deixar a luz brilhar por meio de boas obras sinceras ajuda outras pessoas a enxergarem esperança e bondade.",
+    "valor_principio": "Atitudes simples de gentileza e apoio real têm peso duradouro na vida de quem está perto.",
+    "ultimos_dias": "Nos últimos dias, ser fonte de luz e calma no ambiente em que vivemos faz diferença concreta.",
+    "discursos": [
+      "Edições antigas e recentes da revista A Liahona em português sobre serviço e luz de Cristo."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=deixar+a+luz+brilhar+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_05.json"
+  },
+  {
     "id": "REV-JOV-001",
     "area": "Para a Força dos Jovens e Liahona",
     "tema": "Escolhas, Identidade em Cristo e Coragem Moral",

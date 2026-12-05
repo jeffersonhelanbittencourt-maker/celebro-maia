@@ -1,8 +1,8 @@
 {
   "status": "manifesto_gerado",
-  "gerado_em": "2026-12-05T20:34:25",
+  "gerado_em": "2026-12-05T20:42:01",
   "repositorio_local": "/data/data/com.termux/files/home/projetos/maia-cerebro-hibrido",
-  "total_arquivos": 121,
+  "total_arquivos": 129,
   "arquivos": [
     {
       "arquivo": ".gitignore",
@@ -11,18 +11,18 @@
     },
     {
       "arquivo": "base_cerebro.json",
-      "tamanho_bytes": 86014,
-      "sha256": "f8b9cb3ad46a2ab58b1fbe407912761d2f447ef90558be4a59ea48d99a47db0d"
+      "tamanho_bytes": 89244,
+      "sha256": "451737ffcffeaf881f6996c2aed664d38df1dc5c2309ae2282e0b3e541125614"
     },
     {
       "arquivo": "cerebro.db",
       "tamanho_bytes": 98304,
-      "sha256": "64abcbdbd49a64d25421d022b67c544fc6e7855b353e21ddee72779da92354f0"
+      "sha256": "54d84a6e90e593a7bbe29c52ad23c96a5ccc5b35eee35abd54200a39c628ab28"
     },
     {
       "arquivo": "dados/catalogo_cerebro.csv",
-      "tamanho_bytes": 12914,
-      "sha256": "0b0073f0e10e99906c86e5d2b937c9d475328dee014489c5c25415b68c2fe129"
+      "tamanho_bytes": 13406,
+      "sha256": "1fe5d7ad7a19e7c77c54f0539c8c2976ee76d96c388b60a8c9b0bf401c7519b8"
     },
     {
       "arquivo": "dados/importacoes/autossuficiencia_e_resiliencia_01.json",
@@ -65,6 +65,11 @@
       "sha256": "8ad5dce96a4679b8757ca73307d09f32440947ab4f1c63b7a96339a1647d0187"
     },
     {
+      "arquivo": "dados/importacoes/liahona_antigas_e_atuais_05.json",
+      "tamanho_bytes": 1038,
+      "sha256": "232f3665c679fcbbe19b811b2c7bf156fa9f4afd93b4de790569c6d4690be53e"
+    },
+    {
       "arquivo": "dados/importacoes/livros_obras_padrao_01.json",
       "tamanho_bytes": 4214,
       "sha256": "632afe9fe0ec5969b59c7e029366bd8e063ba6d8193fa7891f0ea16ffbdc3fb3"
@@ -78,6 +83,11 @@
       "arquivo": "dados/importacoes/livros_obras_padrao_03.json",
       "tamanho_bytes": 3090,
       "sha256": "01565a940191263e9adcac62d499df003840e0c2dc0957be688ccc0d132f37e7"
+    },
+    {
+      "arquivo": "dados/importacoes/livros_obras_padrao_04.json",
+      "tamanho_bytes": 1035,
+      "sha256": "0e866837deeaf761297913c855d5b7f0cff515bba3be26f9a7e61f4cd834bd4a"
     },
     {
       "arquivo": "dados/importacoes/manuais_templo_e_historia_01.json",
@@ -180,6 +190,11 @@
       "sha256": "6af56b6d73ab432ea0256219fdcb887bef65d608df3ee9a6acccc53e07b22bdf"
     },
     {
+      "arquivo": "dados/importacoes/ultimos_dias_preparo_e_paz_02.json",
+      "tamanho_bytes": 995,
+      "sha256": "5dad942376d4810a012929e584f35959209ddd20cb908efefaa1061f7efef613"
+    },
+    {
       "arquivo": "dados/audio_roteiros/UD-P01-001_roteiro.txt",
       "tamanho_bytes": 1329,
       "sha256": "2257d961c39d69463999ebd4ffb948e5797bb1630e0fffd141485aad0380f6c7"
@@ -236,13 +251,18 @@
     },
     {
       "arquivo": "dados/exportacoes_pdf/catalogo_memorias_maia.pdf",
-      "tamanho_bytes": 23931,
-      "sha256": "612af4106f3b09fc24a3bc107b47cf5c8706d59296e979308ea40a86d42b8817"
+      "tamanho_bytes": 25004,
+      "sha256": "d3d241e26752108bc4d2e67667afbb0f7b8296b374d72d0ade633c90967454ae"
     },
     {
       "arquivo": "dados/exportacoes_pdf/dossie_ultimos_dias.pdf",
       "tamanho_bytes": 8213,
       "sha256": "34fe74283d5fa7a5b6731dcdd80b67318478fceb1c53eeb3de3d12e12726c29c"
+    },
+    {
+      "arquivo": "dados/backups/backup_cerebro_maia_20261205_203425.tar.gz",
+      "tamanho_bytes": 2312615,
+      "sha256": "c7a06babd5b7b461c59c3b99f6dc68ee6f6844eea58efa1507238f57cdad89db"
     },
     {
       "arquivo": "motor_go/buscar_memoria",
@@ -286,13 +306,13 @@
     },
     {
       "arquivo": "backend/app/acervo/doutrina_e_convenios/indice_itens.json",
-      "tamanho_bytes": 4354,
-      "sha256": "5cea4153d9361bb338c97b17dfce4517734dc34b88c8e1b61c7427b3e8f9fa2c"
+      "tamanho_bytes": 5439,
+      "sha256": "ebecf37615ef3ca3c0fb9d848397a927a9bc5f4636039994b671383bb35507d7"
     },
     {
       "arquivo": "backend/app/acervo/liahona/indice_itens.json",
-      "tamanho_bytes": 11030,
-      "sha256": "6cc8106ffad331983c2ab397445059158ee0b53ec5fbc0afe9ae6be0830206e0"
+      "tamanho_bytes": 12123,
+      "sha256": "563d58bf052912acf28c9e8898f72be2072cc3a5363279ce583b89f305dac34d"
     },
     {
       "arquivo": "backend/app/acervo/hinos/indice_itens.json",
@@ -306,8 +326,8 @@
     },
     {
       "arquivo": "backend/app/acervo/ultimos_dias/indice_itens.json",
-      "tamanho_bytes": 56668,
-      "sha256": "e55c0d29e202a7a67d405829bbe5ba5f1f7a382a4b83c6c33ac451538faf0ce1"
+      "tamanho_bytes": 57720,
+      "sha256": "bf6edd181fb7cc209186ad7758860c247f9fbd0df4651bc5f6fcfae8a2542fe2"
     },
     {
       "arquivo": "cerebro_py/acervo_organizador.py",
@@ -343,6 +363,11 @@
       "arquivo": "cerebro_py/buscador_rapido.py",
       "tamanho_bytes": 2263,
       "sha256": "4b29c921cd99d9e457948c99291b238c2ce06078ad520764d44dbf7cdf7ee5dd"
+    },
+    {
+      "arquivo": "cerebro_py/buscador_rapido_por_palavra.py",
+      "tamanho_bytes": 1857,
+      "sha256": "e0d662aed71bbbe3adc7625157adc0cf85f8763f35aae5133f0b1429c187c278"
     },
     {
       "arquivo": "cerebro_py/buscador_referencias.py",
@@ -415,9 +440,19 @@
       "sha256": "118db0af9912688f742f4d00c445ca9c6d993468ead1f00d39c335e4b6d30b37"
     },
     {
+      "arquivo": "cerebro_py/extrator_pdf_texto.py",
+      "tamanho_bytes": 1766,
+      "sha256": "c7631fce40b098bad9cafbb0521d7b535e115bff52158e66903eb95712dd4fdb"
+    },
+    {
       "arquivo": "cerebro_py/filtro_area.py",
       "tamanho_bytes": 1815,
       "sha256": "9a2ff4b92c0d170279a948ec7b0b2204a9a9692a2a6b580cd827a042e66d60ad"
+    },
+    {
+      "arquivo": "cerebro_py/filtros_avancados_imagem.py",
+      "tamanho_bytes": 2100,
+      "sha256": "afb36e7aaab33dd0d11c6c6b1afe04b1fcb6bafba628aec760fdefb554047b76"
     },
     {
       "arquivo": "cerebro_py/gerador_banner_estudo.py",
@@ -443,6 +478,11 @@
       "arquivo": "cerebro_py/gerador_pdf_livro_liahona.py",
       "tamanho_bytes": 3091,
       "sha256": "9acf5a014e5b7b356d4d4bfd85f3553595f8b464f49e248fcae093904c15beea"
+    },
+    {
+      "arquivo": "cerebro_py/gerador_pdf_roteiro_e_notas.py",
+      "tamanho_bytes": 2058,
+      "sha256": "7fbd8f5d8968c37caf4d155ba9437df94cfe32a516e926965c898387a6d16fcf"
     },
     {
       "arquivo": "cerebro_py/gerador_pdf_visual_avancado.py",
