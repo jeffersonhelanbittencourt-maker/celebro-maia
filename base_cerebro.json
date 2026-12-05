@@ -313,5 +313,65 @@
     "links": [],
     "videos_pt": [],
     "arquivo_origem": "ultimos_dias_parte_07.json"
+  },
+  {
+    "id": "UD-P08-001",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Vigilância Espiritual e Discernimento",
+    "referencia": "Mateus 24:42-44 e D&C 45:56-57",
+    "resumo_escritura": "O Senhor exorta os discípulos a vigiarem, orarem continuamente e manterem a lâmpada da fé abastecida com óleo de conversão genuína.",
+    "valor_principio": "Vigiar não é viver em medo ansioso, mas cultivar atenção espiritual constante para reconhecer a verdade e agir com serenidade.",
+    "ultimos_dias": "Em meio a informações rápidas e distrações constantes, o discernimento nasce do hábito diário de oração, leitura das escrituras e obediência simples.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre vigilância espiritual, preparação e óleo da conversão."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=vigilancia+espiritual+ultimos+dias+conferencia+geral+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_08.json"
+  },
+  {
+    "id": "UD-P08-002",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Unidade, Caridade e Fortalecimento da Família",
+    "referencia": "Mosias 18:21 e 4 Néfi 1:15-17",
+    "resumo_escritura": "As escrituras mostram que a paz duradoura surge quando os corações estão unidos em amor, sem contendas e cuidando uns dos outros.",
+    "valor_principio": "A caridade e a paciência no lar e na comunidade criam um refúgio espiritual mesmo quando o cenário externo está turbulento.",
+    "ultimos_dias": "Fortalecer laços familiares, perdoar rápido e servir com simplicidade são defesas reais contra o isolamento e a dureza dos últimos dias.",
+    "discursos": [
+      "Discursos da revista A Liahona e Conferência Geral sobre unidade, caridade e fortalecimento do lar."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/4-ne/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=unidade+caridade+familia+ultimos+dias+liahona+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_08.json"
+  },
+  {
+    "id": "UD-P08-003",
+    "area": "Últimos Dias e Preparação",
+    "tema": "Esperança em Cristo e Paz que Excede o Entendimento",
+    "referencia": "Éter 12:4 e Filipenses 4:6-7",
+    "resumo_escritura": "A esperança ligada a Jesus Cristo funciona como âncora segura para a alma, trazendo paz que guarda o coração e a mente.",
+    "valor_principio": "Confiar nas promessas de Deus transforma incertezas em firmeza tranquila e gratidão mesmo em dias difíceis.",
+    "ultimos_dias": "Manter a esperança viva em Cristo ajuda a atravessar provações sem perder o propósito, a mansidão e a confiança no futuro.",
+    "discursos": [
+      "Mensagens de Conferência Geral e Liahona sobre esperança em Jesus Cristo e paz espiritual nos últimos dias."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/philip/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=esperanca+em+cristo+paz+ultimos+dias+portugues"
+    ],
+    "arquivo_origem": "ultimos_dias_parte_08.json"
   }
 ]
