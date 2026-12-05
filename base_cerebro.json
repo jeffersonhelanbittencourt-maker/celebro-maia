@@ -60,6 +60,86 @@
     "arquivo_origem": "liahona_antigas_e_atuais_01.json"
   },
   {
+    "id": "LIAH-ANT-002",
+    "area": "A Liahona (Edições Anteriores e Clássicas)",
+    "tema": "Lições Duradouras das Edições Anteriores da Revista A Liahona",
+    "referencia": "Romanos 15:4 e Revista A Liahona (Acervo Histórico)",
+    "resumo_escritura": "Tudo o que foi escrito para o nosso ensino traz paciência e consolação por meio das escrituras e dos ensinamentos preservados.",
+    "valor_principio": "Consultar mensagens antigas da Liahona ajuda a enxergar a continuidade da fé ao longo das gerações.",
+    "ultimos_dias": "Nos últimos dias, aprender com gerações anteriores dá fôlego e perspectiva em momentos difíceis.",
+    "discursos": [
+      "Artigos históricos e mensagens da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/15?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=a+liahona+mensagens+antigas+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_02.json"
+  },
+  {
+    "id": "LIAH-ATU-002",
+    "area": "A Liahona (Edições Recentes e Atuais)",
+    "tema": "Aplicação Prática das Edições Atuais da Liahona no Dia a Dia",
+    "referencia": "Tiago 1:22 e Revista A Liahona (Edições Atuais)",
+    "resumo_escritura": "Ser praticante da palavra, e não apenas ouvinte, transforma o estudo em mudança real de atitude e conduta.",
+    "valor_principio": "Escolher uma aplicação prática após ler um artigo da Liahona torna o estudo vivo e concreto.",
+    "ultimos_dias": "Nas edições atuais da Liahona, a aplicação diária ajuda a manter o foco nos últimos dias.",
+    "discursos": [
+      "Edições recentes da revista A Liahona e orientações de estudo pessoal."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=praticantes+da+palavra+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_02.json"
+  },
+  {
+    "id": "LIAH-ANT-003",
+    "area": "A Liahona (Edições Anteriores e Clássicas)",
+    "tema": "Memória Espiritual e Continuidade nas Edições Anteriores da Liahona",
+    "referencia": "Mosias 1:4-5 e Revista A Liahona (Acervo Anterior)",
+    "resumo_escritura": "Guardar na memória os ensinamentos e experiências espirituais do passado ajuda a manter firmeza no presente.",
+    "valor_principio": "Revisitar mensagens antigas da Liahona renova a gratidão e evita o esquecimento do que já edificou.",
+    "ultimos_dias": "Nos últimos dias, manter viva a memória espiritual ajuda a não perder a direção diante de novas pressões.",
+    "discursos": [
+      "Artigos de edições anteriores da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=revista+a+liahona+memoria+espiritual+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_03.json"
+  },
+  {
+    "id": "LIAH-ATU-003",
+    "area": "A Liahona (Edições Recentes e Atuais)",
+    "tema": "Esperança Ativa e Resiliência nas Edições Recentes da Liahona",
+    "referencia": "Romanos 12:12 e Revista A Liahona (Edições Recentes)",
+    "resumo_escritura": "Alegrar-se na esperança, ser paciente na tribulação e perseverar na oração sustentam a força interior.",
+    "valor_principio": "Esperança ativa une confiança em Deus com atitude serena no cotidiano.",
+    "ultimos_dias": "Nas edições recentes da Liahona, a esperança em Cristo é destacada como âncora para os últimos dias.",
+    "discursos": [
+      "Mensagens recentes da revista A Liahona em português sobre esperança e perseverança."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/12?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=esperanca+perseveranca+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_03.json"
+  },
+  {
     "id": "LIV-BOM-001",
     "area": "Livro de Mórmon",
     "tema": "O Livro de Mórmon: A Pedra Angular e o Caminho da Fé",
@@ -138,6 +218,146 @@
       "https://www.youtube.com/results?search_query=santos+historia+da+igreja+portugues"
     ],
     "arquivo_origem": "livros_obras_padrao_01.json"
+  },
+  {
+    "id": "LIV-VT-001",
+    "area": "Velho Testamento",
+    "tema": "Velho Testamento: Alianças, Profecias e Livramento Divino",
+    "referencia": "Gênesis 12:1-3 e Isaías 54:10",
+    "resumo_escritura": "As alianças do Senhor e a promessa de misericórdia permanecem firmes mesmo quando montes se abalam ou o cenário muda.",
+    "valor_principio": "Confiar nas promessas de Deus dá segurança e sentido mesmo em épocas de prova ou transição.",
+    "ultimos_dias": "Muitas profecias do Velho Testamento apontam diretamente para a coligação e os desafios dos últimos dias.",
+    "discursos": [
+      "Estudos do Velho Testamento, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/54?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=velho+testamento+aliancas+profecias+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_02.json"
+  },
+  {
+    "id": "LIV-NT-001",
+    "area": "Novo Testamento",
+    "tema": "Novo Testamento: O Ministério de Jesus Cristo e a Paz Verdadeira",
+    "referencia": "João 14:27 e Mateus 11:28-30",
+    "resumo_escritura": "Jesus Cristo oferece descanso aos sobrecarregados e uma paz que o mundo não consegue dar nem tirar.",
+    "valor_principio": "Aprender com o exemplo e os ensinamentos de Cristo alivia fardos pesados e renova as forças.",
+    "ultimos_dias": "Nos últimos dias de ansiedade e pressa, voltar-se a Cristo traz paz interior real.",
+    "discursos": [
+      "Estudos do Novo Testamento, Vem, e Segue-Me e artigos da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/john/14?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=novo+testamento+paz+de+cristo+joao+14+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_02.json"
+  },
+  {
+    "id": "LIV-PE-001",
+    "area": "Princípios do Evangelho",
+    "tema": "Princípios do Evangelho: Fé, Arrependimento e Crescimento Espiritual",
+    "referencia": "Princípios do Evangelho e Hebreus 6:1-2",
+    "resumo_escritura": "Os princípios fundamentais do evangelho formam a base sólida sobre a qual o discípulo constrói sua vida espiritual.",
+    "valor_principio": "Revisitar os fundamentos evita complicar o essencial e fortalece a coerência diária.",
+    "ultimos_dias": "Nos últimos dias, ter clareza nos princípios básicos protege contra desvios e confusão doutrinária.",
+    "discursos": [
+      "Manual Princípios do Evangelho e estudos complementares da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/gospel-principles?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/heb/6?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=principios+do+evangelho+fe+arrependimento+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_02.json"
+  },
+  {
+    "id": "LIV-PME-001",
+    "area": "Pregar Meu Evangelho",
+    "tema": "Pregar Meu Evangelho: Compartilhar a Luz com Amor e Clareza",
+    "referencia": "Pregar Meu Evangelho e 1 Pedro 3:15",
+    "resumo_escritura": "Compartilhar verdades espirituais com clareza, humildade e amor convida outras pessoas a sentirem paz e esperança.",
+    "valor_principio": "Falar de fé com respeito e simplicidade constrói pontes em vez de gerar discussões vazias.",
+    "ultimos_dias": "Nos últimos dias, saber explicar o que se crê com calma e bondade é uma habilidade essencial.",
+    "discursos": [
+      "Guia Pregar Meu Evangelho e mensagens da Liahona sobre partilhar o evangelho."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/preach-my-gospel-2023?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/3?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=pregar+meu+evangelho+compartilhar+amor+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_02.json"
+  },
+  {
+    "id": "LIV-FAM-001",
+    "area": "A Família: Proclamação ao Mundo",
+    "tema": "A Família: Alicerce de Amor, Paciência e Responsabilidade",
+    "referencia": "A Família: Proclamação ao Mundo e Efésios 4:2-3",
+    "resumo_escritura": "Lares bem-sucedidos são estabelecidos e mantidos com base nos princípios da fé, oração, perdão, respeito, compaixão e trabalho útil.",
+    "valor_principio": "Cultivar paciência, escuta e bondade no convívio diário fortalece vínculos duradouros.",
+    "ultimos_dias": "Nos últimos dias de pressa e desgaste emocional, o lar pode ser um espaço de paz e acolhimento quando guiado por bons princípios.",
+    "discursos": [
+      "A Família: Proclamação ao Mundo e mensagens da revista A Liahona sobre fortalecimento do lar."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/the-family-a-proclamation-to-the-world?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/eph/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=a+familia+proclamacao+ao+mundo+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_03.json"
+  },
+  {
+    "id": "LIV-HIN-001",
+    "area": "Hinos e Música Sacra",
+    "tema": "Hinos e Música Edificante: Paz, Reverência e Consolo",
+    "referencia": "D&C 25:12 e Efésios 5:19",
+    "resumo_escritura": "A música sincera e edificante eleva o espírito, convida sentimentos de paz e ajuda a lembrar verdades eternas.",
+    "valor_principio": "O que ouvimos e cantamos influencia o clima emocional e espiritual do dia.",
+    "ultimos_dias": "Nos últimos dias, buscar música que traga calma e esperança ajuda a equilibrar a mente.",
+    "discursos": [
+      "Hinos da Igreja, música de Conferência Geral e artigos da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/hymns?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/25?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=hinos+da+igreja+paz+e+esperanca+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_03.json"
+  },
+  {
+    "id": "LIV-TOP-001",
+    "area": "Tópicos do Evangelho e Vem, e Segue-Me",
+    "tema": "Tópicos do Evangelho: Estudo Direcionado por Assunto",
+    "referencia": "Tópicos do Evangelho e 2 Néfi 32:3",
+    "resumo_escritura": "Estudar por tópicos reúne escrituras, princípios e orientações proféticas em torno de um assunto específico para maior clareza.",
+    "valor_principio": "Organizar o estudo por tema ajuda a responder dúvidas reais com base sólida.",
+    "ultimos_dias": "Nos últimos dias, ter clareza temática facilita manter o estudo constante e focado.",
+    "discursos": [
+      "Guia Tópicos do Evangelho, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/gospel-topics?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/32?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=topicos+do+evangelho+estudo+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_03.json"
   },
   {
     "id": "UD-P01-001",

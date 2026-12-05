@@ -1,0 +1,40 @@
+[
+  {
+    "id": "LIAH-ANT-002",
+    "area": "A Liahona (Edições Anteriores e Clássicas)",
+    "tema": "Lições Duradouras das Edições Anteriores da Revista A Liahona",
+    "referencia": "Romanos 15:4 e Revista A Liahona (Acervo Histórico)",
+    "resumo_escritura": "Tudo o que foi escrito para o nosso ensino traz paciência e consolação por meio das escrituras e dos ensinamentos preservados.",
+    "valor_principio": "Consultar mensagens antigas da Liahona ajuda a enxergar a continuidade da fé ao longo das gerações.",
+    "ultimos_dias": "Nos últimos dias, aprender com gerações anteriores dá fôlego e perspectiva em momentos difíceis.",
+    "discursos": [
+      "Artigos históricos e mensagens da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/15?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=a+liahona+mensagens+antigas+portugues"
+    ]
+  },
+  {
+    "id": "LIAH-ATU-002",
+    "area": "A Liahona (Edições Recentes e Atuais)",
+    "tema": "Aplicação Prática das Edições Atuais da Liahona no Dia a Dia",
+    "referencia": "Tiago 1:22 e Revista A Liahona (Edições Atuais)",
+    "resumo_escritura": "Ser praticante da palavra, e não apenas ouvinte, transforma o estudo em mudança real de atitude e conduta.",
+    "valor_principio": "Escolher uma aplicação prática após ler um artigo da Liahona torna o estudo vivo e concreto.",
+    "ultimos_dias": "Nas edições atuais da Liahona, a aplicação diária ajuda a manter o foco nos últimos dias.",
+    "discursos": [
+      "Edições recentes da revista A Liahona e orientações de estudo pessoal."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=praticantes+da+palavra+a+liahona+portugues"
+    ]
+  }
+]

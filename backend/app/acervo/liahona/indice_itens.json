@@ -58,5 +58,85 @@
       "https://www.youtube.com/results?search_query=vem+e+segue+me+a+liahona+portugues"
     ],
     "arquivo_origem": "liahona_antigas_e_atuais_01.json"
+  },
+  {
+    "id": "LIAH-ANT-002",
+    "area": "A Liahona (Edições Anteriores e Clássicas)",
+    "tema": "Lições Duradouras das Edições Anteriores da Revista A Liahona",
+    "referencia": "Romanos 15:4 e Revista A Liahona (Acervo Histórico)",
+    "resumo_escritura": "Tudo o que foi escrito para o nosso ensino traz paciência e consolação por meio das escrituras e dos ensinamentos preservados.",
+    "valor_principio": "Consultar mensagens antigas da Liahona ajuda a enxergar a continuidade da fé ao longo das gerações.",
+    "ultimos_dias": "Nos últimos dias, aprender com gerações anteriores dá fôlego e perspectiva em momentos difíceis.",
+    "discursos": [
+      "Artigos históricos e mensagens da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/15?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=a+liahona+mensagens+antigas+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_02.json"
+  },
+  {
+    "id": "LIAH-ATU-002",
+    "area": "A Liahona (Edições Recentes e Atuais)",
+    "tema": "Aplicação Prática das Edições Atuais da Liahona no Dia a Dia",
+    "referencia": "Tiago 1:22 e Revista A Liahona (Edições Atuais)",
+    "resumo_escritura": "Ser praticante da palavra, e não apenas ouvinte, transforma o estudo em mudança real de atitude e conduta.",
+    "valor_principio": "Escolher uma aplicação prática após ler um artigo da Liahona torna o estudo vivo e concreto.",
+    "ultimos_dias": "Nas edições atuais da Liahona, a aplicação diária ajuda a manter o foco nos últimos dias.",
+    "discursos": [
+      "Edições recentes da revista A Liahona e orientações de estudo pessoal."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=praticantes+da+palavra+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_02.json"
+  },
+  {
+    "id": "LIAH-ANT-003",
+    "area": "A Liahona (Edições Anteriores e Clássicas)",
+    "tema": "Memória Espiritual e Continuidade nas Edições Anteriores da Liahona",
+    "referencia": "Mosias 1:4-5 e Revista A Liahona (Acervo Anterior)",
+    "resumo_escritura": "Guardar na memória os ensinamentos e experiências espirituais do passado ajuda a manter firmeza no presente.",
+    "valor_principio": "Revisitar mensagens antigas da Liahona renova a gratidão e evita o esquecimento do que já edificou.",
+    "ultimos_dias": "Nos últimos dias, manter viva a memória espiritual ajuda a não perder a direção diante de novas pressões.",
+    "discursos": [
+      "Artigos de edições anteriores da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=revista+a+liahona+memoria+espiritual+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_03.json"
+  },
+  {
+    "id": "LIAH-ATU-003",
+    "area": "A Liahona (Edições Recentes e Atuais)",
+    "tema": "Esperança Ativa e Resiliência nas Edições Recentes da Liahona",
+    "referencia": "Romanos 12:12 e Revista A Liahona (Edições Recentes)",
+    "resumo_escritura": "Alegrar-se na esperança, ser paciente na tribulação e perseverar na oração sustentam a força interior.",
+    "valor_principio": "Esperança ativa une confiança em Deus com atitude serena no cotidiano.",
+    "ultimos_dias": "Nas edições recentes da Liahona, a esperança em Cristo é destacada como âncora para os últimos dias.",
+    "discursos": [
+      "Mensagens recentes da revista A Liahona em português sobre esperança e perseverança."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/12?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=esperanca+perseveranca+a+liahona+portugues"
+    ],
+    "arquivo_origem": "liahona_antigas_e_atuais_03.json"
   }
 ]

@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "LIV-VT-001",
+    "area": "Velho Testamento",
+    "tema": "Velho Testamento: Alianças, Profecias e Livramento Divino",
+    "referencia": "Gênesis 12:1-3 e Isaías 54:10",
+    "resumo_escritura": "As alianças do Senhor e a promessa de misericórdia permanecem firmes mesmo quando montes se abalam ou o cenário muda.",
+    "valor_principio": "Confiar nas promessas de Deus dá segurança e sentido mesmo em épocas de prova ou transição.",
+    "ultimos_dias": "Muitas profecias do Velho Testamento apontam diretamente para a coligação e os desafios dos últimos dias.",
+    "discursos": [
+      "Estudos do Velho Testamento, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/54?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=velho+testamento+aliancas+profecias+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_02.json"
+  }
+]

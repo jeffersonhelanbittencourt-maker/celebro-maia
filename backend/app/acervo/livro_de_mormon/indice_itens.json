@@ -18,5 +18,25 @@
       "https://www.youtube.com/results?search_query=livro+de+mormon+pedra+angular+portugues"
     ],
     "arquivo_origem": "livros_obras_padrao_01.json"
+  },
+  {
+    "id": "LIV-TOP-001",
+    "area": "Tópicos do Evangelho e Vem, e Segue-Me",
+    "tema": "Tópicos do Evangelho: Estudo Direcionado por Assunto",
+    "referencia": "Tópicos do Evangelho e 2 Néfi 32:3",
+    "resumo_escritura": "Estudar por tópicos reúne escrituras, princípios e orientações proféticas em torno de um assunto específico para maior clareza.",
+    "valor_principio": "Organizar o estudo por tema ajuda a responder dúvidas reais com base sólida.",
+    "ultimos_dias": "Nos últimos dias, ter clareza temática facilita manter o estudo constante e focado.",
+    "discursos": [
+      "Guia Tópicos do Evangelho, Vem, e Segue-Me e revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/gospel-topics?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/32?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=topicos+do+evangelho+estudo+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_03.json"
   }
 ]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "LIAH-ANT-003",
+    "area": "A Liahona (Edições Anteriores e Clássicas)",
+    "tema": "Memória Espiritual e Continuidade nas Edições Anteriores da Liahona",
+    "referencia": "Mosias 1:4-5 e Revista A Liahona (Acervo Anterior)",
+    "resumo_escritura": "Guardar na memória os ensinamentos e experiências espirituais do passado ajuda a manter firmeza no presente.",
+    "valor_principio": "Revisitar mensagens antigas da Liahona renova a gratidão e evita o esquecimento do que já edificou.",
+    "ultimos_dias": "Nos últimos dias, manter viva a memória espiritual ajuda a não perder a direção diante de novas pressões.",
+    "discursos": [
+      "Artigos de edições anteriores da revista A Liahona em português."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/1?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=revista+a+liahona+memoria+espiritual+portugues"
+    ]
+  },
+  {
+    "id": "LIAH-ATU-003",
+    "area": "A Liahona (Edições Recentes e Atuais)",
+    "tema": "Esperança Ativa e Resiliência nas Edições Recentes da Liahona",
+    "referencia": "Romanos 12:12 e Revista A Liahona (Edições Recentes)",
+    "resumo_escritura": "Alegrar-se na esperança, ser paciente na tribulação e perseverar na oração sustentam a força interior.",
+    "valor_principio": "Esperança ativa une confiança em Deus com atitude serena no cotidiano.",
+    "ultimos_dias": "Nas edições recentes da Liahona, a esperança em Cristo é destacada como âncora para os últimos dias.",
+    "discursos": [
+      "Mensagens recentes da revista A Liahona em português sobre esperança e perseverança."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/12?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=esperanca+perseveranca+a+liahona+portugues"
+    ]
+  }
+]

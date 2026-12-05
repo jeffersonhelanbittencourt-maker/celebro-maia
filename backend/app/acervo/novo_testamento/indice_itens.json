@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "LIV-NT-001",
+    "area": "Novo Testamento",
+    "tema": "Novo Testamento: O Ministério de Jesus Cristo e a Paz Verdadeira",
+    "referencia": "João 14:27 e Mateus 11:28-30",
+    "resumo_escritura": "Jesus Cristo oferece descanso aos sobrecarregados e uma paz que o mundo não consegue dar nem tirar.",
+    "valor_principio": "Aprender com o exemplo e os ensinamentos de Cristo alivia fardos pesados e renova as forças.",
+    "ultimos_dias": "Nos últimos dias de ansiedade e pressa, voltar-se a Cristo traz paz interior real.",
+    "discursos": [
+      "Estudos do Novo Testamento, Vem, e Segue-Me e artigos da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/john/14?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=novo+testamento+paz+de+cristo+joao+14+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_02.json"
+  },
+  {
+    "id": "LIV-PE-001",
+    "area": "Princípios do Evangelho",
+    "tema": "Princípios do Evangelho: Fé, Arrependimento e Crescimento Espiritual",
+    "referencia": "Princípios do Evangelho e Hebreus 6:1-2",
+    "resumo_escritura": "Os princípios fundamentais do evangelho formam a base sólida sobre a qual o discípulo constrói sua vida espiritual.",
+    "valor_principio": "Revisitar os fundamentos evita complicar o essencial e fortalece a coerência diária.",
+    "ultimos_dias": "Nos últimos dias, ter clareza nos princípios básicos protege contra desvios e confusão doutrinária.",
+    "discursos": [
+      "Manual Princípios do Evangelho e estudos complementares da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/gospel-principles?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/heb/6?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=principios+do+evangelho+fe+arrependimento+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_02.json"
+  },
+  {
+    "id": "LIV-PME-001",
+    "area": "Pregar Meu Evangelho",
+    "tema": "Pregar Meu Evangelho: Compartilhar a Luz com Amor e Clareza",
+    "referencia": "Pregar Meu Evangelho e 1 Pedro 3:15",
+    "resumo_escritura": "Compartilhar verdades espirituais com clareza, humildade e amor convida outras pessoas a sentirem paz e esperança.",
+    "valor_principio": "Falar de fé com respeito e simplicidade constrói pontes em vez de gerar discussões vazias.",
+    "ultimos_dias": "Nos últimos dias, saber explicar o que se crê com calma e bondade é uma habilidade essencial.",
+    "discursos": [
+      "Guia Pregar Meu Evangelho e mensagens da Liahona sobre partilhar o evangelho."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/preach-my-gospel-2023?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/3?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=pregar+meu+evangelho+compartilhar+amor+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_02.json"
+  },
+  {
+    "id": "LIV-FAM-001",
+    "area": "A Família: Proclamação ao Mundo",
+    "tema": "A Família: Alicerce de Amor, Paciência e Responsabilidade",
+    "referencia": "A Família: Proclamação ao Mundo e Efésios 4:2-3",
+    "resumo_escritura": "Lares bem-sucedidos são estabelecidos e mantidos com base nos princípios da fé, oração, perdão, respeito, compaixão e trabalho útil.",
+    "valor_principio": "Cultivar paciência, escuta e bondade no convívio diário fortalece vínculos duradouros.",
+    "ultimos_dias": "Nos últimos dias de pressa e desgaste emocional, o lar pode ser um espaço de paz e acolhimento quando guiado por bons princípios.",
+    "discursos": [
+      "A Família: Proclamação ao Mundo e mensagens da revista A Liahona sobre fortalecimento do lar."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/the-family-a-proclamation-to-the-world?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/eph/4?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=a+familia+proclamacao+ao+mundo+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_03.json"
+  }
+]

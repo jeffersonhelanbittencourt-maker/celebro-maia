@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "LIV-HIN-001",
+    "area": "Hinos e Música Sacra",
+    "tema": "Hinos e Música Edificante: Paz, Reverência e Consolo",
+    "referencia": "D&C 25:12 e Efésios 5:19",
+    "resumo_escritura": "A música sincera e edificante eleva o espírito, convida sentimentos de paz e ajuda a lembrar verdades eternas.",
+    "valor_principio": "O que ouvimos e cantamos influencia o clima emocional e espiritual do dia.",
+    "ultimos_dias": "Nos últimos dias, buscar música que traga calma e esperança ajuda a equilibrar a mente.",
+    "discursos": [
+      "Hinos da Igreja, música de Conferência Geral e artigos da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/manual/hymns?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/25?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=hinos+da+igreja+paz+e+esperanca+portugues"
+    ],
+    "arquivo_origem": "livros_obras_padrao_03.json"
+  }
+]
