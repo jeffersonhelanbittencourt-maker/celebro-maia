@@ -1,0 +1,11 @@
+[cerebro]
+nome = "maia-cerebro-hibrido"
+idioma = "pt-BR"
+limite_resultados = 5
+
+[caminhos]
+banco_sqlite = "cerebro.db"
+base_json = "base_cerebro.json"
+pasta_importacoes = "dados/importacoes"
+pasta_acervo = "backend/app/acervo"
+binario_go = "motor_go/buscar_memoria"
