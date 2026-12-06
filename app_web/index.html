@@ -40,6 +40,12 @@
         <button type="button" class="sec-btn" onclick="salvarFavoritoAtual('saidaConversa')">Salvar Favorito</button>
         <button type="button" class="sec-btn" onclick="baixarTexto('saidaConversa', 'maia_conversa.txt')">Baixar TXT</button>
         <button type="button" class="sec-btn" onclick="copiarSaida('saidaConversa')">Copiar</button>
+        <button type="button" class="sec-btn" onclick="limparConversa()">Limpar</button>
+      </div>
+            <div class="linha-botoes">
+        <button type="button" class="sec-btn" onclick="document.getElementById('entradaConversa').value='fé e convênios'; executarConversa();">Tema: Fé e Convênios</button>
+        <button type="button" class="sec-btn" onclick="document.getElementById('entradaConversa').value='paz no lar e oração'; executarConversa();">Tema: Paz e Oração</button>
+        <button type="button" class="sec-btn" onclick="document.getElementById('entradaConversa').value='últimos dias e preparo'; executarConversa();">Tema: Últimos Dias</button>
       </div>
       <div id="saidaConversa" class="saida">Pronto para conversar.</div>
     </section>

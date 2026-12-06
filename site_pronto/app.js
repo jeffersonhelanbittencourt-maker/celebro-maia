@@ -2,8 +2,33 @@ let BASE_ITENS = [];
 let ULTIMO_TEXTO = "";
 let FAVORITOS = [];
 
+const SINONIMOS_WEB = {
+  fe: ["confianca", "testemunho", "firmeza", "crenca"],
+  paz: ["calma", "serenidade", "consolo", "tranquilidade"],
+  oracao: ["orar", "suplica", "falar com deus"],
+  convenio: ["promessa", "alianca", "templo"],
+  ronda: ["vigilancia", "atencao", "cuidado"],
+  hino: ["musica", "louvor", "cantico"],
+  familia: ["lar", "casa", "unidade"],
+};
+
 function normalizar(str) {
   return (str || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+}
+
+function expandirConsulta(consulta) {
+  const tokens = normalizar(consulta).split(/\s+/).filter((p) => p.length >= 2);
+  const exp = new Set(tokens);
+  tokens.forEach((t) => {
+    Object.keys(SINONIMOS_WEB).forEach((k) => {
+      const lista = SINONIMOS_WEB[k];
+      if (t === k || lista.includes(t)) {
+        exp.add(k);
+        lista.forEach((x) => exp.add(x));
+      }
+    });
+  });
+  return { diretos: tokens, expandidos: Array.from(exp) };
 }
 
 function carregarFavoritosLocal() {
@@ -31,7 +56,7 @@ function salvarFavoritoAtual(idOrigem) {
     data: new Date().toLocaleString("pt-BR"),
     texto: texto,
   });
-  FAVORITOS = FAVORITOS.slice(0, 30);
+  FAVORITOS = FAVORITOS.slice(0, 35);
   salvarFavoritosLocal();
   renderizarFavoritos();
 }
@@ -91,37 +116,52 @@ async function carregarBase() {
       }
     } catch (e) {}
   }
-
   if (!BASE_ITENS.length && Array.isArray(window.MAIA_BASE_EMBUTIDA) && window.MAIA_BASE_EMBUTIDA.length) {
     BASE_ITENS = window.MAIA_BASE_EMBUTIDA;
   }
-
   if (badge) {
     badge.textContent = BASE_ITENS.length
       ? `Acervo: ${BASE_ITENS.length} itens`
-      : "Modo site avançado";
+      : "Modo site inteligente";
   }
 }
 
 function selecionarItens(consulta, limite = 3, excluirRonda = false) {
   const qNorm = normalizar(consulta);
-  const palavras = qNorm.split(/\s+/).filter((p) => p.length >= 2);
+  const { diretos, expandidos } = expandirConsulta(consulta);
   const pool = excluirRonda
     ? BASE_ITENS.filter((it) => !normalizar(`${it.area || ""} ${it.tema || ""} ${it.id || ""}`).includes("ronda"))
     : BASE_ITENS;
   if (!pool.length) return [];
+
   const pontuados = pool.map((it) => {
-    const blob = normalizar(
-      `${it.area || ""} ${it.tema || ""} ${it.referencia || ""} ${it.resumo_escritura || ""} ${it.valor_principio || ""} ${it.ultimos_dias || ""}`
+    const titulo = normalizar(`${it.tema || ""} ${it.area || ""}`);
+    const corpo = normalizar(
+      `${it.referencia || ""} ${it.resumo_escritura || ""} ${it.valor_principio || ""} ${it.ultimos_dias || ""}`
     );
     let score = 0;
-    palavras.forEach((p) => { if (blob.includes(p)) score += 2; });
-    if (qNorm && blob.includes(qNorm)) score += 4;
+    expandidos.forEach((p) => {
+      const pesoBase = diretos.includes(p) ? 3 : 1;
+      if (titulo.includes(p)) score += 3 * pesoBase;
+      if (corpo.includes(p)) score += 1.5 * pesoBase;
+    });
+    if (qNorm && (titulo.includes(qNorm) || corpo.includes(qNorm))) score += 5;
     return { score, it };
   });
+
   pontuados.sort((a, b) => b.score - a.score);
   const fortes = pontuados.filter((x) => x.score > 0).slice(0, limite).map((x) => x.it);
   return fortes.length ? fortes : pontuados.slice(0, limite).map((x) => x.it);
+}
+
+function montarRespostaInteligente(txt, itens) {
+  if (!itens.length) {
+    return `MAIA — ${txt}\n\nBase ainda sem correspondência direta. Tente outro termo ou carregue a base completa.`;
+  }
+  const principios = itens
+    .map((it, i) => `${i + 1}) [${it.area || "Estudo"}] ${it.tema || ""} (${it.referencia || ""})\n   • Princípio: ${it.valor_principio || it.resumo_escritura || ""}\n   • Últimos dias: ${it.ultimos_dias || ""}`)
+    .join("\n\n");
+  return `MAIA — Síntese sobre: ${txt}\n\n${principios}`;
 }
 
 function executarConversa() {
@@ -141,15 +181,7 @@ function executarConversa() {
     return;
   }
   const itens = selecionarItens(txt, 3, false);
-  ULTIMO_TEXTO = itens.length
-    ? `MAIA — ${txt}\n\n` +
-      itens
-        .map(
-          (it, i) =>
-            `${i + 1}) [${it.area || "Estudo"}] ${it.tema || ""} (${it.referencia || ""})\n   ${it.valor_principio || ""}\n   Últimos dias: ${it.ultimos_dias || ""}`
-        )
-        .join("\n\n")
-    : `Tema "${txt}": site avançado ativo. Coloque base_cerebro.json junto ao site para puxar os itens do acervo.`;
+  ULTIMO_TEXTO = montarRespostaInteligente(txt, itens);
   out.textContent = ULTIMO_TEXTO;
 }
 
@@ -161,7 +193,7 @@ function aplicarAumentar() {
   }
   ULTIMO_TEXTO =
     ULTIMO_TEXTO +
-    "\n\nAmpliação: aplicar o princípio com constância no dia a dia, cultivar paz no lar e manter vigilância serena nos últimos dias.";
+    "\n\nAmpliação prática:\n• Escolher um princípio central para aplicar hoje com constância.\n• Fortalecer a paz no lar e a fidelidade aos convênios.\n• Manter vigilância serena diante dos sinais e desafios dos últimos dias.";
   out.textContent = ULTIMO_TEXTO;
 }
 
@@ -171,8 +203,8 @@ function aplicarDiminuir() {
     out.textContent = "Gere uma resposta primeiro para poder diminuir.";
     return;
   }
-  const partes = ULTIMO_TEXTO.split(/(?<=[.!?])\s+/).filter(Boolean);
-  ULTIMO_TEXTO = "Resumo:\n\n" + partes.slice(0, 2).join(" ");
+  const linhas = ULTIMO_TEXTO.split("\n").map((l) => l.trim()).filter(Boolean);
+  ULTIMO_TEXTO = "Resumo essencial:\n\n" + linhas.slice(0, 6).join("\n");
   out.textContent = ULTIMO_TEXTO;
 }
 
@@ -187,7 +219,7 @@ function executarPesquisa() {
             `${i + 1}. ${it.tema || ""} [${it.area || ""}] — ${it.referencia || ""}\n   ${it.valor_principio || ""}`
         )
         .join("\n\n")
-    : "Nenhum item encontrado ou base_cerebro.json ainda não colocada junto ao site.";
+    : "Nenhum item encontrado.";
 }
 
 function executarRonda() {
@@ -209,7 +241,7 @@ function executarRonda() {
             `RONDA ${i + 1}: ${it.tema || ""} (${it.referencia || ""})\n• ${it.valor_principio || ""}\n• Últimos dias: ${it.ultimos_dias || ""}`
         )
         .join("\n\n")
-    : "Bloco da Ronda pronto para exibir quando base_cerebro.json estiver carregado.";
+    : "Bloco da Ronda pronto para exibir quando houver itens de Ronda na base.";
 }
 
 function executarMusicas() {
@@ -235,23 +267,6 @@ function executarMusicas() {
     : "Nenhum hino ou música encontrado na base carregada no momento.";
 }
 
-function executarRoteiro() {
-  const tema = (document.getElementById("entradaRoteiro").value || "Estudo e Aplicação").trim();
-  const out = document.getElementById("saidaRoteiro");
-  const itens = selecionarItens(tema, 2, true);
-  const refTexto = itens.length
-    ? itens.map((it) => `- ${it.tema || ""} (${it.referencia || ""}): ${it.valor_principio || ""}`).join("\n")
-    : `- Ponto central sobre ${tema} com foco em aplicação prática.`;
-
-  out.textContent =
-    `ROTEIRO ESTRUTURADO — ${tema}\n` +
-    "====================================\n" +
-    `1. Abertura e foco: apresentar o tema "${tema}" com clareza.\n` +
-    `2. Bases e princípios:\n${refTexto}\n` +
-    "3. Aplicação no dia a dia: escolher uma atitude concreta para esta semana.\n" +
-    "4. Fechamento: recapitular o ponto principal e encerrar com serenidade.";
-}
-
 function executarPlanoEstudo() {
   const tema = (document.getElementById("entradaPlano").value || "Fé e Paz").trim();
   const dias = Math.max(1, Math.min(parseInt(document.getElementById("diasPlano").value || "5", 10) || 5, 10));
@@ -268,6 +283,23 @@ function executarPlanoEstudo() {
       `  • Passo prático: aplicar uma pequena ação hoje.\n\n`;
   }
   out.textContent = texto.trim();
+}
+
+function executarRoteiro() {
+  const tema = (document.getElementById("entradaRoteiro").value || "Estudo e Aplicação").trim();
+  const out = document.getElementById("saidaRoteiro");
+  const itens = selecionarItens(tema, 2, true);
+  const refTexto = itens.length
+    ? itens.map((it) => `- ${it.tema || ""} (${it.referencia || ""}): ${it.valor_principio || ""}`).join("\n")
+    : `- Ponto central sobre ${tema} com foco em aplicação prática.`;
+
+  out.textContent =
+    `ROTEIRO ESTRUTURADO — ${tema}\n` +
+    "====================================\n" +
+    `1. Abertura e foco: apresentar o tema "${tema}" com clareza.\n` +
+    `2. Bases e princípios:\n${refTexto}\n` +
+    "3. Aplicação no dia a dia: escolher uma atitude concreta para esta semana.\n" +
+    "4. Fechamento: recapitular o ponto principal e encerrar com serenidade.";
 }
 
 function executarRefinador() {
@@ -287,6 +319,49 @@ function executarRefinador() {
     polido = `${polido} Que possamos seguir com paz, clareza e atenção no dia a dia.`;
   }
   out.textContent = `MENSAGEM REFINADA (${tom.toUpperCase()}):\n\n${polido}`;
+}
+
+
+function limparConversa() {
+  ULTIMO_TEXTO = "";
+  const ent = document.getElementById("entradaConversa");
+  const out = document.getElementById("saidaConversa");
+  if (ent) ent.value = "";
+  if (out) out.textContent = "Pronto para conversar.";
+}
+
+
+function baixarFavoritosJson() {
+  const conteudo = JSON.stringify(FAVORITOS, null, 2);
+  try {
+    const blob = new Blob([conteudo], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "maia_favoritos.json";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  } catch (e) {}
+}
+
+
+function importarFavoritosJson(event) {
+  const arq = event && event.target && event.target.files && event.target.files[0];
+  if (!arq) return;
+  const leitor = new FileReader();
+  leitor.onload = function(e) {
+    try {
+      const dados = JSON.parse(e.target.result || "[]");
+      if (Array.isArray(dados)) {
+        FAVORITOS = dados.concat(FAVORITOS).slice(0, 40);
+        salvarFavoritosLocal();
+        renderizarFavoritos();
+      }
+    } catch (err) {}
+  };
+  leitor.readAsText(arq, "utf-8");
 }
 
 function trocarAba(idAba, btn) {
