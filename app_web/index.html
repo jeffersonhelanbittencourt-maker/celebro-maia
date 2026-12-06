@@ -5,8 +5,68 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MAIA — Site e Cérebro Avançado</title>
   <link rel="stylesheet" href="estilo.css" />
+
+  <!-- MAIA_HEAD_START -->
+  <link rel="icon" type="image/jpeg" href="imagens/favicon_site_maia.jpg">
+  <link rel="apple-touch-icon" href="imagens/icone_app_maia.jpg">
+  <style>
+    #maia-splash {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: #07162b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.45s ease, visibility 0.45s ease;
+    }
+    #maia-splash img {
+      width: 100%;
+      height: 100%;
+      max-width: 480px;
+      object-fit: contain;
+    }
+    #maia-splash.oculto {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .maia-brand-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 10px;
+    }
+    .maia-brand-header img {
+      height: 38px;
+      width: auto;
+      border-radius: 6px;
+      object-fit: contain;
+    }
+  </style>
+  <!-- MAIA_HEAD_END -->
+
 </head>
 <body>
+
+<!-- MAIA_SPLASH_START -->
+<div id="maia-splash" aria-label="Abertura MAIA">
+  <img src="imagens/abertura_app_maia.jpg" alt="MAIA">
+</div>
+<script>
+(function() {
+  function fecharSplash() {
+    var el = document.getElementById("maia-splash");
+    if (el) el.classList.add("oculto");
+  }
+  window.addEventListener("load", function() {
+    setTimeout(fecharSplash, 1400);
+  });
+  setTimeout(fecharSplash, 2500);
+})();
+</script>
+<!-- MAIA_SPLASH_END -->
+
   <div class="container">
     <div class="topo">
       <div class="topo-linha">

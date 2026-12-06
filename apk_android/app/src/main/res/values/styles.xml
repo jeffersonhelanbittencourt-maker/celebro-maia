@@ -1,0 +1,7 @@
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@drawable/abertura_app_maia</item>
+        <item name="android:statusBarColor">#07162b</item>
+        <item name="android:navigationBarColor">#07162b</item>
+    </style>
+</resources>
