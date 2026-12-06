@@ -1,0 +1,7 @@
+{
+  "nome_bridge": "maia-whatsapp-bridge",
+  "modo_local_sem_api_externa": true,
+  "prefixo_comando": "!maia",
+  "contexto_padrao": "igreja",
+  "tom_padrao": "acolhedor"
+}

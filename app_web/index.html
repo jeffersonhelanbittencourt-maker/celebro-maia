@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAIA — Site e App</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="topo">
+      <div class="topo-linha">
+        <h1>MAIA — Interface Web</h1>
+        <span id="badgeBase" class="badge-status">Site pronto</span>
+      </div>
+      <p>Pronto para abrir em navegador, mover para outro local ou carregar dentro do APK.</p>
+      <div class="linha-botoes">
+        <button type="button" class="sec-btn" onclick="carregarBase()">Recarregar Base</button>
+      </div>
+    </div>
+
+    <div class="abas">
+      <button class="aba-btn ativa" onclick="trocarAba('aba-conversa', this)">Conversa</button>
+      <button class="aba-btn" onclick="trocarAba('aba-pesquisa', this)">Pesquisa</button>
+      <button class="aba-btn" onclick="trocarAba('aba-ronda', this)">Ronda</button>
+    </div>
+
+    <section id="aba-conversa" class="painel ativo">
+      <label for="entradaConversa">Conversar ou digitar tema:</label>
+      <textarea id="entradaConversa" placeholder="Ex.: fé, paz e preparo nos últimos dias..."></textarea>
+      <div class="linha-botoes">
+        <button type="button" class="acao-btn" onclick="executarConversa()">Enviar</button>
+        <button type="button" class="sec-btn" onclick="aplicarAumentar()">Aumenta</button>
+        <button type="button" class="sec-btn" onclick="aplicarDiminuir()">Diminui</button>
+        <button type="button" class="sec-btn" onclick="copiarSaida('saidaConversa')">Copiar</button>
+      </div>
+      <div id="saidaConversa" class="saida">Pronto para conversar.</div>
+    </section>
+
+    <section id="aba-pesquisa" class="painel">
+      <label for="entradaPesquisa">Pesquisar no acervo:</label>
+      <input id="entradaPesquisa" type="text" placeholder="Ex.: oração, convênios, últimos dias..." />
+      <div class="linha-botoes">
+        <button type="button" class="acao-btn" onclick="executarPesquisa()">Pesquisar</button>
+        <button type="button" class="sec-btn" onclick="copiarSaida('saidaPesquisa')">Copiar</button>
+      </div>
+      <div id="saidaPesquisa" class="saida">Digite um termo para pesquisar.</div>
+    </section>
+
+    <section id="aba-ronda" class="painel">
+      <label for="entradaRonda">Filtrar foco da Ronda (opcional):</label>
+      <input id="entradaRonda" type="text" placeholder="Ex.: vigilância, cuidado..." />
+      <div class="linha-botoes">
+        <button type="button" class="acao-btn" onclick="executarRonda()">Consultar Ronda</button>
+        <button type="button" class="sec-btn" onclick="copiarSaida('saidaRonda')">Copiar</button>
+      </div>
+      <div id="saidaRonda" class="saida">Clique em Consultar Ronda.</div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

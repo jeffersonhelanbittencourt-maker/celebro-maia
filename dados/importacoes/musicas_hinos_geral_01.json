@@ -1,0 +1,57 @@
+[
+  {
+    "id": "MUS-HINO-001",
+    "area": "Músicas e Hinos",
+    "tema": "Hinos Clássicos e Louvor — Fé, Paz e Firmeza",
+    "referencia": "Hinário Oficial / Músicas da Igreja",
+    "resumo_escritura": "Os hinos e cânticos espirituais ajudam a convidar paz, elevar o pensamento e fortalecer a fé nos momentos simples ou difíceis.",
+    "valor_principio": "Cantar com atenção e sentimento ajuda a acalmar a mente e renovar o foco espiritual.",
+    "ultimos_dias": "Nos últimos dias, ter hinos e músicas edificantes por perto ajuda a manter o lar e o coração serenos.",
+    "discursos": [
+      "Mensagens sobre o poder da música, hinos e cânticos na revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/media/music/collections/childrens-songbook?lang=por",
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=hinos+da+igreja+de+jesus+cristo+portugues"
+    ]
+  },
+  {
+    "id": "MUS-JOVENS-002",
+    "area": "Músicas Jovens e Moças",
+    "tema": "Músicas dos Jovens, Moças e Novas Músicas — Coragem e Propósito",
+    "referencia": "Músicas para Jovens / Moças / Novas Músicas",
+    "resumo_escritura": "Canções voltadas para jovens, moças e novas coleções reforçam identidade, amizade verdadeira, coragem e confiança em Cristo.",
+    "valor_principio": "A música certa dá voz ao que muitas vezes é difícil explicar apenas falando.",
+    "ultimos_dias": "Para os jovens e para os últimos dias, músicas com propósito ajudam a escolher caminhos firmes.",
+    "discursos": [
+      "Temas musicais da juventude, moças e novas músicas oficiais."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=musicas+dos+jovens+igreja+de+jesus+cristo+portugues"
+    ]
+  },
+  {
+    "id": "MUS-INFANTIL-003",
+    "area": "Músicas Crianças e Lar",
+    "tema": "Músicas para Crianças e Família — Reverência e Amor",
+    "referencia": "Músicas para Crianças (34831_por)",
+    "resumo_escritura": "Canções simples e diretas ensinam bondade, gratidão, oração e amor no convívio da família.",
+    "valor_principio": "Mensagens simples cantadas com frequência ficam gravadas com naturalidade.",
+    "ultimos_dias": "Fortalecer o lar com músicas de paz e união é um apoio constante nos últimos dias.",
+    "discursos": [
+      "Uso de músicas infantis e familiares no lar e no ensino."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/bc/content/shared/content/portuguese/pdf/language-materials/34831_por.pdf?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=musicas+para+criancas+igreja+de+jesus+cristo+portugues"
+    ]
+  }
+]

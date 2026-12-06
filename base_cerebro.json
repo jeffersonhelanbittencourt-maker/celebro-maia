@@ -1670,6 +1670,124 @@
     "arquivo_origem": "memoria_escrituras_lote_01.json"
   },
   {
+    "id": "EST-FE-SRV-001",
+    "area": "Fé, Serviço e Vida na Igreja",
+    "tema": "Ministração Sincera, Escuta e Apoio no Dia a Dia",
+    "referencia": "Mosias 18:8-10; João 13:34-35; D&C 121:45",
+    "resumo_escritura": "Demonstrar amor prático, ouvir sem julgamento e apoiar quem passa por desafios fortalecem a unidade.",
+    "valor_principio": "Palavras simples, paciência e presença real costumam falar mais alto do que discursos longos.",
+    "ultimos_dias": "Nos últimos dias, cuidar uns dos outros com calma e empatia ajuda a manter o coração firme.",
+    "discursos": [
+      "Mensagens da revista A Liahona e Conferência Geral sobre ministrar, ouvir e servir."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=por",
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=ministrar+como+cristo+a+liahona+portugues"
+    ],
+    "arquivo_origem": "memoria_estudo_fe_servico_01.json"
+  },
+  {
+    "id": "EST-FE-SRV-002",
+    "area": "Fé, Serviço e Vida na Igreja",
+    "tema": "Convites, Reuniões e Edificação com Respeito e Clareza",
+    "referencia": "D&C 88:118-119; 1 Pedro 3:15; Alma 17:2-3",
+    "resumo_escritura": "Aprender, organizar-se e compartilhar verdades com mansidão e clareza edifica quem ouve e quem fala.",
+    "valor_principio": "Comunicar-se com clareza, respeito e boa intenção evita ruídos e facilita o entendimento.",
+    "ultimos_dias": "Nos últimos dias, saber conversar com serenidade e firmeza ajuda a construir pontes em vez de muros.",
+    "discursos": [
+      "Estudos das escrituras, Vem, e Segue-Me e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/3?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=comunicacao+e+edificacao+escrituras+portugues"
+    ],
+    "arquivo_origem": "memoria_estudo_fe_servico_01.json"
+  },
+  {
+    "id": "EST-PROF-FE-001",
+    "area": "Escrituras e A Liahona",
+    "tema": "Ouvir a Voz do Senhor, Mansidão e Constância na Fé",
+    "referencia": "D&C 19:23; D&C 1:37-38; Tiago 1:5",
+    "resumo_escritura": "Aprender com humildade, buscar sabedoria com fé e dar ouvidos às palavras do Senhor traz direção firme.",
+    "valor_principio": "A mansidão abre espaço para aprender sem orgulho e com mais paz interior.",
+    "ultimos_dias": "Nos últimos dias, saber filtrar vozes apressadas e manter escuta espiritual ajuda a não perder o rumo.",
+    "discursos": [
+      "Mensagens da revista A Liahona, Conferência Geral e estudos de Doutrina e Convênios."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=por",
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=aprender+ouvindo+dc+19+23+portugues"
+    ],
+    "arquivo_origem": "memoria_estudo_profetas_fe_01.json"
+  },
+  {
+    "id": "MUS-HINO-001",
+    "area": "Músicas e Hinos",
+    "tema": "Hinos Clássicos e Louvor — Fé, Paz e Firmeza",
+    "referencia": "Hinário Oficial / Músicas da Igreja",
+    "resumo_escritura": "Os hinos e cânticos espirituais ajudam a convidar paz, elevar o pensamento e fortalecer a fé nos momentos simples ou difíceis.",
+    "valor_principio": "Cantar com atenção e sentimento ajuda a acalmar a mente e renovar o foco espiritual.",
+    "ultimos_dias": "Nos últimos dias, ter hinos e músicas edificantes por perto ajuda a manter o lar e o coração serenos.",
+    "discursos": [
+      "Mensagens sobre o poder da música, hinos e cânticos na revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/media/music/collections/childrens-songbook?lang=por",
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=hinos+da+igreja+de+jesus+cristo+portugues"
+    ],
+    "arquivo_origem": "musicas_hinos_geral_01.json"
+  },
+  {
+    "id": "MUS-JOVENS-002",
+    "area": "Músicas Jovens e Moças",
+    "tema": "Músicas dos Jovens, Moças e Novas Músicas — Coragem e Propósito",
+    "referencia": "Músicas para Jovens / Moças / Novas Músicas",
+    "resumo_escritura": "Canções voltadas para jovens, moças e novas coleções reforçam identidade, amizade verdadeira, coragem e confiança em Cristo.",
+    "valor_principio": "A música certa dá voz ao que muitas vezes é difícil explicar apenas falando.",
+    "ultimos_dias": "Para os jovens e para os últimos dias, músicas com propósito ajudam a escolher caminhos firmes.",
+    "discursos": [
+      "Temas musicais da juventude, moças e novas músicas oficiais."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=musicas+dos+jovens+igreja+de+jesus+cristo+portugues"
+    ],
+    "arquivo_origem": "musicas_hinos_geral_01.json"
+  },
+  {
+    "id": "MUS-INFANTIL-003",
+    "area": "Músicas Crianças e Lar",
+    "tema": "Músicas para Crianças e Família — Reverência e Amor",
+    "referencia": "Músicas para Crianças (34831_por)",
+    "resumo_escritura": "Canções simples e diretas ensinam bondade, gratidão, oração e amor no convívio da família.",
+    "valor_principio": "Mensagens simples cantadas com frequência ficam gravadas com naturalidade.",
+    "ultimos_dias": "Fortalecer o lar com músicas de paz e união é um apoio constante nos últimos dias.",
+    "discursos": [
+      "Uso de músicas infantis e familiares no lar e no ensino."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/bc/content/shared/content/portuguese/pdf/language-materials/34831_por.pdf?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=musicas+para+criancas+igreja+de+jesus+cristo+portugues"
+    ],
+    "arquivo_origem": "musicas_hinos_geral_01.json"
+  },
+  {
     "id": "PROF-UD-001",
     "area": "Profecias e Sinais dos Tempos",
     "tema": "Discernimento, Vigilância e Confiança nos Últimos Dias",
@@ -1728,6 +1846,45 @@
       "https://www.youtube.com/results?search_query=meu+amigo+bondade+gratidao+portugues"
     ],
     "arquivo_origem": "revistas_jovens_e_familia_01.json"
+  },
+  {
+    "id": "RONDA-MOD-001",
+    "area": "Ronda",
+    "tema": "Ronda — Atenção, Cuidado e Presença no Dia a Dia",
+    "referencia": "Mosias 18:8-10; D&C 121:45; Guia de Ronda",
+    "resumo_escritura": "A Ronda trata de olhar com atenção real para as pessoas, acompanhar de perto e oferecer apoio oportuno e respeitoso.",
+    "valor_principio": "Estar atento, ouvir sem pressa e cuidar de quem precisa faz diferença concreta na vida das pessoas.",
+    "ultimos_dias": "Nos últimos dias, manter a Ronda ativa com empatia, calma e constância ajuda a ninguém caminhar isolado.",
+    "discursos": [
+      "Materiais de acompanhamento, visitação, ministração e mensagens da revista A Liahona."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/magazines/liahona?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=ministracao+cuidado+e+acompanhamento+a+liahona+portugues"
+    ],
+    "arquivo_origem": "ronda_modulo_separado_01.json"
+  },
+  {
+    "id": "RONDA-MOD-002",
+    "area": "Ronda",
+    "tema": "Ronda — Vigilância, Discernimento e Preparo nos Últimos Dias",
+    "referencia": "Marcos 13:33-37; D&C 45:56-57; Estudo de Ronda",
+    "resumo_escritura": "Vigiar com sabedoria e discernimento significa manter atenção espiritual e prática sem cair em medo ou alarme exagerado.",
+    "valor_principio": "Observação tranquila, bom senso e direção firme ajudam a agir na hora certa.",
+    "ultimos_dias": "No contexto dos últimos dias, a Ronda une vigilância serena, cuidado mútuo e firmeza de propósito.",
+    "discursos": [
+      "Estudos sobre vigiar, discernimento e preparo nos últimos dias."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/13?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=vigiai+e+orai+discernimento+ultimos+dias+portugues"
+    ],
+    "arquivo_origem": "ronda_modulo_separado_01.json"
   },
   {
     "id": "UD-P01-001",

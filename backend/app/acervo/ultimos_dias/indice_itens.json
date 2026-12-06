@@ -40,6 +40,26 @@
     "arquivo_origem": "profecias_e_sinais_tempos_01.json"
   },
   {
+    "id": "RONDA-MOD-002",
+    "area": "Ronda",
+    "tema": "Ronda — Vigilância, Discernimento e Preparo nos Últimos Dias",
+    "referencia": "Marcos 13:33-37; D&C 45:56-57; Estudo de Ronda",
+    "resumo_escritura": "Vigiar com sabedoria e discernimento significa manter atenção espiritual e prática sem cair em medo ou alarme exagerado.",
+    "valor_principio": "Observação tranquila, bom senso e direção firme ajudam a agir na hora certa.",
+    "ultimos_dias": "No contexto dos últimos dias, a Ronda une vigilância serena, cuidado mútuo e firmeza de propósito.",
+    "discursos": [
+      "Estudos sobre vigiar, discernimento e preparo nos últimos dias."
+    ],
+    "links": [
+      "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/13?lang=por",
+      "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=por"
+    ],
+    "videos_pt": [
+      "https://www.youtube.com/results?search_query=vigiai+e+orai+discernimento+ultimos+dias+portugues"
+    ],
+    "arquivo_origem": "ronda_modulo_separado_01.json"
+  },
+  {
     "id": "UD-P01-001",
     "area": "Últimos Dias e Preparação",
     "tema": "Vigilância, Serenidade e Preparação Espiritual",

@@ -85,9 +85,17 @@ MEM-BIB-NT-01-0047,Bíblia — Novo Testamento,Guarda de Convênios e Integridad
 MEM-LIV-BOM-01-0048,Livro de Mórmon,Esperança e Perseverança — Estudo em 2 Néfi,2 Néfi (Estudo de Livro de Mórmon),memoria_escrituras_lote_01.json
 MEM-DOC-COV-01-0049,Doutrina e Convênios,"Sabedoria, Estudo e Discernimento — Estudo em D&C 19",D&C 19 (Estudo de Doutrina e Convênios),memoria_escrituras_lote_01.json
 MEM-PER-PGV-01-0050,Pérola de Grande Valor,União no Lar e Gratidão — Estudo em Regras de Fé,Regras de Fé (Estudo de Pérola de Grande Valor),memoria_escrituras_lote_01.json
+EST-FE-SRV-001,"Fé, Serviço e Vida na Igreja","Ministração Sincera, Escuta e Apoio no Dia a Dia",Mosias 18:8-10; João 13:34-35; D&C 121:45,memoria_estudo_fe_servico_01.json
+EST-FE-SRV-002,"Fé, Serviço e Vida na Igreja","Convites, Reuniões e Edificação com Respeito e Clareza",D&C 88:118-119; 1 Pedro 3:15; Alma 17:2-3,memoria_estudo_fe_servico_01.json
+EST-PROF-FE-001,Escrituras e A Liahona,"Ouvir a Voz do Senhor, Mansidão e Constância na Fé",D&C 19:23; D&C 1:37-38; Tiago 1:5,memoria_estudo_profetas_fe_01.json
+MUS-HINO-001,Músicas e Hinos,"Hinos Clássicos e Louvor — Fé, Paz e Firmeza",Hinário Oficial / Músicas da Igreja,musicas_hinos_geral_01.json
+MUS-JOVENS-002,Músicas Jovens e Moças,"Músicas dos Jovens, Moças e Novas Músicas — Coragem e Propósito",Músicas para Jovens / Moças / Novas Músicas,musicas_hinos_geral_01.json
+MUS-INFANTIL-003,Músicas Crianças e Lar,Músicas para Crianças e Família — Reverência e Amor,Músicas para Crianças (34831_por),musicas_hinos_geral_01.json
 PROF-UD-001,Profecias e Sinais dos Tempos,"Discernimento, Vigilância e Confiança nos Últimos Dias",Mateus 24:36-44 e D&C 45:56-59,profecias_e_sinais_tempos_01.json
 REV-JOV-001,Para a Força dos Jovens e Liahona,"Escolhas, Identidade em Cristo e Coragem Moral",Para a Força dos Jovens e 1 Timóteo 4:12,revistas_jovens_e_familia_01.json
 REV-AMI-001,Meu Amigo e Estudo no Lar,"Simplicidade, Gratidão e Bondade no Cotidiano","Meu Amigo, Vem, e Segue-Me e Efésios 4:32",revistas_jovens_e_familia_01.json
+RONDA-MOD-001,Ronda,"Ronda — Atenção, Cuidado e Presença no Dia a Dia",Mosias 18:8-10; D&C 121:45; Guia de Ronda,ronda_modulo_separado_01.json
+RONDA-MOD-002,Ronda,"Ronda — Vigilância, Discernimento e Preparo nos Últimos Dias",Marcos 13:33-37; D&C 45:56-57; Estudo de Ronda,ronda_modulo_separado_01.json
 UD-P01-001,Últimos Dias e Preparação,"Vigilância, Serenidade e Preparação Espiritual",Mateus 24:4–14 e Doutrina e Convênios 45:56–57,ultimos_dias_parte_01.json
 UD-P01-002,Últimos Dias e Preparação,Alicerce Seguro em Jesus Cristo,Helamã 5:12,ultimos_dias_parte_01.json
 UD-P01-003,Últimos Dias e Preparação,Profetas Vivos e Revelação Contínua,Amós 3:7 e Doutrina e Convênios 1:37–38,ultimos_dias_parte_01.json
