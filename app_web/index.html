@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MAIA — Site e App</title>
+  <title>MAIA — Site e Cérebro Avançado</title>
   <link rel="stylesheet" href="estilo.css" />
 </head>
 <body>
   <div class="container">
     <div class="topo">
       <div class="topo-linha">
-        <h1>MAIA — Interface Web</h1>
-        <span id="badgeBase" class="badge-status">Site pronto</span>
+        <h1>MAIA — Plataforma Web Avançada</h1>
+        <span id="badgeBase" class="badge-status">Modo site avançado</span>
       </div>
-      <p>Pronto para abrir em navegador, mover para outro local ou carregar dentro do APK.</p>
+      <p>Cérebro local, busca ranqueada, Ronda separada, Músicas & Hinos, Roteiro, Refinador e Favoritos.</p>
       <div class="linha-botoes">
         <button type="button" class="sec-btn" onclick="carregarBase()">Recarregar Base</button>
       </div>
@@ -23,6 +23,10 @@
       <button class="aba-btn ativa" onclick="trocarAba('aba-conversa', this)">Conversa</button>
       <button class="aba-btn" onclick="trocarAba('aba-pesquisa', this)">Pesquisa</button>
       <button class="aba-btn" onclick="trocarAba('aba-ronda', this)">Ronda</button>
+      <button class="aba-btn" onclick="trocarAba('aba-musicas', this)">Músicas & Hinos</button>
+      <button class="aba-btn" onclick="trocarAba('aba-roteiro', this)">Roteiro</button>
+      <button class="aba-btn" onclick="trocarAba('aba-refinador', this)">Refinador</button>
+      <button class="aba-btn" onclick="trocarAba('aba-favoritos', this)">Favoritos</button>
     </div>
 
     <section id="aba-conversa" class="painel ativo">
@@ -32,6 +36,8 @@
         <button type="button" class="acao-btn" onclick="executarConversa()">Enviar</button>
         <button type="button" class="sec-btn" onclick="aplicarAumentar()">Aumenta</button>
         <button type="button" class="sec-btn" onclick="aplicarDiminuir()">Diminui</button>
+        <button type="button" class="sec-btn" onclick="salvarFavoritoAtual('saidaConversa')">Salvar Favorito</button>
+        <button type="button" class="sec-btn" onclick="baixarTexto('saidaConversa', 'maia_conversa.txt')">Baixar TXT</button>
         <button type="button" class="sec-btn" onclick="copiarSaida('saidaConversa')">Copiar</button>
       </div>
       <div id="saidaConversa" class="saida">Pronto para conversar.</div>
@@ -42,6 +48,7 @@
       <input id="entradaPesquisa" type="text" placeholder="Ex.: oração, convênios, últimos dias..." />
       <div class="linha-botoes">
         <button type="button" class="acao-btn" onclick="executarPesquisa()">Pesquisar</button>
+        <button type="button" class="sec-btn" onclick="salvarFavoritoAtual('saidaPesquisa')">Salvar Favorito</button>
         <button type="button" class="sec-btn" onclick="copiarSaida('saidaPesquisa')">Copiar</button>
       </div>
       <div id="saidaPesquisa" class="saida">Digite um termo para pesquisar.</div>
@@ -52,9 +59,60 @@
       <input id="entradaRonda" type="text" placeholder="Ex.: vigilância, cuidado..." />
       <div class="linha-botoes">
         <button type="button" class="acao-btn" onclick="executarRonda()">Consultar Ronda</button>
+        <button type="button" class="sec-btn" onclick="salvarFavoritoAtual('saidaRonda')">Salvar Favorito</button>
         <button type="button" class="sec-btn" onclick="copiarSaida('saidaRonda')">Copiar</button>
       </div>
       <div id="saidaRonda" class="saida">Clique em Consultar Ronda.</div>
+    </section>
+
+    <section id="aba-musicas" class="painel">
+      <label for="entradaMusicas">Buscar música, hino ou tema (opcional):</label>
+      <input id="entradaMusicas" type="text" placeholder="Ex.: paz, fé, crianças, jovens..." />
+      <div class="linha-botoes">
+        <button type="button" class="acao-btn" onclick="executarMusicas()">Buscar Músicas</button>
+        <button type="button" class="sec-btn" onclick="salvarFavoritoAtual('saidaMusicas')">Salvar Favorito</button>
+        <button type="button" class="sec-btn" onclick="copiarSaida('saidaMusicas')">Copiar</button>
+      </div>
+      <div id="saidaMusicas" class="saida">Clique em Buscar Músicas.</div>
+    </section>
+
+    <section id="aba-roteiro" class="painel">
+      <label for="entradaRoteiro">Tema para gerar roteiro de estudo ou fala:</label>
+      <input id="entradaRoteiro" type="text" placeholder="Ex.: fé, serviço, convênios..." />
+      <div class="linha-botoes">
+        <button type="button" class="acao-btn" onclick="executarRoteiro()">Gerar Roteiro</button>
+        <button type="button" class="sec-btn" onclick="salvarFavoritoAtual('saidaRoteiro')">Salvar Favorito</button>
+        <button type="button" class="sec-btn" onclick="baixarTexto('saidaRoteiro', 'maia_roteiro.txt')">Baixar TXT</button>
+        <button type="button" class="sec-btn" onclick="copiarSaida('saidaRoteiro')">Copiar</button>
+      </div>
+      <div id="saidaRoteiro" class="saida">Digite um tema e clique em Gerar Roteiro.</div>
+    </section>
+
+    <section id="aba-refinador" class="painel">
+      <label for="entradaRefinador">Rascunho de mensagem:</label>
+      <textarea id="entradaRefinador" placeholder="Escreva seu rascunho aqui..."></textarea>
+      <label for="tomRefinador">Estilo da mensagem:</label>
+      <select id="tomRefinador">
+        <option value="sereno">Sereno e claro</option>
+        <option value="acolhedor">Acolhedor / cuidado</option>
+        <option value="direto">Direto e objetivo</option>
+      </select>
+      <div class="linha-botoes">
+        <button type="button" class="acao-btn" onclick="executarRefinador()">Refinar Mensagem</button>
+        <button type="button" class="sec-btn" onclick="salvarFavoritoAtual('saidaRefinador')">Salvar Favorito</button>
+        <button type="button" class="sec-btn" onclick="copiarSaida('saidaRefinador')">Copiar</button>
+      </div>
+      <div id="saidaRefinador" class="saida">Pronto para refinar mensagens.</div>
+    </section>
+
+    <section id="aba-favoritos" class="painel">
+      <label>Itens salvos neste aparelho:</label>
+      <div class="linha-botoes">
+        <button type="button" class="sec-btn" onclick="baixarTexto('saidaFavoritos', 'maia_favoritos.txt')">Baixar TXT</button>
+        <button type="button" class="sec-btn" onclick="copiarSaida('saidaFavoritos')">Copiar Tudo</button>
+        <button type="button" class="sec-btn" onclick="limparFavoritos()">Limpar</button>
+      </div>
+      <div id="saidaFavoritos" class="saida">Nenhum item salvo nos favoritos ainda.</div>
     </section>
   </div>
   <script src="app.js"></script>
