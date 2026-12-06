@@ -31,7 +31,7 @@ function salvarFavoritoAtual(idOrigem) {
     data: new Date().toLocaleString("pt-BR"),
     texto: texto,
   });
-  FAVORITOS = FAVORITOS.slice(0, 25);
+  FAVORITOS = FAVORITOS.slice(0, 30);
   salvarFavoritosLocal();
   renderizarFavoritos();
 }
@@ -91,6 +91,11 @@ async function carregarBase() {
       }
     } catch (e) {}
   }
+
+  if (!BASE_ITENS.length && Array.isArray(window.MAIA_BASE_EMBUTIDA) && window.MAIA_BASE_EMBUTIDA.length) {
+    BASE_ITENS = window.MAIA_BASE_EMBUTIDA;
+  }
+
   if (badge) {
     badge.textContent = BASE_ITENS.length
       ? `Acervo: ${BASE_ITENS.length} itens`
@@ -98,11 +103,14 @@ async function carregarBase() {
   }
 }
 
-function selecionarItens(consulta, limite = 3) {
+function selecionarItens(consulta, limite = 3, excluirRonda = false) {
   const qNorm = normalizar(consulta);
   const palavras = qNorm.split(/\s+/).filter((p) => p.length >= 2);
-  if (!BASE_ITENS.length) return [];
-  const pontuados = BASE_ITENS.map((it) => {
+  const pool = excluirRonda
+    ? BASE_ITENS.filter((it) => !normalizar(`${it.area || ""} ${it.tema || ""} ${it.id || ""}`).includes("ronda"))
+    : BASE_ITENS;
+  if (!pool.length) return [];
+  const pontuados = pool.map((it) => {
     const blob = normalizar(
       `${it.area || ""} ${it.tema || ""} ${it.referencia || ""} ${it.resumo_escritura || ""} ${it.valor_principio || ""} ${it.ultimos_dias || ""}`
     );
@@ -132,7 +140,7 @@ function executarConversa() {
     aplicarAumentar();
     return;
   }
-  const itens = selecionarItens(txt, 3);
+  const itens = selecionarItens(txt, 3, false);
   ULTIMO_TEXTO = itens.length
     ? `MAIA — ${txt}\n\n` +
       itens
@@ -171,7 +179,7 @@ function aplicarDiminuir() {
 function executarPesquisa() {
   const termo = document.getElementById("entradaPesquisa").value;
   const out = document.getElementById("saidaPesquisa");
-  const itens = selecionarItens(termo, 6);
+  const itens = selecionarItens(termo, 6, false);
   out.textContent = itens.length
     ? itens
         .map(
@@ -227,6 +235,41 @@ function executarMusicas() {
     : "Nenhum hino ou música encontrado na base carregada no momento.";
 }
 
+function executarRoteiro() {
+  const tema = (document.getElementById("entradaRoteiro").value || "Estudo e Aplicação").trim();
+  const out = document.getElementById("saidaRoteiro");
+  const itens = selecionarItens(tema, 2, true);
+  const refTexto = itens.length
+    ? itens.map((it) => `- ${it.tema || ""} (${it.referencia || ""}): ${it.valor_principio || ""}`).join("\n")
+    : `- Ponto central sobre ${tema} com foco em aplicação prática.`;
+
+  out.textContent =
+    `ROTEIRO ESTRUTURADO — ${tema}\n` +
+    "====================================\n" +
+    `1. Abertura e foco: apresentar o tema "${tema}" com clareza.\n` +
+    `2. Bases e princípios:\n${refTexto}\n` +
+    "3. Aplicação no dia a dia: escolher uma atitude concreta para esta semana.\n" +
+    "4. Fechamento: recapitular o ponto principal e encerrar com serenidade.";
+}
+
+function executarPlanoEstudo() {
+  const tema = (document.getElementById("entradaPlano").value || "Fé e Paz").trim();
+  const dias = Math.max(1, Math.min(parseInt(document.getElementById("diasPlano").value || "5", 10) || 5, 10));
+  const out = document.getElementById("saidaPlano");
+  const itens = selecionarItens(tema, dias, true);
+
+  let texto = `PLANO DE ESTUDO (${dias} DIAS) — ${tema.toUpperCase()}\n` + "========================================\n\n";
+  for (let d = 1; d <= dias; d++) {
+    const it = itens[(d - 1) % Math.max(itens.length, 1)] || {};
+    texto +=
+      `Dia ${d}: ${it.tema || tema} [${it.area || "Estudo"}]\n` +
+      `  • Princípio: ${it.valor_principio || "Refletir com calma sobre o tema."}\n` +
+      `  • Últimos dias: ${it.ultimos_dias || "Cultivar paz, fé e preparo."}\n` +
+      `  • Passo prático: aplicar uma pequena ação hoje.\n\n`;
+  }
+  out.textContent = texto.trim();
+}
+
 function executarRefinador() {
   const bruto = (document.getElementById("entradaRefinador").value || "").trim();
   const tom = (document.getElementById("tomRefinador").value || "sereno").trim();
@@ -244,23 +287,6 @@ function executarRefinador() {
     polido = `${polido} Que possamos seguir com paz, clareza e atenção no dia a dia.`;
   }
   out.textContent = `MENSAGEM REFINADA (${tom.toUpperCase()}):\n\n${polido}`;
-}
-
-function executarRoteiro() {
-  const tema = (document.getElementById("entradaRoteiro").value || "Estudo e Aplicação").trim();
-  const out = document.getElementById("saidaRoteiro");
-  const itens = selecionarItens(tema, 2);
-  const refTexto = itens.length
-    ? itens.map((it) => `- ${it.tema || ""} (${it.referencia || ""}): ${it.valor_principio || ""}`).join("\n")
-    : `- Ponto central sobre ${tema} com foco em aplicação prática.`;
-
-  out.textContent =
-    `ROTEIRO ESTRUTURADO — ${tema}\n` +
-    "====================================\n" +
-    `1. Abertura e foco: apresentar o tema "${tema}" com clareza.\n` +
-    `2. Bases e princípios:\n${refTexto}\n` +
-    "3. Aplicação no dia a dia: escolher uma atitude concreta para esta semana.\n" +
-    "4. Fechamento: recapitular o ponto principal e encerrar com serenidade.";
 }
 
 function trocarAba(idAba, btn) {

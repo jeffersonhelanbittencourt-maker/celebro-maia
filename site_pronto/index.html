@@ -13,7 +13,7 @@
         <h1>MAIA — Plataforma Web Avançada</h1>
         <span id="badgeBase" class="badge-status">Modo site avançado</span>
       </div>
-      <p>Cérebro local, busca ranqueada, Ronda separada, Músicas & Hinos, Roteiro, Refinador e Favoritos.</p>
+      <p>Cérebro local, busca ranqueada, Ronda separada, Músicas & Hinos, Plano de Estudo, Roteiro, Refinador e Favoritos.</p>
       <div class="linha-botoes">
         <button type="button" class="sec-btn" onclick="carregarBase()">Recarregar Base</button>
       </div>
@@ -24,6 +24,7 @@
       <button class="aba-btn" onclick="trocarAba('aba-pesquisa', this)">Pesquisa</button>
       <button class="aba-btn" onclick="trocarAba('aba-ronda', this)">Ronda</button>
       <button class="aba-btn" onclick="trocarAba('aba-musicas', this)">Músicas & Hinos</button>
+      <button class="aba-btn" onclick="trocarAba('aba-plano', this)">Plano de Estudo</button>
       <button class="aba-btn" onclick="trocarAba('aba-roteiro', this)">Roteiro</button>
       <button class="aba-btn" onclick="trocarAba('aba-refinador', this)">Refinador</button>
       <button class="aba-btn" onclick="trocarAba('aba-favoritos', this)">Favoritos</button>
@@ -76,45 +77,42 @@
       <div id="saidaMusicas" class="saida">Clique em Buscar Músicas.</div>
     </section>
 
-    <section id="aba-roteiro" class="painel">
-      <label for="entradaRoteiro">Tema para gerar roteiro de estudo ou fala:</label>
-      <input id="entradaRoteiro" type="text" placeholder="Ex.: fé, serviço, convênios..." />
-      <div class="linha-botoes">
-        <button type="button" class="acao-btn" onclick="executarRoteiro()">Gerar Roteiro</button>
-        <button type="button" class="sec-btn" onclick="salvarFavoritoAtual('saidaRoteiro')">Salvar Favorito</button>
-        <button type="button" class="sec-btn" onclick="baixarTexto('saidaRoteiro', 'maia_roteiro.txt')">Baixar TXT</button>
-        <button type="button" class="sec-btn" onclick="copiarSaida('saidaRoteiro')">Copiar</button>
-      </div>
-      <div id="saidaRoteiro" class="saida">Digite um tema e clique em Gerar Roteiro.</div>
-    </section>
+    <section id="aba-plano" class="painel">
+      <label for="entrada
+cd ~/projetos/maia-cerebro-hibrido && \
+mkdir -p cerebro_ia/nucleo && \
+cat << 'EOF' > cerebro_ia/nucleo/intencao_maia.py
+import re
+import unicodedata
 
-    <section id="aba-refinador" class="painel">
-      <label for="entradaRefinador">Rascunho de mensagem:</label>
-      <textarea id="entradaRefinador" placeholder="Escreva seu rascunho aqui..."></textarea>
-      <label for="tomRefinador">Estilo da mensagem:</label>
-      <select id="tomRefinador">
-        <option value="sereno">Sereno e claro</option>
-        <option value="acolhedor">Acolhedor / cuidado</option>
-        <option value="direto">Direto e objetivo</option>
-      </select>
-      <div class="linha-botoes">
-        <button type="button" class="acao-btn" onclick="executarRefinador()">Refinar Mensagem</button>
-        <button type="button" class="sec-btn" onclick="salvarFavoritoAtual('saidaRefinador')">Salvar Favorito</button>
-        <button type="button" class="sec-btn" onclick="copiarSaida('saidaRefinador')">Copiar</button>
-      </div>
-      <div id="saidaRefinador" class="saida">Pronto para refinar mensagens.</div>
-    </section>
 
-    <section id="aba-favoritos" class="painel">
-      <label>Itens salvos neste aparelho:</label>
-      <div class="linha-botoes">
-        <button type="button" class="sec-btn" onclick="baixarTexto('saidaFavoritos', 'maia_favoritos.txt')">Baixar TXT</button>
-        <button type="button" class="sec-btn" onclick="copiarSaida('saidaFavoritos')">Copiar Tudo</button>
-        <button type="button" class="sec-btn" onclick="limparFavoritos()">Limpar</button>
-      </div>
-      <div id="saidaFavoritos" class="saida">Nenhum item salvo nos favoritos ainda.</div>
-    </section>
-  </div>
-  <script src="app.js"></script>
-</body>
-</html>
+def norm(txt):
+    t = unicodedata.normalize("NFD", str(txt or "").lower())
+    t = "".join(ch for ch in t if unicodedata.category(ch) != "Mn")
+    return " ".join(t.split())
+
+
+def detectar_comando_tamanho(texto):
+    n = norm(texto)
+    if n in ("diminui", "diminuir", "resumo", "curto") or n.startswith("diminui "):
+        return "diminui"
+    if n in ("aumenta", "aumentar", "ampliar", "detalhar") or n.startswith("aumenta "):
+        return "aumenta"
+    return "normal"
+
+
+def classificar_intencao(texto):
+    n = norm(texto)
+    if re.search(r"\b(ronda|vigilia|vigilancia|cuidado|atencao)\b", n):
+        return "ronda"
+    if re.search(r"\b(hino|hinos|musica|musicas|louvor|cantico)\b", n):
+        return "musicas"
+    if re.search(r"\b(plano|dias|cronograma|trilha)\b", n):
+        return "plano"
+    if re.search(r"\b(roteiro|esboco|fala|discurso|licao)\b", n):
+        return "roteiro"
+    if re.search(r"\b(refinar|corrigir|mensagem|rascunho|texto)\b", n):
+        return "refinar"
+    if re.search(r"\b(buscar|pesquisar|procurar|achar|onde tem)\b", n):
+        return "pesquisa"
+    return "conversa"
